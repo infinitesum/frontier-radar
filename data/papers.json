@@ -1,8 +1,984 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-11-29T08:50:07+00:00",
+  "updated_at": "2026-11-30T09:55:06+00:00",
   "papers": [
+    {
+      "title": "DP22232 Nominal Anchors and the Implementation of Monetary Policy",
+      "authors": [
+        "Clemens Jobst, Stefano Ugolini"
+      ],
+      "abstract": "This paper reconstructs the long-term history of monetary targets. Textbook presentations emphasize stark discontinuities in the nominal anchors adopted by central banks over time (gold standard, fixed exchange rates, monetary targeting, inflation targeting). However, a closer look at the evolution of monetary policy implementation frameworks reveals a great deal of continuity: from the early-modern period until today, banks of issue have almost constantly (except during the monetary targeting episode) tried to stabilize the value of their money through a corridor approach—i.e., by letting the",
+      "source_url": "https://cepr.org/publications/dp22232",
+      "doi": "",
+      "aliases": [
+        "cepr:22232"
+      ],
+      "first_public_date": "2026-11-30",
+      "stage": "working-paper",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22232"
+        }
+      ],
+      "id": "p_4f760b1585a46b",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "The Last Mile of Monetary Policy: Inattention, Reminders, and the Refinancing Channel",
+      "authors": [
+        "SHANE BYRNE",
+        "KENNETH DEVINE",
+        "MICHAEL KING",
+        "YVONNE MCCARTHY",
+        "CHRISTOPHER PALMER"
+      ],
+      "abstract": "ABSTRACT We test whether targeted communication can reduce attention frictions that inhibit monetary policy transmission to the household sector. Analyzing a field experiment with 12,000 Irish households, we find that the most effective reminder letter and disclosure treatment increases refinancing by 76%, from 8.9% to 15.7%, in contrast to small effects of disclosure design alone. Extending a model of inattentive financial decision‐making with experimental treatment effects, we estimate reminders increase borrower attentiveness by over 60%. Our results illustrate that direct communication can",
+      "source_url": "https://doi.org/10.1111/jofi.70102",
+      "doi": "10.1111/jofi.70102",
+      "aliases": [
+        "doi:10.1111/jofi.70102"
+      ],
+      "first_public_date": "2026-11-30",
+      "stage": "journal",
+      "discipline": "macro",
+      "sources": [
+        {
+          "id": "jf",
+          "name": "The Journal of Finance",
+          "url": "https://doi.org/10.1111/jofi.70102"
+        }
+      ],
+      "id": "p_4d674e3d8672e1",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "jf"
+        }
+      ]
+    },
+    {
+      "title": "Underreaction to Economic Narratives",
+      "authors": [
+        "Hojoon Lee",
+        "Xiaoxia Lou",
+        "Gideon Ozik",
+        "Ronnie Sadka"
+      ],
+      "abstract": "Abstract This paper advances that investors underreact to economic narratives. Using media articles for nearly 30 years, discussion intensities of 55 macroeconomic and financial, evergreen narratives are quantified. Stock narrative sensitivities are estimated through regressions (narrative betas), which are then used to form corresponding narrative-mimicking equity portfolios. The results demonstrate investor underreaction to slow-moving economic narratives: Rising-narrative portfolios outperform falling-narrative portfolios over intermediate horizons, controlling for stock-price momentum and ",
+      "source_url": "https://doi.org/10.1093/rof/rfag058",
+      "doi": "10.1093/rof/rfag058",
+      "aliases": [
+        "doi:10.1093/rof/rfag058"
+      ],
+      "first_public_date": "2026-11-30",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "rof",
+          "name": "Review of Finance",
+          "url": "https://doi.org/10.1093/rof/rfag058"
+        }
+      ],
+      "id": "p_0389d0483afd2b",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "rof"
+        }
+      ]
+    },
+    {
+      "title": "Monetary Policy, Carbon Transition Risk, and Firm Valuation",
+      "authors": [
+        "Robin Döttling",
+        "Adrian Lam"
+      ],
+      "abstract": "Abstract The stock prices of firms with higher carbon emissions respond more to monetary policy shocks around Federal Open Market Committee announcements. We show theoretically that two non-mutually exclusive channels can explain this heightened sensitivity: high-emission firms’ greater need for long-duration emissions-reduction investments (“brown capital replacement channel”), and stronger responses of their discount rates to monetary policy (“discount rate channel”). Sample splits by firms’ capital intensity and leverage, together with stock price responses to yield curve steepening, provid",
+      "source_url": "https://doi.org/10.1093/rof/rfag059",
+      "doi": "10.1093/rof/rfag059",
+      "aliases": [
+        "doi:10.1093/rof/rfag059"
+      ],
+      "first_public_date": "2026-11-30",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "rof",
+          "name": "Review of Finance",
+          "url": "https://doi.org/10.1093/rof/rfag059"
+        }
+      ],
+      "id": "p_a59cb73e9389c1",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "rof"
+        }
+      ]
+    },
+    {
+      "title": "Shadow of Loss: Mutual Fund Tail Behavior and Investor Flows",
+      "authors": [
+        "Yong Chen",
+        "Wenting Dai"
+      ],
+      "abstract": "Abstract We document that mutual fund flows are negatively sensitive to the left-tail behavior of fund returns, even after controlling for conventional measures of fund performance and characteristics. Beyond US mutual funds, we find consistent patterns in individual households, non-US mutual funds, and separately managed accounts. Further analyses reveal that the sensitivity of fund flows to tail behavior is particularly pronounced among investors with prior tail loss experiences, following recent tail episodes, during periods of stress, and among retail rather than institutional investors. F",
+      "source_url": "https://doi.org/10.1093/rof/rfag060",
+      "doi": "10.1093/rof/rfag060",
+      "aliases": [
+        "doi:10.1093/rof/rfag060"
+      ],
+      "first_public_date": "2026-11-30",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "rof",
+          "name": "Review of Finance",
+          "url": "https://doi.org/10.1093/rof/rfag060"
+        }
+      ],
+      "id": "p_0ad46543780f97",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "rof"
+        }
+      ]
+    },
+    {
+      "title": "DP22231 Climate Risk in Dynamic Spatial Equilibrium",
+      "authors": [
+        "Adrien Bilal, Santiago Franco, Esteban Rossi-Hansberg"
+      ],
+      "abstract": "We study the economic implications, over time and space, of the aggregate and local risks arising from climate change. We develop a dynamic spatial model of the U.S. economy disaggregated at the county level that features costly forward-looking migration and capital investment decisions, aggregate risk due to uncertain warming trajectories, and local risk due to uncertain exposure to extreme weather. We achieve tractability by leveraging the ‘Master Equation’ representation of the economy. We estimate structural elasticities and county-level damage functions by matching reduced-form estimates ",
+      "source_url": "https://cepr.org/publications/dp22231",
+      "doi": "",
+      "aliases": [
+        "cepr:22231"
+      ],
+      "first_public_date": "2026-11-29",
+      "stage": "working-paper",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22231"
+        }
+      ],
+      "id": "p_13e1a5bb30ab35",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22230 The Technological Roots of Economic Dependence",
+      "authors": [
+        "Peter Egger, Gianluca Santoni, Farid Toubal"
+      ],
+      "abstract": "We study how control over technology affects trade dependence. In a Ricardian model of trade, producers use techniques, some of them patented, and the national sovereign of the country in which a technique is owned sets the price at which foreign producers can use it. This price depends on the share of the alternative techniques that the controlling country also controls, so that a country has less effective technology when control lies abroad and, for a given share controlled abroad, when foreign control is concentrated. Technological vulnerability, which measures the effective technology tha",
+      "source_url": "https://cepr.org/publications/dp22230",
+      "doi": "",
+      "aliases": [
+        "cepr:22230"
+      ],
+      "first_public_date": "2026-11-29",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22230"
+        }
+      ],
+      "id": "p_fc4e8a01f99995",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Lost in Transition: Financial Barriers to New Technologies -- by Philippe Aghion, Antonin Bergeaud, Maarten De Ridder, John Van Reenen",
+      "authors": [],
+      "abstract": "Advanced economies are reshaped by transitions from old to new technological paradigms. These transitions rely on complementary innovations that spread new technologies across industries. What happens when a financial crisis disrupts investment in these innovations? Using a Schumpeterian endogenous growth model with financial frictions, we show that investment in new technologies is more sensitive to tighter financial conditions than investment in mature technologies. The key mechanism is path dependence: firms build expertise in the technologies they previously developed, leading young firms ",
+      "source_url": "https://www.nber.org/papers/w36061#fromrss",
+      "doi": "10.3386/w36061",
+      "aliases": [
+        "doi:10.3386/w36061",
+        "nber:w36061"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36061#fromrss"
+        }
+      ],
+      "id": "p_e0ca447b37080f",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Food Systems and the Wealth of Nations: Food, Nitrogen, People and Power over Twelve Thousand Years -- by Jeffrey D. Sachs",
+      "authors": [],
+      "abstract": "For twelve thousand years, the size and distribution of humanity were set less by land area than by the means of replacing the nitrogen each harvest removed. This paper classifies food systems by how they replaced it: fallow, manure, sown legumes, flooding and paddy, human excreta and, after 1913, industrial fertilizer. It maps them on the HYDE 3.5 grid from 100 CE to 1900 and tests implied yields and densities against historical records. Population was checked mainly by high mortality, not by land scarcity. Surplus per farm household was similar across systems, but surplus per square kilomete",
+      "source_url": "https://www.nber.org/papers/w36062#fromrss",
+      "doi": "10.3386/w36062",
+      "aliases": [
+        "doi:10.3386/w36062",
+        "nber:w36062"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36062#fromrss"
+        }
+      ],
+      "id": "p_0b51fa46cb4738",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Trade Dynamics When Tariffs are not Tariffs -- by George A. Alessandria, Shafaat Yar Khan, Armen Khederlarian, Kim J. Ruhl, Joseph B. Steinberg",
+      "authors": [],
+      "abstract": "We show that the response of U.S. imports to the tariff increases in the second Trump administration depends on the legal statute used to implement the tariffs. Imports of goods that received tariff increases in 2025 under the IEEPA statute—which were subsequently refunded with interest—fell less than imports of goods tariffed under Section 232 over the same period. We argue that the smaller elasticity of imports to IEEPA tariffs can be attributed to importers placing a positive probability on a refund, thereby reducing the expected tariff used in making decisions. Consistent with this view, w",
+      "source_url": "https://www.nber.org/papers/w36063#fromrss",
+      "doi": "10.3386/w36063",
+      "aliases": [
+        "doi:10.3386/w36063",
+        "nber:w36063"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36063#fromrss"
+        }
+      ],
+      "id": "p_b7ed5a9d86d520",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Managing Drug Use Through Administrative Burden: Evidence from Medicaid -- by Abby E. Alpert, Ruochen Sun",
+      "authors": [],
+      "abstract": "Social safety net programs that allocate benefits to low-income individuals typically rely on administrative hurdles, rather than prices, to ration access. We study the impact of prior authorization, one of the most widely used non-price mechanisms for managing prescription drug use in Medicaid. We introduce a Regression-Discontinuity (RD) design leveraging age-based discontinuities in prior authorization restrictions to isolate its impact on utilization from other features of insurance design. Children below (or above) a certain age must obtain prior authorization for the same drugs that chil",
+      "source_url": "https://www.nber.org/papers/w36064#fromrss",
+      "doi": "10.3386/w36064",
+      "aliases": [
+        "doi:10.3386/w36064",
+        "nber:w36064"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36064#fromrss"
+        }
+      ],
+      "id": "p_bb4e288053b8ec",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Easy to Collect, Costly to Bear: Mobile Money Taxation and Network Spillovers in Tanzania -- by Youssef Benzarti, Santiago Garriga, Darío Tortarolo",
+      "authors": [],
+      "abstract": "This paper provides evidence that a tax on mobile money transactions shrinks its base by a third, that the base responds to whether it is taxed rather than to how much, and that the damage spreads through the payment network to users and payments that are not taxed. First, using the complete transaction records of Tanzania's three largest providers around a levy on transfers and withdrawals introduced in July 2021, we show that the levy reduces the volume of taxed transactions by 23 percent and their average value by 13 percent relative to untaxed transactions, an elasticity of about 10. Secon",
+      "source_url": "https://www.nber.org/papers/w36065#fromrss",
+      "doi": "10.3386/w36065",
+      "aliases": [
+        "doi:10.3386/w36065",
+        "nber:w36065"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36065#fromrss"
+        }
+      ],
+      "id": "p_07bf72010bf0bf",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "A Macroeconomic Model of the Cross-Section of Currencies -- by Aleksei Oskolkov, Diego J. Perez",
+      "authors": [],
+      "abstract": "We study the cross-section of currencies using a macroeconomic model that admits a two-factor structure of exchange rates. The factors combine global output shocks and financial shocks that reprice risk. Countries’ exposures depend on their commodity exports and dollar asset holdings. Estimating the model-implied factor structure, we find substantial heterogeneity in the drivers of dollar exchange rates. Currencies of economies with high commodity exposure or low dollar assets respond to global output and risk shocks, whereas those of countries with low commodity exposure and high dollar asset",
+      "source_url": "https://www.nber.org/papers/w36066#fromrss",
+      "doi": "10.3386/w36066",
+      "aliases": [
+        "doi:10.3386/w36066",
+        "nber:w36066"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36066#fromrss"
+        }
+      ],
+      "id": "p_5940de783e50b2",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Who Benefits from Remote Work? -- by Abhinav Gupta, Arpit Gupta, Elena Simintzi",
+      "authors": [],
+      "abstract": "We examine how remote work affects productivity and employment outcomes for firms at different stages of their lifecycle. Using an instrumental variables design based on pre-pandemic occupational remote work suitability, we find the productivity benefits of remote work are higher for startups than established firms. This differential is consistent with two channels: labor market scaling and equity compensation. Remote startups experience substantially higher hiring rates than remote established firms, overcoming geographical hiring constraints for talent acquisition, and may align incentives f",
+      "source_url": "https://www.nber.org/papers/w36067#fromrss",
+      "doi": "10.3386/w36067",
+      "aliases": [
+        "doi:10.3386/w36067",
+        "nber:w36067"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36067#fromrss"
+        }
+      ],
+      "id": "p_29f8fe2ae4b3ce",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Middle Powers and a Rupturing Global Order -- by George Cui, Nicolas Fernandez-Arias, Pierre-Olivier Gourinchas, Gee Hee Hong, Nan Li, Andrea F. Presbitero, Petia Topalova, Shihangyin (Frank) Zhang, Robert Zymek",
+      "authors": [],
+      "abstract": "Can middle powers—economies that are not large enough to be great powers themselves, but capable of influencing global outcomes through cooperation and coalition building—sustain trade cooperation if trade fragmentation were to intensify? We find that following the April 2025 US tariff announcement many middle powers strengthened trade ties and expanded preferential trade agreements among themselves while reducing their exposure to the US. Using a quantitative trade model, we show that a coalition of middle powers can raise its welfare in a hypothetical environment in which economies set tarif",
+      "source_url": "https://www.nber.org/papers/w36068#fromrss",
+      "doi": "10.3386/w36068",
+      "aliases": [
+        "doi:10.3386/w36068",
+        "nber:w36068"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36068#fromrss"
+        }
+      ],
+      "id": "p_41db4318d759c3",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility -- by Zachary Ward",
+      "authors": [],
+      "abstract": "A prominent view holds that social mobility is largely indistinguishable from genetic inheritance (Clark 2023). In this model, parents pass social status through the genes they transmit rather than the environments they provide. Differences in observed social mobility across time and place therefore reflect differences in assortative mating, heritability, and measurement error. I test thirteen predictions of this model using linked U.S. census records for over 50 million white Americans from 1850 to 1940. Most predictions fail. First, the model is internally inconsistent. Because the model mec",
+      "source_url": "https://www.nber.org/papers/w36069#fromrss",
+      "doi": "10.3386/w36069",
+      "aliases": [
+        "doi:10.3386/w36069",
+        "nber:w36069"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36069#fromrss"
+        }
+      ],
+      "id": "p_c2f71ebdce13e3",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Eliminating Limits: How Removing Asset and Income Tests Affects Older Households’ SNAP Participation -- by Melissa McInerney, Melinda S. Morrill, De Fen Hsu",
+      "authors": [],
+      "abstract": "One in five older households with gross income below 115% FPL have assets exceeding the federal SNAP limit. Most states have an additional eligibility pathway with looser criteria. Our simulations show these Broad-Based Categorical Eligibility (BBCE) expansions nearly double eligibility among older households. Leveraging staggered state adoptions, we find expansions increase older household SNAP participation by 25%. We find no evidence of increased participation among households eligible under federal rules. Rather, the largest relative impacts are among households with gross income of 115-20",
+      "source_url": "https://www.nber.org/papers/w36070#fromrss",
+      "doi": "10.3386/w36070",
+      "aliases": [
+        "doi:10.3386/w36070",
+        "nber:w36070"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36070#fromrss"
+        }
+      ],
+      "id": "p_9f9dd826e34c1f",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Who Wants Carbon Offsets? And Why It Matters -- by Matthew J. Kotchen, Andrew J. Vogt",
+      "authors": [],
+      "abstract": "Markets for carbon offsets suffer from “non-additionality,” meaning that emissions reductions would have occurred even absent the market. This has led to debate about whether carbon offsets support or undermine efforts to address climate change. We develop a model with asymmetric information about offset quality (i.e., additionality) that also captures distinctive demand-side features of these markets: offsets are not the only way to reduce emissions; buyers may differ in the degree to which they care about offset quality; demand for offsets is derived from willingness to pay for perceived emi",
+      "source_url": "https://www.nber.org/papers/w36071#fromrss",
+      "doi": "10.3386/w36071",
+      "aliases": [
+        "doi:10.3386/w36071",
+        "nber:w36071"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36071#fromrss"
+        }
+      ],
+      "id": "p_01120df5f4acf0",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Union Earnings Gaps and Membership Dynamics -- by Henry S. Farber, Stephen Machin",
+      "authors": [],
+      "abstract": "This paper revisits estimation of the union-nonunion earnings gap based on the experience of job losers in the 1994-2024 Displaced Workers Survey (DWS). A central focus is placed on earnings changes associated with union status changes for full-time private sector job losers who find a new full-time private sector job. An important feature of the analysis is that we directly account for classification error in union status in order to correct the attenuation of estimates of the earnings gap. This is particularly serious when measuring earnings changes associated with union status changes in lo",
+      "source_url": "https://www.nber.org/papers/w36072#fromrss",
+      "doi": "10.3386/w36072",
+      "aliases": [
+        "doi:10.3386/w36072",
+        "nber:w36072"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36072#fromrss"
+        }
+      ],
+      "id": "p_6d44355066e429",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Competitive Effects of Vertical Integration Under Uncertainty and Incomplete Insurance -- by Ali Hortaçsu, Keisuke Ito, Eric Richert",
+      "authors": [],
+      "abstract": "Vertical integration is often thought to mitigate market power in electricity markets, since integrated generators serving retail demand have less incentive to raise wholesale prices. We show integration can be anti-competitive when firms are risk averse and limited to standard forward contracts, which hedge fixed quantities and incompletely insure demand shocks. To hedge retail obligations, integrated firms buy forward contracts, creating an incentive to raise wholesale price. Using unit-hour auction data, we find integrated firms hold large long positions and bid less competitively than gene",
+      "source_url": "https://www.nber.org/papers/w36073#fromrss",
+      "doi": "10.3386/w36073",
+      "aliases": [
+        "doi:10.3386/w36073",
+        "nber:w36073"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36073#fromrss"
+        }
+      ],
+      "id": "p_b9766feee0fdc3",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "The Impact of Medicare on Life Expectancy -- by Andrew Goodman-Bacon, Charles Hutchinson, Adriana Lleras-Muney, Joseph Price, Dahai Yue",
+      "authors": [],
+      "abstract": "This paper estimates the causal effects of Medicare on mortality rates and life expectancy among the program’s early recipients. We construct a new dataset of more than 26 million white individuals from the 1940 census who are linked to a death record through the FamilySearch Family Tree. We use Medicare’s introduction in 1966 to identify its effects on mortality rates for cohorts born between 1885 and 1915 using two pre-specified reduced-form designs: an interrupted time series and a staggered difference-in-differences. We combine short-run reduced-form estimates with a model of cohort mortal",
+      "source_url": "https://www.nber.org/papers/w36074#fromrss",
+      "doi": "10.3386/w36074",
+      "aliases": [
+        "doi:10.3386/w36074",
+        "nber:w36074"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36074#fromrss"
+        }
+      ],
+      "id": "p_68d5d4d8c5f5e9",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States -- by Melissa Schettini Kearney, Riley Wilson, Alden Q. Barson",
+      "authors": [],
+      "abstract": "Young adults today are much less likely to be married or have children as compared to similarly aged adults in previous decades. To shed light on these trends, we conducted a survey designed to elicit views toward marriage, children, and life priorities of nearly 8,000 adults in the United States. Survey responses reveal that among never-married adults ages 25 to 34 without children, most view marriage favorably and would like to get married, but few respondents feel a sense of urgency about doing so. A smaller share of respondents is interested in having children, and the desire to have child",
+      "source_url": "https://www.nber.org/papers/w36075#fromrss",
+      "doi": "10.3386/w36075",
+      "aliases": [
+        "doi:10.3386/w36075",
+        "nber:w36075"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36075#fromrss"
+        }
+      ],
+      "id": "p_c126f38c39cbbf",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Gender Disparities in the Welfare Effect of the Minimum Wage -- by Decio Coviello, Erika Deserranno, Nicola Persico",
+      "authors": [],
+      "abstract": "We study how women and men working in the same minimum-wage supported job respond to, and benefit from, a minimum wage increase. Using administrative data from a major US retailer, we find that the welfare of women increases less with the minimum wage hike than that of men, even though both attain comparable pay raises. We show that this occurs because women exert more effort in response to the minimum wage increase, driven by their greater need for job retention due to less favorable outside options. This evidence points to a generalizable mechanism whereby disparities outside the firm accoun",
+      "source_url": "https://www.nber.org/papers/w36076#fromrss",
+      "doi": "10.3386/w36076",
+      "aliases": [
+        "doi:10.3386/w36076",
+        "nber:w36076"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36076#fromrss"
+        }
+      ],
+      "id": "p_7be2e4cf355a33",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Intermediaries, Quality Incentives, and Upgrading along Supply Chains -- by Jie Bai, Lauren F. Bergquist, Ameet Morjaria, Russell Morton, Yulu Tang",
+      "authors": [],
+      "abstract": "Many low-income countries remain concentrated in low-quality production despite substantial quality premiums in world markets. We study how domestic intermediaries shape incentives for quality upgrading and where it occurs along supply chains. In Uganda's coffee industry, we collect transaction-level prices and lab-based quality measures along the chain. We document that the quality premium falls by roughly half from the export gate to the farm gate. We develop a model in which intermediaries' buyer power and their own upgrading can both compress the premium. Buyer power distorts upgrading inc",
+      "source_url": "https://www.nber.org/papers/w36077#fromrss",
+      "doi": "10.3386/w36077",
+      "aliases": [
+        "doi:10.3386/w36077",
+        "nber:w36077"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36077#fromrss"
+        }
+      ],
+      "id": "p_1bea46d8eb33ee",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Algorithms for Predictive Analytics: Communication, Privacy and Weights -- by Weili Ding, Steven F. Lehrer, Tian Xie",
+      "authors": [],
+      "abstract": "Developing regulations and informing individuals on how machine learning algorithms make decisions requires a transparent metric that provides interpretable information. We propose prediction weights that measure the contribution of each observation’s outcome variable in the underlying training dataset when generating a prediction. We derive prediction weight formulas for popular econometric methods and machine learning strategies. Using data from both the film industry and housing markets, we demonstrate how prediction weights can be communicated without providing the underlying technical det",
+      "source_url": "https://www.nber.org/papers/w36078#fromrss",
+      "doi": "10.3386/w36078",
+      "aliases": [
+        "doi:10.3386/w36078",
+        "nber:w36078"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36078#fromrss"
+        }
+      ],
+      "id": "p_c739a182a51d82",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Nonwage Benefits at Small Firms: Evidence from Payroll Records -- by Adam Bloomfield, Nich Tremper, Sita Slavov",
+      "authors": [],
+      "abstract": "This paper provides new evidence on nonwage benefit provision at small firms using administrative payroll-platform data for 598,549 firms from 2018 through the third quarter of 2025. We construct quarterly firm-level indicators for health-related benefits, retirement benefits, and paid leave. Benefit provision is common but far from universal: 40 percent of firms are observed with at least one main benefit category, and prevalence rises sharply with firm size and payroll scale and varies substantially across industries. Among firms whose first benefit is observed after their first observed pay",
+      "source_url": "https://www.nber.org/papers/w36079#fromrss",
+      "doi": "10.3386/w36079",
+      "aliases": [
+        "doi:10.3386/w36079",
+        "nber:w36079"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36079#fromrss"
+        }
+      ],
+      "id": "p_2e5cc86775f03b",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Business Incubators, Training and Entrepreneurship: Short-Term Evidence from Ghana -- by Ama B. Abeberese, Patrick O. Asuming, Ritam Chaurey",
+      "authors": [],
+      "abstract": "There has been a rise in business incubators worldwide, reflecting the view that entrepreneurship is a catalyst for growth. We conduct a randomized controlled trial to evaluate the effect of a six-month university-based incubator training program in Ghana for students interested in starting a business. Six months after the program ended, treated students were more likely to have started an operational business and reported improved business knowledge. These findings suggest that training programs can be an important channel through which incubators support entrepreneurship.",
+      "source_url": "https://www.nber.org/papers/w36080#fromrss",
+      "doi": "10.3386/w36080",
+      "aliases": [
+        "doi:10.3386/w36080",
+        "nber:w36080"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36080#fromrss"
+        }
+      ],
+      "id": "p_78194f60b6d423",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "External Stakeholders and the Rigor of Entrepreneurial Experimentation -- by Jennifer L. Kao, Abhishek Nagaraj",
+      "authors": [],
+      "abstract": "Startups rely on early-stage experimentation to establish the value of their ideas. They must choose between cheaper but less rigorous tests that confirm optimistic priors and more rigorous tests that better reveal their venture’s potential. Building on the recent Bayesian Entrepreneurship literature, we investigate the extent to which the rigor of these experiments depends on the degree to which external stakeholders, who are less optimistic than founders, can influence startup decision-making. We examine this prediction in the biopharmaceutical industry, where startups can choose between mor",
+      "source_url": "https://www.nber.org/papers/w36081#fromrss",
+      "doi": "10.3386/w36081",
+      "aliases": [
+        "doi:10.3386/w36081",
+        "nber:w36081"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36081#fromrss"
+        }
+      ],
+      "id": "p_24f8ff64506078",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Decision Theory with Degree of Membership in the State Space -- by Jeff Dominitz, Charles F. Manski",
+      "authors": [],
+      "abstract": "Classical decision theory considers a decision maker (DM) who faces a choice set C and believes that the true state of nature s* lies in a state space S. An objective function w(∙, ∙): C × S → R¹ maps actions and states into welfare. The DM wants to maximize w(∙, s*) but does not know s*. The state space specifies a labeled set of possible states. Possibility is binary: every state in S is possible and no state outside of S is possible. Thinking that this binary perspective on possibility is too rigid, we generalize the classical theory. We begin with a universe of labeled states U and a resid",
+      "source_url": "https://www.nber.org/papers/w36082#fromrss",
+      "doi": "10.3386/w36082",
+      "aliases": [
+        "doi:10.3386/w36082",
+        "nber:w36082"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36082#fromrss"
+        }
+      ],
+      "id": "p_c422009071d7b3",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation -- by Oded Galor",
+      "authors": [],
+      "abstract": "Why haven't advances in AI accelerated aggregate productivity growth? Could an apparently stable balanced-growth regime conceal an impending phase transition that would trigger the Third Great Transition in human history, following the Neolithic and Industrial Revolutions? This research advances the hypothesis that the AI Revolution will unleash a phase transition in which the prevailing balanced-growth regime and its gravitational pull will vanish, while a radically faster growth trajectory will emerge as a new attractor, bringing about a profound metamorphosis of the growth process. It advan",
+      "source_url": "https://www.nber.org/papers/w36083#fromrss",
+      "doi": "10.3386/w36083",
+      "aliases": [
+        "doi:10.3386/w36083",
+        "nber:w36083"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36083#fromrss"
+        }
+      ],
+      "id": "p_c89ce02aca35e1",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending -- by Yuriy Gorodnichenko, Philipp Heil",
+      "authors": [],
+      "abstract": "Using a large survey, we provide new evidence on how households use generative AI for macroeconomic information and advice. In a randomized controlled trial, we generate exogenous variation in inflation expectations and in access to a conversation with an AI assistant, allowing us to study how interactions with AI shape behavioral responses to expectations. Respondents mostly ask about their household budgets, and the AI generally recommends cutting back on expenditures. We show that this advice changes how expectations translate into planned and actual spending, so the pass-through from belie",
+      "source_url": "https://www.nber.org/papers/w36084#fromrss",
+      "doi": "10.3386/w36084",
+      "aliases": [
+        "doi:10.3386/w36084",
+        "nber:w36084"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36084#fromrss"
+        }
+      ],
+      "id": "p_2a9a3a96259219",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "All the President's Congressmen: Partisan Bias in Congressional Economic Speeches -- by Martin H. Saavedra",
+      "authors": [],
+      "abstract": "Casual observation suggests that politicians describe the economy using more positive language when their party controls the White House. This paper asks whether this phenomenon is new. Using over 150 years of data, I show that partisan bias in congressional speeches about the economy has existed for at least a century and increased during the 1950s. Republicans and Democrats, as well as members of the House and the Senate, exhibit similar levels of bias, and the bias persists after controlling for politicians' home-state political and economic environments. Partisan bias decreases with years ",
+      "source_url": "https://www.nber.org/papers/w36085#fromrss",
+      "doi": "10.3386/w36085",
+      "aliases": [
+        "doi:10.3386/w36085",
+        "nber:w36085"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36085#fromrss"
+        }
+      ],
+      "id": "p_2eba74c623801e",
+      "discovered_at": "2026-11-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-11-30",
+          "source_id": "nber"
+        }
+      ]
+    },
     {
       "title": "The rise of anti-activist poison pills",
       "authors": [
