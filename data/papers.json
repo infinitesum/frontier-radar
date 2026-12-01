@@ -1,8 +1,1159 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-11-30T09:55:06+00:00",
+  "updated_at": "2026-12-01T17:28:07+00:00",
   "papers": [
+    {
+      "title": "Does market disagreement stifle corporate innovation?",
+      "authors": [
+        "Dongxing Jia",
+        "Kai Wu",
+        "Ting Yang",
+        "Yue Zhang"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jcorpfin.2026.103108",
+      "doi": "10.1016/j.jcorpfin.2026.103108",
+      "aliases": [
+        "doi:10.1016/j.jcorpfin.2026.103108"
+      ],
+      "first_public_date": "2027-02",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "jcf",
+          "name": "Journal of Corporate Finance",
+          "url": "https://doi.org/10.1016/j.jcorpfin.2026.103108"
+        }
+      ],
+      "id": "p_88ccb4289a9ffa",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "jcf"
+        }
+      ]
+    },
+    {
+      "title": "FinTech lending to borrowers with no credit history",
+      "authors": [
+        "Laura Chioda",
+        "Paul Gertler",
+        "Sean Higgins",
+        "Paolina C. Medina"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jfineco.2026.104413",
+      "doi": "10.1016/j.jfineco.2026.104413",
+      "aliases": [
+        "doi:10.1016/j.jfineco.2026.104413"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "jfe",
+          "name": "Journal of Financial Economics",
+          "url": "https://doi.org/10.1016/j.jfineco.2026.104413"
+        }
+      ],
+      "id": "p_150dab73901c27",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "jfe"
+        }
+      ]
+    },
+    {
+      "title": "DP22236 Beyond the Wisdom of the Crowd:  Concentrated Informed Trading in Earnings Prediction Markets",
+      "authors": [
+        "Wan Chu CHEONG, Ane Tamayo"
+      ],
+      "abstract": "This paper examines who makes decentralized prediction markets informative by studying Polymarket earnings prediction markets, which forecast whether firms will beat earnings benchmarks. Using trade-level data, we show that prediction accuracy is concentrated among a small number of large traders, or whales, who substantially outperform other participants. This advantage is not explained by persistent trader skill or by firms’ tendency to beat analyst expectations as whales are equally accurate in earnings miss markets. Their performance does not appear to rely on market-driven public signals ",
+      "source_url": "https://cepr.org/publications/dp22236",
+      "doi": "",
+      "aliases": [
+        "cepr:22236"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "working-paper",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22236"
+        }
+      ],
+      "id": "p_3cac9482fa77e4",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22235 Procurement without Priors: A Simple Mechanism and its Notable Performance",
+      "authors": [
+        "Dirk Bergemann, Tibor Heumann, Stephen Morris"
+      ],
+      "abstract": "How should a buyer design procurement mechanisms when suppliers’ costs are unknown, and the buyer does not have a prior? We demonstrate that simple mechanisms – which share a constant fraction of the buyer’s utility with the seller – allow the buyer to realize a guaranteed positive fraction of the efficient social surplus for every convex cost function. Moreover, a judicious choice of the share based on the known demand attains the largest surplus-ratio guarantee achievable by any deterministic mechanism, however complex, across all such cost functions. Similar results hold in related nonlinea",
+      "source_url": "https://cepr.org/publications/dp22235",
+      "doi": "",
+      "aliases": [
+        "cepr:22235"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22235"
+        }
+      ],
+      "id": "p_2c6e09fbd37b1d",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22234 Patent Vouchers as Innovation Incentives: Theory and Evidence from Europe",
+      "authors": [
+        "Pierre Dubois, Paul-Henri Moisson, Jean Tirole"
+      ],
+      "abstract": "A patent voucher grants the innovator a transferable right to extend market exclusivity. Although policy interest in such instruments is rising, little is known about their efficiency relative to conventional cash prizes. We develop a theoretical framework to compare the social cost of rewarding innovation with cash versus a voucher. Using comprehensive pharmaceutical sales data from 15 European countries, we provide the first empirical evaluation of voucher schemes. Our results show that in most countries, patent vouchers impose a lower cost in terms of social surplus than the incentive-equiv",
+      "source_url": "https://cepr.org/publications/dp22234",
+      "doi": "",
+      "aliases": [
+        "cepr:22234"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22234"
+        }
+      ],
+      "id": "p_a5dd14e412ce48",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "ANNOUNCEMENTS",
+      "authors": [],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1111/jofi.70020",
+      "doi": "10.1111/jofi.70020",
+      "aliases": [
+        "doi:10.1111/jofi.70020"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jf",
+          "name": "The Journal of Finance",
+          "url": "https://doi.org/10.1111/jofi.70020"
+        }
+      ],
+      "id": "p_034a9e83ea8284",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "jf"
+        }
+      ]
+    },
+    {
+      "title": "AMERICAN FINANCE ASSOCIATION",
+      "authors": [],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1111/jofi.70057",
+      "doi": "10.1111/jofi.70057",
+      "aliases": [
+        "doi:10.1111/jofi.70057"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jf",
+          "name": "The Journal of Finance",
+          "url": "https://doi.org/10.1111/jofi.70057"
+        }
+      ],
+      "id": "p_be6a306680a505",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "jf"
+        }
+      ]
+    },
+    {
+      "title": "ISSUE INFORMATION",
+      "authors": [],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1111/jofi.70056",
+      "doi": "10.1111/jofi.70056",
+      "aliases": [
+        "doi:10.1111/jofi.70056"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jf",
+          "name": "The Journal of Finance",
+          "url": "https://doi.org/10.1111/jofi.70056"
+        }
+      ],
+      "id": "p_306be0da10f366",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "jf"
+        }
+      ]
+    },
+    {
+      "title": "Validating Hospital Quality Indicators and the Causal Effect of Hospital Closures",
+      "authors": [
+        "Amitabh Chandra",
+        "Maurice Dalton",
+        "Douglas O. Staiger"
+      ],
+      "abstract": "We evaluate the validity of commonly used hospital quality indicators using hospital closures that reallocate large numbers of patients to hospitals of different quality. Using over 20 years of Medicare claims for over 30 million patients admitted with five common diagnoses, we find that hospital quality indicators overstate the causal impact of hospitals on mortality and readmission rates by less than 10 percent but overstate hospital impacts on inpatient cost and length of stay by closer to 40 percent. On average, hospital closures reduce patient mortality by shifting patients to higher-qual",
+      "source_url": "https://doi.org/10.1257/aer.20231366",
+      "doi": "10.1257/aer.20231366",
+      "aliases": [
+        "doi:10.1257/aer.20231366"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20231366"
+        }
+      ],
+      "id": "p_7671c4ab9fa024",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Difference-in-Differences with a Continuous Treatment",
+      "authors": [
+        "Brantly Callaway",
+        "Andrew Goodman-Bacon",
+        "Pedro H. C. Sant’Anna"
+      ],
+      "abstract": "This paper analyzes difference-in-differences designs with a continuous treatment. We show that treatment-on-the-treated parameters are identified under a parallel trends assumption analogous to the binary treatment case. However, comparing these parameters across treatments is challenging because parallel trends does not rule out selection on treated outcomes. We discuss alternative, typically stronger, assumptions that eliminate selection bias. We show that popular two-way fixed effects estimands admit multiple interpretations, depending on the underlying causal building block, all having im",
+      "source_url": "https://doi.org/10.1257/aer.20240137",
+      "doi": "10.1257/aer.20240137",
+      "aliases": [
+        "doi:10.1257/aer.20240137"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20240137"
+        }
+      ],
+      "id": "p_f26a07765ed8b7",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Retraction of “The Long-Term Effects of Management and Technology Transfers”",
+      "authors": [],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1257/aer.2026notice",
+      "doi": "10.1257/aer.2026notice",
+      "aliases": [
+        "doi:10.1257/aer.2026notice"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.2026notice"
+        }
+      ],
+      "id": "p_ab58176ebb3e97",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Becoming Legible to the State: The Necessary but Not Sufficient Role of Identification in Taxation",
+      "authors": [
+        "Oyebola Okunogbe"
+      ],
+      "abstract": "Many lower-income countries know little about their citizens and their tax bases, hindering effective taxation. This paper studies the impact of making the tax base more “legible” to the state and signaling this legibility to taxpayers. Leveraging a new digital property database, a randomized experiment in Liberia finds that including identifying information (owners’ names and property photographs) in tax notices quadruples the likelihood of payment from 2 percent to over 8 percent, but only when the notice also details noncompliance penalties. Effects of the intervention persist to the fourth",
+      "source_url": "https://doi.org/10.1257/aer.20230586",
+      "doi": "10.1257/aer.20230586",
+      "aliases": [
+        "doi:10.1257/aer.20230586"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "journal",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20230586"
+        }
+      ],
+      "id": "p_8a9b6c958fd057",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Investment, Emissions, and Reliability in Electricity Markets",
+      "authors": [
+        "Jonathan T. Elliott"
+      ],
+      "abstract": "This paper explores how to reduce emissions from electricity generation while preventing blackouts. Wind and solar are zero-emissions but intermittent, which can lead to blackouts if the entry of renewables causes more reliable power plants to retire. I build a structural dynamic oligopoly model of investment in generators of different energy sources. Using data from Western Australia, I show that a combination of carbon taxes and capacity subsidies substantially reduces emissions while keeping reliable generators from retiring, thereby maintaining a low risk of blackouts. I also explore the i",
+      "source_url": "https://doi.org/10.1257/aer.20240168",
+      "doi": "10.1257/aer.20240168",
+      "aliases": [
+        "doi:10.1257/aer.20240168"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20240168"
+        }
+      ],
+      "id": "p_b59c7637a0e130",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Optimal Monetary Policy during a Cost of Living Crisis",
+      "authors": [
+        "Alan Olivi",
+        "Vincent Sterk",
+        "Dajana Xhani"
+      ],
+      "abstract": "How should monetary policy respond to sectoral shocks in a world where consumption baskets vary systematically across households? We present a multisector New Keynesian model with generalized, nonhomothetic preferences and inequality. The output gap is governed by a marginal consumer price index (MCPI) rather than the regular CPI. Policy trade-offs are shaped by a novel wedge in the New Keynesian Phillips curve (NKPC). Analytical results and quantitative simulations show that, following negative shocks to necessity sectors, the NKPC is shifted upward, increasing CPI inflation but decreasing th",
+      "source_url": "https://doi.org/10.1257/aer.20240338",
+      "doi": "10.1257/aer.20240338",
+      "aliases": [
+        "doi:10.1257/aer.20240338"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "journal",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20240338"
+        }
+      ],
+      "id": "p_8949cee840b789",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "The Inflation Accelerator",
+      "authors": [
+        "Andres Blanco",
+        "Corina Boar",
+        "Callum Jones",
+        "Virgiliu Midrigan"
+      ],
+      "abstract": "We develop a tractable sticky price model where the fraction of price changes evolves endogenously over time and increases with inflation, consistent with the evidence. Assuming firms sell multiple products and choose how many—but not which—prices to adjust each period, our model admits exact aggregation and reduces to a single-equation extension of the Calvo model. The model features a powerful inflation accelerator—a feedback loop between inflation and the fraction of price changes—which significantly increases the slope of the Phillips curve during periods of high inflation. (JEL E23, E31, ",
+      "source_url": "https://doi.org/10.1257/aer.20250446",
+      "doi": "10.1257/aer.20250446",
+      "aliases": [
+        "doi:10.1257/aer.20250446"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "journal",
+      "discipline": "macro",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20250446"
+        }
+      ],
+      "id": "p_681ccfd5b057bb",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Patient Costs and Physicians’ Information",
+      "authors": [
+        "Michael J. Dickstein",
+        "Jihye Jeon",
+        "Eduardo Morales"
+      ],
+      "abstract": "Health plans in the United States increasingly use cost sharing to steer demand for prescription drugs. However, the effectiveness of these incentives depends both on physicians’ price sensitivity and their knowledge of patient costs. We employ a moment inequality model to identify physician preferences without fully specifying their information. Applying this model to diabetes care, we find that physicians generally lack detailed price information and are more price sensitive than full-information models imply. We also identify substantial heterogeneity in preferences and information by physi",
+      "source_url": "https://doi.org/10.1257/aer.20231717",
+      "doi": "10.1257/aer.20231717",
+      "aliases": [
+        "doi:10.1257/aer.20231717"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20231717"
+        }
+      ],
+      "id": "p_1fc15510ba7262",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Disentangling Exploration from Exploitation",
+      "authors": [
+        "Alessandro Lizzeri",
+        "Eran Shmaya",
+        "Leeat Yariv"
+      ],
+      "abstract": "Starting from Robbins (1952), the literature on experimentation via multi-armed bandits has wed exploration and exploitation. Nonetheless, in many applications, agents’ exploration and exploitation need not be intertwined. A policymaker may assess new policies different from the status quo; an investor may evaluate projects outside her portfolio. We characterize the optimal experimentation policy when exploration and exploitation are disentangled in the case of Poisson bandits with fully revealing news, considering news structures that allow both good and bad news. The optimal policy features ",
+      "source_url": "https://doi.org/10.1257/aer.20241283",
+      "doi": "10.1257/aer.20241283",
+      "aliases": [
+        "doi:10.1257/aer.20241283"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20241283"
+        }
+      ],
+      "id": "p_92f02df7e10256",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "The Long-Term Effects of Management and Technology Transfers: Comment",
+      "authors": [
+        "Davide Cantoni"
+      ],
+      "abstract": "Giorcelli (2019) studies a management training program in post-WWII Italy, claiming it was limited to five Italian provinces and allowed 1,275 managers to participate in study trips to the United States. Drawing on the secondary literature and the archives cited in the paper, I find no evidence supporting these claims: The program was substantially smaller, with no sign of geographic limitation. The archival records on the participating firms and individuals could not be located. Several images of 1950s documents provided by the author in response to this comment show features of digital types",
+      "source_url": "https://doi.org/10.1257/aer.20250473",
+      "doi": "10.1257/aer.20250473",
+      "aliases": [
+        "doi:10.1257/aer.20250473"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20250473"
+        }
+      ],
+      "id": "p_7a12794d720f9d",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Generalized Double Auctions: Maximizing Welfare Guarantees in Bilateral Trade",
+      "authors": [
+        "Wanchang Zhang"
+      ],
+      "abstract": "This paper studies robust mechanism design in bilateral trade under limited information. I introduce a new class of mechanisms in which the buyer and seller submit a bid and an ask, and trade occurs when the bid-ask difference exceeds a random spread drawn from a publicly known distribution. Conditional on trade, the asset is sold at the midpoint price, and each trader pays the same commission, which depends on the bid-ask difference through a function determined by the random spread distribution. I show that these mechanisms, termed generalized double auctions, are strategy proof and include ",
+      "source_url": "https://doi.org/10.1257/aer.20240699",
+      "doi": "10.1257/aer.20240699",
+      "aliases": [
+        "doi:10.1257/aer.20240699"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "journal",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20240699"
+        }
+      ],
+      "id": "p_a812e33e00316b",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Default and Interest Rate Shocks: Renegotiation Matters",
+      "authors": [
+        "Victor Almeida",
+        "Carlos Esquivel",
+        "Timothy J. Kehoe",
+        "Juan Pablo Nicolini"
+      ],
+      "abstract": "We develop a sovereign default model with debt renegotiation in which interest rate shocks affect default incentives through two mechanisms. Under the standard mechanism, higher interest rates tighten the government's budget constraint. Under the renegotiation mechanism, higher rates increase lenders’ opportunity cost of holding delinquent debt, which makes lenders accept larger haircuts and makes default more attractive for the government. We argue that our novel renegotiation mechanism reconciles standard sovereign default models with the narrative that the sharp increase in the real interes",
+      "source_url": "https://doi.org/10.1257/aer.20241072",
+      "doi": "10.1257/aer.20241072",
+      "aliases": [
+        "doi:10.1257/aer.20241072"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "journal",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20241072"
+        }
+      ],
+      "id": "p_407b379ce03d5b",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Front Matter",
+      "authors": [],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1257/aer.116.12.i",
+      "doi": "10.1257/aer.116.12.i",
+      "aliases": [
+        "doi:10.1257/aer.116.12.i"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.116.12.i"
+        }
+      ],
+      "id": "p_5582b2aa6a3b9e",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Predictably Unpredictable Inspections",
+      "authors": [
+        "Ashvin Gandhi",
+        "Andrew Olenski",
+        "Maggie Shi"
+      ],
+      "abstract": "Inspections are a common tool for acquiring information and incentivizing compliance. Though typically unannounced, they often follow a predictable schedule. We study how this predictability shapes firm effort and patient outcomes in US nursing homes. Nursing homes “slack” in the low-risk period following an inspection and ramp up effort as their next inspection approaches. Patient survival mirrors this pattern, suggesting meaningful consequences for care quality. We embed these estimates in a dynamic model capturing how inspection regimes incentivize effort and reveal quality. Unpredictabilit",
+      "source_url": "https://doi.org/10.1257/aer.20251956",
+      "doi": "10.1257/aer.20251956",
+      "aliases": [
+        "doi:10.1257/aer.20251956"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20251956"
+        }
+      ],
+      "id": "p_b856d98cf4235b",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "The Roles of Borrower Private Information and Mortgage Relief Design in Foreclosure Prevention",
+      "authors": [
+        "Lauri Kytömaa"
+      ],
+      "abstract": "Abstract I study frictions that prevent financial institutions from granting debt relief to struggling borrowers in the U.S. residential mortgage market. I contribute to a growing literature on selection markets in industrial organization by exploring how asymmetric information, transaction costs, and aid generosity associated with granting debt relief affect mortgage foreclosure outcomes. To disentangle these mechanisms, I introduce a structural model in which banks decide whether to offer debt relief to potentially distressed borrowers when processing relief is costly and borrowers hold priv",
+      "source_url": "https://doi.org/10.1093/restud/rdag126",
+      "doi": "10.1093/restud/rdag126",
+      "aliases": [
+        "doi:10.1093/restud/rdag126"
+      ],
+      "first_public_date": "2026-12-01",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "restud",
+          "name": "The Review of Economic Studies",
+          "url": "https://doi.org/10.1093/restud/rdag126"
+        }
+      ],
+      "id": "p_b16eb3978aba47",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "restud"
+        }
+      ]
+    },
+    {
+      "title": "Ranking pension reforms",
+      "authors": [
+        "Andreas Haller"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jpubeco.2026.105830",
+      "doi": "10.1016/j.jpubeco.2026.105830",
+      "aliases": [
+        "doi:10.1016/j.jpubeco.2026.105830"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jpub",
+          "name": "Journal of Public Economics",
+          "url": "https://doi.org/10.1016/j.jpubeco.2026.105830"
+        }
+      ],
+      "id": "p_55b651610aaa43",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "jpub"
+        }
+      ]
+    },
+    {
+      "title": "Demand for privacy from the U.S. Government: Evidence from the census income question",
+      "authors": [
+        "Zoë Cullen",
+        "Tom Nicholas"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jpubeco.2026.105827",
+      "doi": "10.1016/j.jpubeco.2026.105827",
+      "aliases": [
+        "doi:10.1016/j.jpubeco.2026.105827"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "jpub",
+          "name": "Journal of Public Economics",
+          "url": "https://doi.org/10.1016/j.jpubeco.2026.105827"
+        }
+      ],
+      "id": "p_cf080b5ab61955",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "jpub"
+        }
+      ]
+    },
+    {
+      "title": "Distance to schools and equal access in school choice systems",
+      "authors": [
+        "Mariana Laverde"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jpubeco.2026.105818",
+      "doi": "10.1016/j.jpubeco.2026.105818",
+      "aliases": [
+        "doi:10.1016/j.jpubeco.2026.105818"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jpub",
+          "name": "Journal of Public Economics",
+          "url": "https://doi.org/10.1016/j.jpubeco.2026.105818"
+        }
+      ],
+      "id": "p_a52abf1a2a5a1b",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "jpub"
+        }
+      ]
+    },
+    {
+      "title": "DP22233 Oligopsony and Minimum Wage in Frictional Labor Markets",
+      "authors": [
+        "Pierre Cahuc, Sara Signorelli, Antonin Bergeaud, Clément Malgouyres"
+      ],
+      "abstract": "We develop a random-search model of many local labor markets in which a finite number of heterogeneous firms strategically post vacancies and workers choose where to search. Market power arising from labor market concentration can amplify or attenuate the inefficiency induced by matching frictions. Estimating the model on 64,270 French local labor markets, defined by occupation and commuting zone, we find that workers' bargaining power is low in every occupational group. Eliminating market power raises wages and lowers profits but has only second-order effects on efficiency: the relevant polic",
+      "source_url": "https://cepr.org/publications/dp22233",
+      "doi": "",
+      "aliases": [
+        "cepr:22233"
+      ],
+      "first_public_date": "2026-11-30",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22233"
+        }
+      ],
+      "id": "p_f48fb3112b179b",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "A Sparsity Test of the Factor Loading Matrix: A Diagnostic Tool in Asset Pricing",
+      "authors": [
+        "Junnan He",
+        "Lingxiao Zhao",
+        "Guofu Zhou"
+      ],
+      "abstract": "Abstract We propose a novel test for sparsity in the factor loading matrix of characteristic-based asset pricing models. The test assesses whether cross-sectional return comovement can be explained by a small number of factors or requires a high-dimensional factor structure. Applying the test to a broad range of models, we find that at least 15 to 110 factors are needed, far exceeding conventional expectations. Our findings provide strong evidence against sparsity in factor loading matrices and challenge the prevailing view that a few factors suffice to explain asset returns, highlighting the ",
+      "source_url": "https://doi.org/10.1093/rfs/hhag102",
+      "doi": "10.1093/rfs/hhag102",
+      "aliases": [
+        "doi:10.1093/rfs/hhag102"
+      ],
+      "first_public_date": "2026-11-30",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "rfs",
+          "name": "The Review of Financial Studies",
+          "url": "https://doi.org/10.1093/rfs/hhag102"
+        }
+      ],
+      "id": "p_de2e2f15dc5ca0",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "rfs"
+        }
+      ]
+    },
+    {
+      "title": "The Polarization Paradox: Why More Connections Can Divide Us",
+      "authors": [
+        "Arthur Campbell",
+        "C Matthew Leister",
+        "Philip Ushchev",
+        "Yves Zenou"
+      ],
+      "abstract": "Abstract On platforms such as Twitter/X, individuals selectively forward the political content that best aligns with their ideological preferences, along networks that have grown increasingly dense. We show that what circulates is shaped by the interaction between this repeated, selective resharing, which we call content filtering, and network density. Individuals and content are of three types (left, middle, right). Centrist content enjoys a pairwise comparison advantage, since extremists prefer it to the opposite extreme. Extreme content enjoys a preference advantage when extremists are nume",
+      "source_url": "https://doi.org/10.1093/qje/qjag062",
+      "doi": "10.1093/qje/qjag062",
+      "aliases": [
+        "doi:10.1093/qje/qjag062"
+      ],
+      "first_public_date": "2026-11-30",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "qje",
+          "name": "The Quarterly Journal of Economics",
+          "url": "https://doi.org/10.1093/qje/qjag062"
+        }
+      ],
+      "id": "p_4d60acec9a5498",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "qje"
+        }
+      ]
+    },
+    {
+      "title": "When Good Products Fail: How False Positives Affect Usage of Novel Screening Technologies",
+      "authors": [
+        "Dinara Akchurina",
+        "Avi Goldfarb"
+      ],
+      "abstract": "We examine how idiosyncratic product failures in the form of false-positive results affect the usage of novel screening technologies through both direct experience and social interactions. Screening technologies are frequently designed to detect high-consequence but low-probability events, which makes the technology’s benefits difficult to observe in the early stages of adoption. Our setting is a large-scale workplace screening initiative using rapid antigen tests (RATs) during the COVID-19 pandemic in Canada. At the time, RATs were a novel technology: inexpensive and fast, but with uncertain ",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.02654",
+      "doi": "10.1287/mnsc.2025.02654",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.02654"
+      ],
+      "first_public_date": "2026-11-30",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.02654"
+        }
+      ],
+      "id": "p_a58a7724ae841a",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Dynamic Contextual Pricing with Doubly Nonparametric Random Utility Models",
+      "authors": [
+        "Elynn Chen",
+        "Xi Chen",
+        "Lan Gao",
+        "Jiayu Li"
+      ],
+      "abstract": "In the evolving landscape of digital commerce, adaptive dynamic pricing strategies are essential for gaining a competitive edge. This paper introduces novel doubly nonparametric random utility models that eschew traditional parametric assumptions used in estimating consumer demand’s mean utility function and noise distribution. Existing nonparametric methods like multiscale distributional nearest neighbors (DNN and TDNN), initially designed for offline regression, face challenges in dynamic online pricing due to design limitations, such as the indirect observability of utility-related variable",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.06457",
+      "doi": "10.1287/mnsc.2024.06457",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.06457"
+      ],
+      "first_public_date": "2026-11-30",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.06457"
+        }
+      ],
+      "id": "p_59c765dc2080ce",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Data-Innovation Complementarity and Firm Growth",
+      "authors": [
+        "Anastassia Fedyk",
+        "Orlando Gomes",
+        "Roxana Mihet",
+        "Kumar Rishabh"
+      ],
+      "abstract": "Data are productive only when firms possess the complementary capabilities needed to secure, process, and redeploy them across activities. We study one such capability: data-innovation complementarity, defined as the extent to which data-security specialists are embedded in a firm’s nonsecurity R&D teams. Using inventor-level patent data, we measure this integration and exploit staggered adoption of U.S. Data Breach Notification Laws, which raise the cost of mishandling personal data. High-complementarity firms respond by increasing patenting, including product, process, and AI innovation, and",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.05255",
+      "doi": "10.1287/mnsc.2025.05255",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.05255"
+      ],
+      "first_public_date": "2026-11-30",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.05255"
+        }
+      ],
+      "id": "p_3a3686e6044329",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Can Customer Ratings Be Discrimination Amplifiers? Evidence from a Gig Economy Platform",
+      "authors": [
+        "Fei Teng",
+        "Tristan L. Botelho",
+        "K. Sudhir"
+      ],
+      "abstract": "This paper investigates whether rating systems generate discriminatory spillovers and act as “discrimination amplifiers.” When platforms display aggregated customer ratings, these “quality metrics” also serve as anchors for future evaluations. Because they embed ratings from biased customers, displayed averages memorialize past discrimination, transmitting it to otherwise unbiased customers and amplifying bias among discriminatory ones. We formalize this mechanism using a stylized analytical model and test it with data from an online labor platform. Allowing for unobserved heterogeneity, we id",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.04384",
+      "doi": "10.1287/mnsc.2024.04384",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.04384"
+      ],
+      "first_public_date": "2026-11-30",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.04384"
+        }
+      ],
+      "id": "p_dd0acdfa51e4ed",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Factor Analysis for Large Nonstationary Panels with Endogenous Missingness and Applications to Causal Inference",
+      "authors": [
+        "Junting Duan",
+        "Markus Pelger",
+        "Ruoxuan Xiong"
+      ],
+      "abstract": "This paper studies the imputation and inference for large-dimensional nonstationary panel data with general missing observations. Our novel method, within-transform-principal component analysis (wi-PCA), transforms the data under endogenous missingness to remove nonstationarities and heterogeneous mean effects before estimating an approximate latent factor structure with PCA. This within-transformation is equivalent to estimating two-way nonstationary fixed effects separately from the latent factor structure. Our approach allows for one of the most general and broadly applicable models for dat",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.07616",
+      "doi": "10.1287/mnsc.2024.07616",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.07616"
+      ],
+      "first_public_date": "2026-11-30",
+      "stage": "journal",
+      "discipline": "methods",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.07616"
+        }
+      ],
+      "id": "p_aac0a98c9cc829",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "State-owned enterprises spillover under imperfect competition",
+      "authors": [
+        "Di Yan",
+        "Halit Gonenc",
+        "Abe de Jong"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jcorpfin.2026.103117",
+      "doi": "10.1016/j.jcorpfin.2026.103117",
+      "aliases": [
+        "doi:10.1016/j.jcorpfin.2026.103117"
+      ],
+      "first_public_date": "2026-11",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jcf",
+          "name": "Journal of Corporate Finance",
+          "url": "https://doi.org/10.1016/j.jcorpfin.2026.103117"
+        }
+      ],
+      "id": "p_9326d1ee9f1593",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "jcf"
+        }
+      ]
+    },
+    {
+      "title": "More robots, lower cost of equity",
+      "authors": [
+        "John Cotter",
+        "Thomas Conlon",
+        "Baris Ince"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jcorpfin.2026.103112",
+      "doi": "10.1016/j.jcorpfin.2026.103112",
+      "aliases": [
+        "doi:10.1016/j.jcorpfin.2026.103112"
+      ],
+      "first_public_date": "2026-11",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "jcf",
+          "name": "Journal of Corporate Finance",
+          "url": "https://doi.org/10.1016/j.jcorpfin.2026.103112"
+        }
+      ],
+      "id": "p_8b291c5aa63d68",
+      "discovered_at": "2026-12-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-01",
+          "source_id": "jcf"
+        }
+      ]
+    },
     {
       "title": "DP22232 Nominal Anchors and the Implementation of Monetary Policy",
       "authors": [
