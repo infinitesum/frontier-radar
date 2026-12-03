@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-13",
+  "updated_at": "2026-12-03",
   "editorial_standard": "机制可迁移性优先于关键词共现；来源事实、跨主体外推、缺失前提、数据度量和可判别检验必须分栏。",
   "cases": [
     {
@@ -443,6 +443,116 @@
       "theory_mechanism": "创业者和股权投资人的社会、教育及职业网络决定搜索与接触成本；本地资金供给不足和跨区域匹配摩擦共同影响获得股权融资的机会，不能只从融资交易流向推断单边投资者偏好。",
       "crucial_distinction": "非洲创业者与外国VC之间的跨国法律、汇兑和信息障碍不等价于中国省际VC融资。既有海外教育或工作经历与获得外资的相关性不能直接证明网络因果效应，也不能证明GGF的返投能纠正匹配摩擦。",
       "scope": "核对NBER/CEPR官方摘要、BFI机构研究解读及版本元数据，未阅读全文或逐表核验估计。中国地方引导基金吸引外地GP与首次跨省融资的机制为独立待检验推论，不是原论文结论。"
+    },
+    {
+      "id": "li-liu-xu-patient-capital-lp-horizon-2026",
+      "kind": "mechanism-bridge",
+      "title": "The Impact of Patient Capital",
+      "title_zh": "谁真正提供耐心资本？LP资金期限、GP投资选择与退出",
+      "authors": [
+        "Yingxiang Li",
+        "Tong Liu",
+        "Ting Xu"
+      ],
+      "journal": "NBER Working Paper 35711, September 2026; October revision; public preliminary author manuscript March 2026",
+      "doi": "10.3386/w35711",
+      "dates": {
+        "preliminary_author_manuscript": "2026-03-13",
+        "ssrn_first_posted": "2026-07-13",
+        "nber_issue": "2026-09",
+        "ssrn_revision": "2026-10-04",
+        "nber_revision": "2026-10",
+        "reviewed": "2026-12-03"
+      },
+      "sources": [
+        {
+          "label": "2026-03-13 preliminary openly available full author PDF, Univ. of Connecticut",
+          "url": "https://finance-business.media.uconn.edu/wp-content/uploads/sites/723/2026/03/ImpactofPatientCapital_20260312.pdf",
+          "scope": "author-manuscript-abstract-introduction-mechanism-and-data-sections-reviewed"
+        },
+        {
+          "label": "NBER w35711 official September 2026 record and October revision abstract",
+          "url": "https://www.nber.org/papers/w35711",
+          "scope": "official-abstract-version"
+        },
+        {
+          "label": "SSRN historical version record",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7080660",
+          "scope": "version-history"
+        },
+        {
+          "label": "Chinese State Council January 2025 government investment funds guidance public rule",
+          "url": "https://app.www.gov.cn/govdata/gov/202501/07/523418/article.html",
+          "scope": "potential-public-policy-comparator"
+        }
+      ],
+      "source_fact": "研究中国风险投资基金的GP与LP。冲击是2014年保险资金获准出资人民币VC基金；相同GP所管理、制度资格未相同变化的美元基金是比较对象。2026年3月13日公开初稿从保险LP进入切入，发现LP结构向长期资金转变后，GP选择更早期企业、持有期更长，投资组合的退出和创新表现改善。作者另外随机呈现假想LP组合让中国GP报告拟选择的基金期限、项目阶段与持有期；这是随机调查陈述性选择，不是将真实保险资本随机分配给基金。10月修订NBER摘要另强调LP份额二级市场流动性较高时LP期限影响减弱。完整10月修订回归表未读，3月稿数值不得冒充新版。",
+      "source_data": "2026年3月作者公开稿引言和数据部分：2005—2019中国VC基金/企业投资链；天眼查LP工商和份额转让记录、清科、PitchBook及Preqin，组建LP—GP—基金—企业关系；同GP人民币基金与美元基金的改革前后DID、GP假想LP组成随机调查。初稿还观察保险LP最少提前转让基金份额，其次政府、公司，最后个人等LP群体。行政/商业数据不是全部公开可下载，真实GP激励合同更缺乏。",
+      "theory_mechanism": "LP要求资金回收的实际时间偏好，会通过募集、基金存续、GP项目阶段选择和退出压力影响被投企业融资。LP能否在二级市场把基金份额出售，可能把LP自身的流动性需求与GP处置项目的期限分离；比名义的“长钱”标签更重要的是实际回收压力及履约契约。",
+      "economic_primitive": "多层委托代理中的期限错配、提前流动性选择权和GP风险—回报权衡；持有期延长是可观测行为，耐心产生经济增值则需独立观察项目进展与退出质量。",
+      "crucial_distinction": "保险LP有长久期负债不等于政府LP可长期持有；不能把十年未IPO且无市场跟投的项目滞留认作有价值耐心，亦不能把LP份额提前转让等同企业IPO/回购/清算。LP实际持有期是资金端选择，GP对组合企业的持有期是资产端行为。原论文已研究LP期限，因此重复证明“长期LP→更久持有”没有新增贡献。",
+      "bridge_operations": [
+        {
+          "id": "actor",
+          "label": "变换决策主体",
+          "text": "由制度冲击下保险LP进入人民币基金，转向财政部门/政府母基金LP与受委托GP在明确的返投和财政回收约束下的契约选择。"
+        },
+        {
+          "id": "institution",
+          "label": "替换制度但保留原语",
+          "text": "从保险资金准入及长久期需求，转为政府LP约定出资、退出期限、延期许可、收益让利、基金份额转让及返投合规；不可声称这些制度同构或原有因果设计可直接照搬。"
+        },
+        {
+          "id": "outcome",
+          "label": "切换评价结果",
+          "text": "从单一持有期/成功退出扩展为项目仍获独立后续融资、长期无后续融资但持续占用资金、基金LP份额转让与资产端企业退出路径的竞争风险。"
+        }
+      ],
+      "new_question": "政府引导基金的长期持有究竟支持了需要更长研发期的高潜力项目，还是因为财政回收、行政问责与缺乏市场接盘造成资金滞留？政府LP的份额二级转让通道能否在不催促GP提前退出企业的前提下回收财政资金？",
+      "bridge_assumption": "必须证明政府LP的实际现金回收、基金延期/份额转让及GP合同激励影响GP的边际退出决策，而非只反映原有投资期限分层。必须观察相似事前项目，并寻找在政策或合同中独立变化的流动性通道或期限，否者无法识别因果。政府LP与保险LP之间的期限偏好差异也可能和政治目标、产业政策及损失容忍度共变。",
+      "alternative": "研发投入长周期或低流动性行业天然更晚退出；政策GP选择风险更高企业，退出市场整体冻结，GP治理或政治问责阻碍减记，地方返投考核促使继续滞留，均可解释更长持有。与原文的2014保险LP制度识别、2026已有政府投资基金患者资本论文及一般投资者期限文献需做差异定位。只报告政府基金持有期较长不能区分价值创造与僵尸投资。",
+      "discriminating_tests": [
+        "区分事前基金存续年限、延期权、政府LP财政回收条款和GP收益激励，在同GP的政府LP基金、其他LP基金中按投入企业原有年龄、行业、初始轮次及政策前研发衡量。若“有价值的耐心”成立，宽松回收压力应伴随创新阶段进展、后续独立市场VC进入和高质量成功退出；若只是滞留，长期持有集中于无外部融资、无实质进展、不断延期项目。右删失、竞争风险IPO/并购/转让/清算须纳入统一观察窗。",
+        "将LP基金份额在产权市场的二级转让和组合企业的股权退出分别记录时间。真正的流动性缓释预测：LP有转让通道时更少要求GP出售尚在增长的优质项目，且不需要让被投企业停滞；纯退出困难或政治问责预测即便有LP份额通道，组合企业仍长期无外部融资。对财政政策同时放宽多项条款的地区只能称组合政策，不能强行识别二级市场单独效果。",
+        "额外检查城市返投目标、GP既有地理网络和政府产业清单；若持有期差异仅随返投达标、政府考核或企业注册迁移变化而非LP可转让期限变化，更符合行政压力而不是期限匹配。"
+      ],
+      "key_data": [
+        "国家/省市政府基金管理办法、GP公开遴选公告",
+        "基金合同存续及延期条款、返投口径",
+        "区域性股权市场和产权交易所基金LP份额转让公告",
+        "基金/GP/企业工商存续与LP变更",
+        "企业各轮市场VC跟投、并购或IPO及专利",
+        "完整商业投资事件与私有现金流（授权）"
+      ],
+      "data_ideal": "逐份LP–GP协议及真实资金缴付/回款、全部二级份额转让/价格与GP对组合企业实际退出现金流、追加投资、未获融资/项目失败状态，银行/基金管理人或产权市场授权才可能取得。",
+      "data_pilot": "第1—2天整理中央2025年政府投资基金指导文件及两地公开实施办法，手工提取基金名、实际期限、延长期限、提前回收/流动性条款与返投倍数；第3—4天公开GP遴选/子基金公告抽样30—40只基金，联合公开产权交易所基金份额转让公告和工商LP变更；第5—7天匹配已公开被投企业的融资轮次、后续独立VC、IPO/并购/股权转让，输出GP/LP/项目三层数据覆盖率及缺失矩阵。少数公开企业不等于完整投资池。",
+      "data_feasibility": "政策法规、基金募集公告、GP入围、少量LP份额转让和企业融资公开可核；真实现金回款、企业所有融资失败、实际GP carry和项目失败时间通常不可公开，天眼查/清科/PitchBook/Preqin等完整样本需授权。公开专利只代理知识痕迹而非商业成功；若缺退出失败全过程或没有外生合同变化，就不宣称耐心资本因果效应。",
+      "read_in_days": "3–7天优先逐页读2026年3月公开作者稿的制度、同GP对照与LP份额部分，取得10月版本再比对；同步完成30—40基金条款—LP转让—GP企业项目可链接样本，检验是否存在独立变化。",
+      "kill_condition": "若只有名义政府LP身份或项目持有期，拿不到现金回收/份额流动性和后续融资状态，无法区分价值创造与长期滞留；仅作背景或描述性制度数据库，不硬迁移原文识别。",
+      "recommendation_class": "直接可用",
+      "quality_gate": {
+        "fit": 5,
+        "identification_gain": 4,
+        "data_access": 3,
+        "discriminability": 5
+      },
+      "priority": "3–7天内核对作者稿并建基金合同—GP—企业试点",
+      "evidence_level": "earlier-manuscript-sections-reviewed-plus-revised-abstract",
+      "read_scope": "2026-03-13 78-page preliminary author manuscript: title, abstract, introduction and GP randomized stated-strategy, LP secondary-sale sections visually inspected via PDF screenshots and text; 2026-10 NBER revision official abstract reviewed; latest revised manuscript full text not reviewed; no regression replication.",
+      "abstract_en_summary": "Editorial English summary, not a verbatim abstract: A 2014 Chinese reform allowed insurers to invest in RMB venture funds. Using USD funds operated by the same GPs as a comparison, the authors find that longer-horizon LPs reshape startup investment stage, holding periods and portfolio outcomes. Survey experiments with GPs probe their stated responses to hypothetical LP compositions; later revisions discuss LP secondary-market liquidity.",
+      "abstract_en_url": "https://www.nber.org/papers/w35711",
+      "tags": [
+        "VC",
+        "GP-LP agency",
+        "patient capital",
+        "fund duration",
+        "secondary LP stake transfer",
+        "government guidance funds",
+        "portfolio exit",
+        "follow-on financing"
+      ],
+      "scope": "已阅读公开2026年3月作者稿关键章节，并核验10月官方摘要和不同版本；政府LP财政回收与长期滞留的区分检验是独立研究假说，不代表论文的直接结论，也不声称取得未公开协议/数据。",
+      "confidentiality": "仅包含公开学术文献、公开政策及一般化的可证伪设计，无用户未发表研究系数、样本及内部数据。"
     }
   ]
 }
