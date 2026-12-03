@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-04",
+  "updated_at": "2026-12-03",
   "editorial_policy": "真实论文；主发现仅在证据允许范围内陈述；研究迁移为待检验假设；官方摘要和已读论文正文分开标记；不会将旧稿新发当首次公开。仅公开资料。",
   "reviews": [
     {
@@ -366,6 +366,90 @@
       "confidence": "official abstracts only",
       "circle": "inspiration",
       "scope_note": "公开文献事实与独立迁移假说分离；无私人实证结果。"
+    },
+    {
+      "paper_id": "p_fc42334e67bb59",
+      "title": "Democratizing Venture Capital: Tax Incentives and the Geographic Expansion of Startup Investing",
+      "title_zh": "让风险投资走出中心城市：税收激励与创业融资的地理扩展",
+      "authors": [
+        "Murillo Campello",
+        "Guilherme Junqueira"
+      ],
+      "venue": "NBER Working Paper 36039; forthcoming Tax Policy and the Economy 41",
+      "publication_date": "2026-11",
+      "version_note": "论文已在2026-09-17 NBER Tax Policy and the Economy会议出现；SSRN于2026-11-11上线，NBER工作论文2026年11月发布。不把11月当作最早研究时间。与同作者NBER w35418共享QSBS政策冲击，但此篇特别识别投资者进入未覆盖城市的空间边际。",
+      "circle": "core",
+      "signal": "已核查官方摘要与版本",
+      "priority": "3–7天内做政策及投资地点数据试验",
+      "evidence_level": "official-abstract",
+      "read_scope": "NBER w36039 official full abstract; NBER Sept 17 conference chapter record; SSRN posted Nov 11. PDF全文、回归表、详细数据来源均未核验，不推断回归系数以外的未公开设定。",
+      "recommendation_class": "直接可用",
+      "quality_gate": {
+        "fit": 5,
+        "identification_gain": 4,
+        "data_access": 3,
+        "discriminability": 4
+      },
+      "topics": [
+        "venture capital",
+        "geographic entry",
+        "tax incentive",
+        "government fund return-investment mandates",
+        "local spillovers"
+      ],
+      "related_projects": [
+        "政府引导基金本地返投与GP合同",
+        "本地投资的真实外溢和跨区挤出"
+      ],
+      "finding_zh": "原文决策主体是美国风险投资基金和天使投资者；制度变化是2009—2010年QSBS合格创业股权资本利得税优惠提高；关键结果是过去没有获得VC的都市区能否首次获得合格行业VC，以及当地企业、就业和科技人员流动。NBER官方摘要报告，相较规模相似且已有VC覆盖的都市区，原无VC都市区获得合格行业VC的概率增加8—10个百分点；不合格行业及同样享有税惠的天使投资人没有相似扩张。新覆盖企业经营表现可比且创造高薪岗位，但部分科学技术人才由既有中心流入。没有地理投资义务，人才流入也不代表全国净就业增量。",
+      "data_method_zh": "官方摘要支持按QSBS资格行业、2009—2010改革、都市区既有VC覆盖与VC/天使投资者类型作制度比较；观察单位和样本数据库、是否DID/事件研究、固定效应及完整排除限制无法从官方摘要确认，不能虚构。官方会议在2026-09-17先于2026-11 NBER w36039；须与同作者w35418风险承担论文区分，后者不是新的独立政策冲击。",
+      "economic_primitive_zh": "地理投资存在进入新市场的固定搜索、尽调、协同和监控成本；提高投资成功时可获取的净回报有可能跨过原本不进入的门槛。改变GP净收益的激励与规定必须投本地的返投配额不是同一制度。",
+      "transfer_zh": "要研究的不是简单复制美国QSBS，而是反向比较中国政府LP对子基金GP的收益让利与返投约束：改变GP可得回报和限制地理投资集合，是否分别影响GP首次进入融资薄弱城市与真实本地产业联系？新的决策主体为政府LP委托下的同一GP，新的结果为城市首次融资、后续非政府VC独立进入、未获投本地供应商经营变化和邻省资本转移。真实集聚收益、行政注册地址和本地信息优势需要拆开。",
+      "bridge_assumption_zh": "必须能够核验政策收益让利确实影响GP边际收益而非只让利其他LP，且GP和项目真实经营城市可链接。放松返投时经常同步改变奖励、容错和退出规定；没有独立变异不能把两种合同效应拆成因果。美国税收适用范围与中国母子基金委托契约不同。",
+      "alternative_zh": "当地技术需求、产业招商、GP募资能力、地方政治考核或行政迁址都可造成同一地理进入现象。市场VC与政府VC可能既有信息优势也有偏袒。美国论文的高薪工作还可能伴随人才空间再配置；Poelhekke–Wache已研究市场VC地方生态外溢，不能把城市VC增加自动等同未获投供应商受益。",
+      "test_zh": "检验一：在政策前未获同GP投资的城市，比较同GP有政府LP基金与市场基金在合同变更后的首次投资、后续市场VC跟投及投资前真实生产地；若只是合规性注册地址迁移而市场VC没有跟进，不能说缓解了真实搜索摩擦。检验二：用事前投入产出联系识别未获投本地上下游行业，观察其新增企业或就业，同时追踪基金原投资地与相邻地区变化；若本地增长完全对应外地减少则更像空间挤出。只有同一政策同时改变让利与返投时，不能靠交互回归识别各自作用。",
+      "data_ideal_zh": "完整基金LP-GP收益分配及返投合同、项目申请与拒绝、GP全量地域投资史、企业实际经营和雇员、未被投供应商真实订单、邻区融资及退出；合同、就业和发票通常需基金/银行/政府或商业平台授权。",
+      "data_pilot_zh": "第1—2天下载福建省财政厅2025-06-05政策解读及闽财规〔2025〕15号正文，记录最低返投从1.5倍降为1倍，同时记录GP奖励、让利退出及尽职免责等共变条款。第3—5天手工匹配30—50支公开基金的GP与投资公告，抽取受投企业工商注册地址和可核实经营地址、首次入市城市。第6—7天核算匹配率与政策前GP城市覆盖、查邻区和城市行业企业数；若无全量交易，未查到投资绝不能记为零。",
+      "data_feasibility_zh": "福建法规与政策解读公开、基金中选及部分投资公告可采集，工商和经营地可能部分受限；真实GPU/就业无关。GP完整合同及所有融资失败事件不公开，城市行业就业可用统计公报但部分连续指标已停报。福建改革多项条款同步变化，只能先做政策组合的描述和测量可行性。",
+      "read_in_days": "第1—2天核对w36039公开全文能否获得及与w35418重叠；第3—7天建立福建政策新旧条款、30—50支基金GP、首次城市投资与迁址小样本并出字段覆盖率。",
+      "kill_condition": "若同GP地理投资史无法可靠链接，或合同奖励与返投变化不可分，严禁将地理进入回归称为GP激励因果效应；无非被投供应商/外地对照不得称净外溢。",
+      "abstract_en_summary": "Independent English summary: The QSBS capital-gains tax change increased venture capital's expected upside. In eligible sectors, previously unserved metropolitan areas became more likely to obtain VC investment, unlike excluded sectors or angel investors. New entrants created high-paying jobs, with some skilled-worker migration from established hubs.",
+      "abstract_en_url": "https://www.nber.org/papers/w36039",
+      "sources": [
+        {
+          "label": "NBER working paper 36039, November 2026 official abstract",
+          "url": "https://www.nber.org/papers/w36039",
+          "scope": "official-abstract"
+        },
+        {
+          "label": "NBER Tax Policy and the Economy conference held 2026-09-17",
+          "url": "https://www.nber.org/books-and-chapters/tax-policy-and-economy-volume-41/democratizing-venture-capital-tax-incentives-and-geographic-expansion-startup-investing",
+          "scope": "version-history"
+        },
+        {
+          "label": "SSRN 2026-11-11 posted version",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7687918",
+          "scope": "version-history"
+        },
+        {
+          "label": "Related same-authors QSBS risk-taking study",
+          "url": "https://www.nber.org/papers/w35418",
+          "scope": "collision-check"
+        },
+        {
+          "label": "Fujian 2025-06-05 finance bureau policy interpretation",
+          "url": "https://czt.fujian.gov.cn/jdhy/zcjd/bmzcwjjd/202506/t20250605_6922102.htm",
+          "scope": "public-pilot-policy"
+        },
+        {
+          "label": "Poelhekke–Wache 2026 neighboring ecosystem study",
+          "url": "https://doi.org/10.1016/j.jbusvent.2026.106588",
+          "scope": "collision-check"
+        }
+      ],
+      "reviewed_at": "2026-12-03",
+      "reviewer": "assistant-editorial",
+      "confidentiality": "仅公开论文与法规核实及独立研究设计；未写入任何用户未发表系数/私人数据。"
     }
   ]
 }
