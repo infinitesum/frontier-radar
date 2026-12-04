@@ -1,8 +1,327 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-02T22:47:45+00:00",
+  "updated_at": "2026-12-04T02:02:40+00:00",
   "papers": [
+    {
+      "title": "DP22240 Reducing mental-health stigma and encouraging help-seeking: A randomized online intervention in Spain",
+      "authors": [
+        "Antonio Cabrales, Mengjia CHEN, Maria Cubel, Santiago Sancehz-Pages, Christiane Schwieren, Judit Vall-Castello"
+      ],
+      "abstract": "In this paper we study the potential of simple norm-based interventions to encourage help-seeking for mental health problems. The target outcomes are mental-health stigma and help-seeking among young adults in Spain. Participants were randomly assigned to either a control group, an information treatment, a testimonial treatment, or a treatment combining information and testimonials. We find that testimonials from individuals with similar characteristics are the most effective intervention. Immediately after the intervention, the testimonial arm reduced self-stigma. At the one-month follow-up, ",
+      "source_url": "https://cepr.org/publications/dp22240",
+      "doi": "",
+      "aliases": [
+        "cepr:22240"
+      ],
+      "first_public_date": "2026-12-03",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22240"
+        }
+      ],
+      "id": "p_6a62e4760c504c",
+      "discovered_at": "2026-12-04",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-04",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22241 The Intrinsic Valuation of Biodiversity Loss",
+      "authors": [
+        "Adrien Bilal, Noemie Pinardon-Touati, Conor Walsh"
+      ],
+      "abstract": "We explore the costs of the loss of animal life in a total utilitarian framework that incorporates the intrinsic value of living beings through their sentience, which is linked to brain architecture. Observable performance on cognitive tests represents a conservative lower bound on sentience under plausible neuroscientific assumptions. We relate cognitive performance to neuron counts to cardinalize sentience across a wide range of species. Across a broad range of parameters, the aggregate sentience losses of animals in the past half century outstrip the sentience gains to humans from populatio",
+      "source_url": "https://cepr.org/publications/dp22241",
+      "doi": "",
+      "aliases": [
+        "cepr:22241"
+      ],
+      "first_public_date": "2026-12-03",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22241"
+        }
+      ],
+      "id": "p_8872a853ce3f94",
+      "discovered_at": "2026-12-04",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-04",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22239 The Limits of Capital: Grant and Loan Experiments with an Anti-Poverty Program in Uganda",
+      "authors": [
+        "Lasse Brune, Kim Cramer, Dean Karlan, Natalia Seimel, Christopher Udry"
+      ],
+      "abstract": "We study the shape of returns to capital by randomly varying lump-sum grant size within a Ugandan multi-faceted anti-poverty program. The small grants program substantially raises consumption, productive assets, and well-being, but a threefold larger grant adds little beyond modest asset accumulation. This is true whether granted to individuals or to a community loan fund designed to generate more efficient capital allocation. Groups allocate loans to members with higher program returns, but not with higher marginal returns to capital. A cross-randomized market-development intervention raises ",
+      "source_url": "https://cepr.org/publications/dp22239",
+      "doi": "",
+      "aliases": [
+        "cepr:22239"
+      ],
+      "first_public_date": "2026-12-03",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22239"
+        }
+      ],
+      "id": "p_4e209dfe757f69",
+      "discovered_at": "2026-12-04",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-04",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Green Capital Requirements: Prudential Regulation, Credit Allocation, and Climate Policy",
+      "authors": [
+        "MARTIN OEHMKE",
+        "MARCUS M. OPP"
+      ],
+      "abstract": "ABSTRACT We study bank capital requirements as a tool to address climate‐related financial risks and carbon externalities. An increase in capital requirements for high‐emitting firms can reduce lending to clean firms. Such crowding out can occur even under optimal prudential policy when high‐emitting firms become riskier due to increased transition risk. Using capital requirements to reduce carbon externalities may require sacrificing financial stability or prove altogether ineffective. However, capital requirements can play an indirect role by making environmental policy credible. Our model c",
+      "source_url": "https://doi.org/10.1111/jofi.70104",
+      "doi": "10.1111/jofi.70104",
+      "aliases": [
+        "doi:10.1111/jofi.70104"
+      ],
+      "first_public_date": "2026-12-03",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "jf",
+          "name": "The Journal of Finance",
+          "url": "https://doi.org/10.1111/jofi.70104"
+        }
+      ],
+      "id": "p_b7c8e97c21a0b7",
+      "discovered_at": "2026-12-04",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-04",
+          "source_id": "jf"
+        }
+      ]
+    },
+    {
+      "title": "Making Money",
+      "authors": [
+        "GARY B. GORTON",
+        "CHASE P. ROSS",
+        "SHARON Y. ROSS"
+      ],
+      "abstract": "ABSTRACT It is hard for private agents to produce money that circulates at par with no questions asked about its backing. Stablecoins—digital tokens designed to maintain a stable value—are the newest iteration of privately produced money. We study stablecoins to understand how privately produced money develops a convenience yield. We document that most stablecoins have low, and often negative, convenience yields. We show that four forces help them command a larger convenience yield, namely, aggregate factors, reputation, technology, and dollar demand. Coin‐specific variation in these forces ha",
+      "source_url": "https://doi.org/10.1111/jofi.70105",
+      "doi": "10.1111/jofi.70105",
+      "aliases": [
+        "doi:10.1111/jofi.70105"
+      ],
+      "first_public_date": "2026-12-03",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "jf",
+          "name": "The Journal of Finance",
+          "url": "https://doi.org/10.1111/jofi.70105"
+        }
+      ],
+      "id": "p_c6fd52a9a5a325",
+      "discovered_at": "2026-12-04",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-04",
+          "source_id": "jf"
+        }
+      ]
+    },
+    {
+      "title": "The Development of Domestic Bond Markets",
+      "authors": [
+        "Amanda Dos Santos"
+      ],
+      "abstract": "Abstract This paper documents the importance of government debt in facilitating the development of corporate bond markets. Using microlevel data from Brazil, I exploit variation in the supply of government bonds across maturities to estimate the causal effect of government debt on firm issuance. At early stages of development, government debt complements corporate debt: additional debt outstanding at a given maturity causes firms to issue more. Evidence points to government bonds serving as pricing benchmarks, reducing corporate pricing uncertainty. Consistent with this mechanism, as markets m",
+      "source_url": "https://doi.org/10.1093/rfs/hhag103",
+      "doi": "10.1093/rfs/hhag103",
+      "aliases": [
+        "doi:10.1093/rfs/hhag103"
+      ],
+      "first_public_date": "2026-12-03",
+      "stage": "journal",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "rfs",
+          "name": "The Review of Financial Studies",
+          "url": "https://doi.org/10.1093/rfs/hhag103"
+        }
+      ],
+      "id": "p_7c8cf4730d807e",
+      "discovered_at": "2026-12-04",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-04",
+          "source_id": "rfs"
+        }
+      ]
+    },
+    {
+      "title": "A Model of Monetary Singleness",
+      "authors": [
+        "Benjamin Hemingway"
+      ],
+      "abstract": "Abstract New forms of private digital money raise questions about monetary singleness, whereby different forms of money are valued at par and can be used regardless of issuer. This paper develops a three-period banking model in which issuers choose their liabilities’ repayment baskets and transferability. The model shows that par valuation is neither necessary nor sufficient for efficient investment. Even within a common nominal currency, differences between repayment promises and issuer resources create settlement burdens that constrain investment as they increase, leading to transfer fees an",
+      "source_url": "https://doi.org/10.1093/rof/rfag057",
+      "doi": "10.1093/rof/rfag057",
+      "aliases": [
+        "doi:10.1093/rof/rfag057"
+      ],
+      "first_public_date": "2026-12-03",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "rof",
+          "name": "Review of Finance",
+          "url": "https://doi.org/10.1093/rof/rfag057"
+        }
+      ],
+      "id": "p_d68fe214a159ae",
+      "discovered_at": "2026-12-04",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-04",
+          "source_id": "rof"
+        }
+      ]
+    },
+    {
+      "title": "Central Bank Digital Currency and Banking Choices",
+      "authors": [
+        "Jiaqi Li",
+        "Andrew Usher",
+        "Yu Zhu"
+      ],
+      "abstract": "How would households allocate their liquid assets between a central bank digital currency (CBDC) and bank deposits, and to what extent would a CBDC crowd out bank deposits? By developing and estimating a structural model, we find that two non-price design attributes are important determinants of CBDC adoption and deposit crowding out: interoperability with banks, which allows CBDC holders to manage financial products offered by participating banks through a unified interface, and access to a network of service locations. CBDC design also has distributional consequences; service locations raise",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.02581",
+      "doi": "10.1287/mnsc.2025.02581",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.02581"
+      ],
+      "first_public_date": "2026-12-03",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.02581"
+        }
+      ],
+      "id": "p_4f65e344edaeff",
+      "discovered_at": "2026-12-04",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-04",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Gender differences in firm performance: Selection and misallocation in Mexico",
+      "authors": [
+        "Jose Joaquin Lopez",
+        "Ashantha Ranasinghe"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103964",
+      "doi": "10.1016/j.jdeveco.2026.103964",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103964"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103964"
+        }
+      ],
+      "id": "p_85779c5a6c23e0",
+      "discovered_at": "2026-12-04",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-04",
+          "source_id": "jde"
+        }
+      ]
+    },
+    {
+      "title": "Click, Code, Earn: The returns to digital skills in middle-income countries",
+      "authors": [
+        "Antonio Martins-Neto",
+        "Yan Liu",
+        "Saloni Khurana",
+        "Juan Porras"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103973",
+      "doi": "10.1016/j.jdeveco.2026.103973",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103973"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103973"
+        }
+      ],
+      "id": "p_e6fb175cd09038",
+      "discovered_at": "2026-12-04",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-04",
+          "source_id": "jde"
+        }
+      ]
+    },
     {
       "title": "Corporate bond flipping",
       "authors": [
