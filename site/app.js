@@ -61,6 +61,7 @@ const initialLibrary = (()=>{try{return JSON.parse(localStorage.getItem(storeKey
 const state = {
   page:'overview', papers:[], runs:[], reports:{}, curatedReviews:[],editorialSummaries:{weekly:[],monthly:[]}, config:{rss:[],journals:[],conference_watchlist:[],planned_connectors:[]},
   snapshot:'', loaded:false, library:initialLibrary, countLimit:30, activeReportKind:'daily',activeReportId:'',reportIndexLimit:40,conferenceStatus:{items:{},events:[]},conferencePapers:{papers:[],checks:[]},candidateNotes:[],transferCases:[],mechanismProfiles:[],reanalysis:{entries:[],reviewed_count:0},
+  editorialSort:{reviews:'updated',cases:'updated'}, showAllTransferCases:false,
   filter:{q:'',source:'all',discipline:'all',stage:'all',period:'all',onlySaved:false},
 };
 const escapeHtml = input => String(input ?? '').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -297,6 +298,35 @@ function renderEdition(issue){
   </section>`;
 }
 
+// Editorial dates are per-entry review/update dates, not publication or archive-ingestion dates.
+function editorialUpdateDate(item){
+  return [item.updated_at,item.reviewed_at,item.dates?.updated_at,item.dates?.reviewed_at,item.dates?.reviewed]
+    .find(v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}(?:T.*)?$/.test(v)&&Number.isFinite(Date.parse(v)))||'';
+}
+function editorialImportance(item){
+  const ranks={'直接可用':4,'可形成新题':3,'方法数据借鉴':1,'背景参考':0};
+  const explicit=ranks[item.recommendation_class];
+  if(Number.isFinite(explicit))return explicit;
+  if(item.priority==='high-direct-relevance')return 4;
+  // Older reviews lack a recommendation class. Use their existing relevance circle as a fallback.
+  return ({core:3,adjacent:2,inspiration:1})[item.circle]??2;
+}
+function orderEditorial(items,mode='updated'){
+  return items.map((item,index)=>({item,index,date:Date.parse(editorialUpdateDate(item))||0}))
+    .sort((a,b)=>(mode==='importance'?editorialImportance(b.item)-editorialImportance(a.item):0)
+      ||b.date-a.date||b.index-a.index)
+    .map(x=>x.item);
+}
+function editorialSortSelect(kind){
+  const selected=state.editorialSort[kind];
+  return '<select class="filter-select" style="width:auto;max-width:100%;flex:0 0 auto" data-editorial-sort="'+kind+'" aria-label="'+(kind==='reviews'?'论文精读排序':'机制案例排序')+'">'
+    +'<option value="updated"'+(selected==='updated'?' selected':'')+'>按更新时间 · 最新优先</option>'
+    +'<option value="importance"'+(selected==='importance'?' selected':'')+'>按重要性</option></select>';
+}
+function editorialDateLabel(item){
+  const date=editorialUpdateDate(item);
+  return date?' · 精读更新 '+date.slice(0,10):' · 精读更新时间未记录';
+}
 const REVIEW_CIRCLE = {core:'核心圈',adjacent:'邻近圈',inspiration:'灵感圈'};
 function reviewedCard(r){
   const esc=escapeHtml;
@@ -309,7 +339,7 @@ function reviewedCard(r){
     +'<div class="curated-overline"><span class="digest-circle '+esc(r.circle)+'">'+esc(REVIEW_CIRCLE[r.circle]||'综合')+' · '+esc((r.topics||[])[0]||'研究')+'</span>'
     +'<span class="curated-status">'+esc(r.signal||'待核查')+'</span>'
     +'<span class="curated-priority">'+esc(r.priority||'加入阅读清单')+'</span></div>'
-    +'<div class="curated-venue">'+esc(r.venue||'')+' · '+esc(r.publication_date||'日期待核验')+'</div>'
+    +'<div class="curated-venue">'+esc(r.venue||'')+' · '+esc(r.publication_date||'日期待核验')+esc(editorialDateLabel(r))+'</div>'
     +'<h3 class="curated-title">'+esc(r.title)+'</h3>'
     +'<div class="curated-zh">'+esc(r.title_zh||'')+'</div>'
     +'<div class="curated-author">'+esc((r.authors||[]).join(', '))+'</div>'
@@ -328,11 +358,12 @@ function reviewedCard(r){
     +'</article>';
 }
 function renderCuratedSection(limit=0){
-  const all=state.curatedReviews||[];
+  const all=orderEditorial(state.curatedReviews||[],limit?'updated':state.editorialSort.reviews);
   if(!all.length)return '';
   const chosen=limit?all.slice(0,limit):all;
-  return '<section class="section curated-section">'+sectionHead('已核查论文精读','优先读论文结论与数据，再判断对研究有何具体作用；不是关键词自动拼接',
-    limit?'<button class="text-link" data-page="reviews">查看全部已核查精读 ↗</button>':'')
+  const subtitle=limit?'最新精读优先 · 论文原文与研究迁移假说分开标注':'默认按精读更新时间倒序；重要性优先按推荐类别，旧条目参考既有相关性分圈，同级最新优先';
+  return '<section class="section curated-section">'+sectionHead('已核查论文精读',subtitle,
+    limit?'<button class="text-link" data-page="reviews">查看全部已核查精读 ↗</button>':editorialSortSelect('reviews'))
     +'<div class="curated-list">'+chosen.map(reviewedCard).join('')+'</div></section>';
 }
 function renderReviews(){
@@ -358,9 +389,10 @@ function renderEditorialSection(kind){
 }
 
 function renderTransferCases(){
-  const cases=state.transferCases||[];
+  const cases=orderEditorial(state.transferCases||[],state.editorialSort.cases);
   if(!cases.length)return '';
-  const cards=cases.slice(0,3).map(c=>{
+  const visible=state.showAllTransferCases?cases:cases.slice(0,3);
+  const cards=visible.map(c=>{
     const facts=escapeHtml(c.source_fact||''),question=escapeHtml(c.new_question||'');
     const links=(c.sources||[]).map(src=>'<a class="text-link" href="'+escapeHtml(safeUrl(src.url))+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(src.label||'原文')+' ↗</a>').join(' · ');
     const steps=(c.bridge_operations||[]).map(st=>'<div class="transfer-step"><strong>'+escapeHtml(st.label)+'</strong><p>'+escapeHtml(st.text)+'</p></div>').join('');
@@ -368,7 +400,7 @@ function renderTransferCases(){
     const labels=(c.tags||[]).map(label=>chip(label,'grey')).join('');
     return '<article class="transfer-case" id="bridge-'+escapeHtml(c.id)+'">'
       +'<div class="transfer-case-top"><span class="digest-circle inspiration">跨领域机制迁移 · 范例</span><span class="curated-priority">机制相通 ≠ 关键词相同</span></div>'
-      +'<div class="curated-venue">'+escapeHtml(c.journal||'')+' · '+escapeHtml(c.dates?.journal_issue||'')+'</div>'
+      +'<div class="curated-venue">'+escapeHtml(c.journal||'')+(c.dates?.journal_issue?' · '+escapeHtml(c.dates.journal_issue):'')+escapeHtml(editorialDateLabel(c))+'</div>'
       +'<h3 class="transfer-title">'+escapeHtml(c.title)+'</h3><p class="transfer-zh">'+escapeHtml(c.title_zh||'')+'</p>'
       +'<div class="transfer-pair"><div><span class="transfer-key">原论文已核实的事实</span><p>'+facts+'</p></div>'
       +'<div><span class="transfer-key">转换后产生的新问题</span><p>'+question+'</p></div></div>'
@@ -382,8 +414,8 @@ function renderTransferCases(){
       +'<div class="transfer-case-foot"><div class="digest-signals">'+labels+'</div><div>'+links+'</div></div>'
       +'</article>';
   }).join('');
-  return '<section class="section"><div class="section-header"><div><h2 class="section-heading">跨领域灵感如何变成研究问题</h2>'
-    +'<p class="section-kicker">从经济机制出发，切换决策主体与结果变量，再提出可以推翻自己解释的检验</p></div></div>'+cards+'</section>';
+  const more=cases.length>3?'<div class="pager"><button class="btn small" data-action="transfer-more">'+(state.showAllTransferCases?'收起较早案例':'查看全部 '+cases.length+' 个案例')+'</button></div>':'';
+  return '<section class="section">'+sectionHead('跨领域灵感如何变成研究问题','从经济机制出发提出可证伪检验 · 默认按精读更新时间排序',editorialSortSelect('cases'))+cards+more+'</section>';
 }
 function renderMechanismProfiles(){
  const profiles=state.mechanismProfiles||[];
@@ -596,6 +628,7 @@ document.addEventListener('click',event=>{
   if(action==='report-kind'){state.activeReportKind=btn.dataset.reportKind;state.activeReportId='';state.reportIndexLimit=40;render()}
   if(action==='report-edition'){state.activeReportId=btn.dataset.reportId;state.reportIndexLimit=40;render()}
   if(action==='report-more'){state.reportIndexLimit+=80;render()}
+  if(action==='transfer-more'){state.showAllTransferCases=!state.showAllTransferCases;render()}
 });
 document.querySelector('#export-btn').addEventListener('click',exportCsv);
 document.querySelector('#font-smaller').addEventListener('click',()=>setTextScale(textScale-.1));
@@ -607,6 +640,12 @@ document.querySelector('#app-main').addEventListener('input',event=>{
   }
 });
 document.querySelector('#app-main').addEventListener('change',event=>{
+  const sortKind=event.target.dataset.editorialSort;
+  if(['reviews','cases'].includes(sortKind)){
+    const value=event.target.value;
+    if(['updated','importance'].includes(value)){state.editorialSort[sortKind]=value;render()}
+    return;
+  }
   const key=event.target.dataset.filter;if(!key||key==='q')return;
   state.filter[key]=key==='onlySaved'?event.target.checked:event.target.value;
   state.countLimit=30;renderPaperFeed();
