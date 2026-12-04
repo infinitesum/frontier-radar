@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "editorial_policy": "真实论文；主发现仅在证据允许范围内陈述；研究迁移为待检验假设；官方摘要和已读论文正文分开标记；不会将旧稿新发当首次公开。仅公开资料。",
   "reviews": [
     {
@@ -450,6 +450,186 @@
       "reviewed_at": "2026-12-03",
       "reviewer": "assistant-editorial",
       "confidentiality": "仅公开论文与法规核实及独立研究设计；未写入任何用户未发表系数/私人数据。"
+    },
+    {
+      "paper_id": "p_3a3686e6044329",
+      "title": "Data-Innovation Complementarity and Firm Growth",
+      "title_zh": "数据创新的组织互补性：AI能力应看跨团队融合而非仅看投入",
+      "authors": [
+        "Anastassia Fedyk",
+        "Orlando Gomes",
+        "Roxana Mihet",
+        "Kumar Rishabh"
+      ],
+      "venue": "Management Science DOI 10.1287/mnsc.2025.05255; SFI Research Paper 23-86",
+      "publication_date": "2026-11-30",
+      "version_note": "2026-11-30是主库期刊记录日期，非论文首发。公开2025-02-04稿明确注记first version 2023-01-31，SSRN 2023-09-22上线、2026-08-25修订。仅核对2025稿和2026公开元数据，未取得MS终稿或全文核对终稿系数。",
+      "evidence_level": "working-paper-sections-reviewed",
+      "read_scope": "2025-02-04作者51页公开稿第1-6页（引言、研究设计和主要结果）及第5-6页的2.1测度、第18-20页机制文本；PDF逐页截图接口受限；不声称已读2026刊物版本或复现估计。",
+      "circle": "core",
+      "signal": "原始作者稿与版本核验",
+      "priority": "3–7天内做小规模专利团队测度",
+      "confidence": "旧稿关键章节已核对；期刊终稿未核对",
+      "recommendation_class": "可形成新题",
+      "quality_gate": {
+        "fit": 5,
+        "identification_gain": 4,
+        "data_access": 3,
+        "discriminability": 4
+      },
+      "topics": [
+        "AI compute",
+        "data security",
+        "cross-team innovation",
+        "AI capability",
+        "human capital complementarity"
+      ],
+      "related_projects": [
+        "P3-02算力与算法人才和数据互补",
+        "P3-05领取/购买/真实使用区分"
+      ],
+      "finding_zh": "原文决策主体是美国企业，政策环境变化为各州数据泄露通知法分期实施，影响企业对数据安全的保护与研发选择；结果包括其他领域专利创新、企业利润与市场表现。2025-02-04公开稿发现，数据安全专业人员原本参与非安全研发团队的企业，在法规实施后其他产品/工艺创新和利润增加，低互补企业则承受合规成本并表现较弱；机制章节记录跨领域人员及自有安全专利被其他创新引用的变化。研究没有GPU采购、核销或算力券处理，所报数据/系数只属于2025旧稿。",
+      "data_method_zh": "2025作者稿定义个人专利中至少10%为数据安全相关发明人，测量其在非安全专利发明团队中参与份额，再在企业过去五年专利计算历史协作强度；以美国USPTO、CRSP/Compustat、各州数据泄露通知法(DBNL)时间做分期DID，并处理异质化处理的禁止比较。预先合作程度并非随机分配，制度本身同时增加合规成本。",
+      "economic_primitive_zh": "投入品生产率取决于其与组织内既有知识和跨团队任务的互补性；员工名单或AI专利总量不能说明技术真正融入其他部门。通过发明人的共同团队可以构造一类可复现、但有选择性缺失的组织整合代理。",
+      "transfer_zh": "研究问题从‘数据安全法规下企业为何创新不同’转为‘算力券的真实GPU-hour能否更好地转化为非AI业务的AI部署，取决于AI人员是否嵌入跨业务研发团队？’主体仍为企业，改变的制度是公共算力获取/核销，而结果由专利和ROA变为产品部署及任务级能力产出。相对Babina等2024利用招聘/履历测AI投入，本题新增的是AI人员参与非AI项目团队的事前协作结构，而非重复AI投入数量。",
+      "bridge_assumption_zh": "必须另外证明专利团队共创能代理真实AI协作，AI与非AI研发协作确实增强算力使用效率，而且券处理与企业需求不同时内生变化；原文研究数据安全知识在其他创新的传播，不等于算力与数据互补已有因果证据。",
+      "alternative_zh": "规模大、研发团队多、专利密度高的企业天然有更多跨技术发明人，也更能得到算力券、发布产品；需求冲击和行业政策同时改变技术团队、购买算力和AI成果。专利共同署名的机械重叠并不说明真实团队合作。",
+      "test_zh": "核心区分：按政策前固定窗口预定AI发明人（事先规定CPC与专利文本规则），计算其参与非AI应用发明团队的比例；与单纯AI人才数量、企业专利规模、团队人数及技术多样性分别控制或匹配。若组织整合机制成立，持有相似实际GPU-hour的企业中，高整合者更容易将模型部署到非AI产品并产生可核验的任务改进；若只增加专利/获券名单而没有实际使用和部署差异，机制不成立。机械重叠对照采用固定企业与团队规模的发明人随机重排，预趋势及无AI相关团队为安慰剂。没有GPU使用日志只能检验事前测量，不能估计单位算力产出。",
+      "data_ideal_zh": "券申请、审核、支付、兑现/拒绝、实际按卡型与时段的GPU-hour运行日志、企业项目及部署、训练评测性能、团队成员真实参与记录；财政及平台、企业级数据需经授权取得，无法视为公开。",
+      "data_pilot_zh": "第1–2天从重庆2026-06-15拟兑现名单抄录20个单位与拟兑现金额，其中高校须单列；从辽宁2026-10-15细则抽取领取、结算、实际使用和服务报告字段。第3–5天抽样20–30家具有公开专利的企业，用中国官方专利检索或经授权的商业专利库人工核验主体—发明人同名消歧、历史AI/非AI专利团队交叉。第6–7天匹配公开模型备案、产品文档或开源版本，报告覆盖率及时间戳。仅公示‘拟兑现金额’不是已付款，更不是GPU-hour；无公开专利不代表企业无AI能力。",
+      "data_feasibility_zh": "重庆公开拟兑现名单和辽宁申领/兑现合同及用量报告模板可直接取得；真正支付、项目级GPU-hour、产品性能和团队记录通常非公开。公开USPTO PatentsView仅覆盖美国专利，不是中国企业全量专利，国内需要核验专利检索许可。没有GPU真实用量、边际任务收益时，不做Hsieh–Klenow福利评估。",
+      "read_in_days": "3–7天完成20单位券名—企业专利—跨AI团队—公开部署覆盖率审计；若政府/平台愿授权，再定义GPU-hour到产品能力的因果估计，不能用拟兑现或专利数量替代实际使用。",
+      "kill_condition": "若企业专利活动不足以识别跨技术团队、发明人匹配率过低，或仅有获券金额而无实际核销/部署数据，则降为测度背景；不得宣称算力使用的因果增益。",
+      "abstract_en_summary": "Editorial English paraphrase (not the verbatim source abstract): Firms that embed data-security inventors in other R&D teams respond differently to U.S. data breach notification laws. Earlier public manuscripts find greater innovation and profitability among highly integrated firms; the paper does not examine AI compute vouchers.",
+      "abstract_en_url": "https://ssrn.com/abstract=4559921",
+      "sources": [
+        {
+          "label": "2025-02-04 openly available 51-page author paper (first draft 2023-01-31)",
+          "url": "https://www.iese.edu/wp-content/uploads/2025/01/7.-Paper-Mihet-et-al.pdf",
+          "scope": "earlier-manuscript-sections-reviewed; PDF screenshot unavailable"
+        },
+        {
+          "label": "SSRN version history, revised 2026-08-25",
+          "url": "https://ssrn.com/abstract=4559921",
+          "scope": "version-history"
+        },
+        {
+          "label": "2026 journal DOI, final version not inspected",
+          "url": "https://doi.org/10.1287/mnsc.2025.05255",
+          "scope": "unread-journal-version"
+        },
+        {
+          "label": "Chongqing 2026-06-15 proposed compute-voucher redemption list",
+          "url": "https://dsjj.cq.gov.cn/zwgk_533/zdmsxx/202606/t20260615_15755294_wap.html",
+          "scope": "public-pilot-data"
+        },
+        {
+          "label": "Liaoning 2026-10-15 compute-voucher rules, payment and actual-use documentation",
+          "url": "https://czt.ln.gov.cn/czt/zwgkzdgz/zdgkwj/tfw/2026101510230617133/index.shtml",
+          "scope": "public-policy"
+        },
+        {
+          "label": "Babina et al. AI firm growth comparator",
+          "url": "https://business.columbia.edu/faculty/research/artificial-intelligence-firm-growth-and-product-innovation",
+          "scope": "literature-collision"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "reviewer": "assistant-editorial",
+      "confidentiality": "仅公开论文、法规和一般化可证伪研究问题，不含用户私人论文系数、合同或非公开数据。"
+    },
+    {
+      "paper_id": "p_150dab73901c27",
+      "title": "FinTech Lending to Borrowers with No Credit History",
+      "title_zh": "无征信借款人的金融科技授信：政府股权投资信号能否帮助银行独立判断风险",
+      "authors": [
+        "Laura Chioda",
+        "Paul Gertler",
+        "Sean Higgins",
+        "Paolina C. Medina"
+      ],
+      "venue": "NBER Working Paper 33208; Journal of Financial Economics (author lists forthcoming; primary index issue 2027-01)",
+      "publication_date": "2027-01",
+      "version_note": "主库将期刊期次标2027年1月，不是今天已发表：NBER初稿2024-11，2026-04修订；所阅读作者公开稿日期2026-02-28；SSRN首次2024-12-02、2026-09-27最后修订；2026-10-06有Mendeley复现包入口。2月公开稿数值不得冒充2027期刊终稿。",
+      "evidence_level": "working-paper-sections-reviewed",
+      "read_scope": "作者2026-02-28公开112页PDF首页截图成功，摘要/引言、特征与结果、放贷利润、核准样本和附录相关节抽查；NBER 2026-04官方摘要、SSRN版本历史及Mendeley复现入口核对；没读取未来期刊终稿、没运行复现。",
+      "circle": "core",
+      "signal": "已核查公开稿关键章节与复现包链接",
+      "priority": "3–7天先测银行贷款标签及识别权限",
+      "confidence": "作者公开旧稿和官方摘要支持；期刊终稿未读",
+      "recommendation_class": "可形成新题",
+      "quality_gate": {
+        "fit": 5,
+        "identification_gain": 4,
+        "data_access": 3,
+        "discriminability": 5
+      },
+      "topics": [
+        "credit information production",
+        "bank lending",
+        "alternative transaction data",
+        "government venture capital",
+        "out-of-sample risk prediction"
+      ],
+      "related_projects": [
+        "政府引导基金与银行跟贷",
+        "P1-01本地信息优势",
+        "金融中介贷前筛选"
+      ],
+      "finding_zh": "原文主体是墨西哥RappiCard的无常规征信评分消费者；申请前平台外卖交易、数字足迹及征信薄文件资料是预测信号，结果为获批客户随后12个月信用卡违约与账户利润。2026-02-28公开稿的14.6万余原规则下获批客户在机器学习风险模型中AUC为0.791；剔除平台真实交易特征后AUC下降0.137。模拟比较直接预测利润与预测违约在测试集带来的总利润相近，但两者筛出的借款人风险不同。该研究是已获批样本的预测比较与模拟放贷决策，绝非对全部被拒申请者的随机放贷实验。",
+      "data_method_zh": "作者将申请前送餐/消费交易与批准后的每月收支、利息、违约损失、资金成本和信用卡回报连接，使用XGBoost等机器学习并设定训练/测试与时间外检验，基于训练集估计最优批准阈值。全部观测在旧决策规则下取得贷款或卡，所以被拒者缺违约标签；利润是包含多项收入、资金成本与损失的净值，而非仅违约AUC。研究方获得金融科技公司RappiCard的非公开原始交易数据。",
+      "economic_primitive_zh": "多源信号的增量预测价值不是信息源数量，而是控制银行已有信息后是否改善样本外违约与风险调整收益；贷前可得性、结果标签选择性和真正放贷目标决定政策含义。",
+      "transfer_zh": "将消费金融机构的外卖交易信号换成中国银行面对创业企业时的GP尽调/政府LP投资事件（主体由消费者授信变企业信贷）；关键问题：政府基金/市场VC的进入、GP声誉和独立外部跟投，在控制银行自有贷款评分与客户经营信息后，究竟提供额外真实信用信息，还是通过担保、政府关系或授信指标影响信贷配置？新增贡献是贷前数据增量的样本外验证、贷款风险与贷款量及风险补偿拆分，区别已入库Haque–Mayer–Wang的投后银行监控替代。",
+      "bridge_assumption_zh": "政府股权投资必须在申请信贷前可被银行观察；需合法稳定的匿名企业键把基金类型/GP—银行贷款申请—贷款后果链接，且银行原贷前风险信息可获取。消费交易与股权投资不是可无条件类比的信用信息；预测贡献不能证明基金投资本身降低违约。",
+      "alternative_zh": "被政府基金投中企业事前更好、授信可能有隐性财政担保而非新增风险信息；银行行政考核放宽审批也可使贷款增加。资本风险承担影响银行损失而未必影响借款人真实违约；旧规则拒贷者没有贷款结果，样本外评分不能直接推广全体申请人。",
+      "test_zh": "在银行既有获贷客户、仅使用真实申请日前信息的相同样本和按企业分组的时间外验证上，比较M0银行现有财务/征信评分，M1加入政府LP/市场VC类型及GP既往投资，M2再加独立非政府VC共同出资。分别报告AUC/PR-AUC、校准斜率、固定违约风险预算下的新增贷款量与预期损失；若加政府基金后只是贷款审批增量、违约预测及校准不提升且有补偿/担保协议，更支持风险转移或政策性授信而非信息生产。按首次融资/信用历史稀薄企业做预先定义的异质性，并检查贷款后引入的投资/担保不能泄漏进特征。无被拒者结果只评价已贷排序，不能声称改善全部申请人金融包容。",
+      "data_ideal_zh": "完整银行贷款申请及拒绝、申请日贷前风险评分/财务与信用历史、借款利率、政府担保/风险补偿、违约核销和回收、现金流利润、基金LP-GP和投资日期；跨库匿名联结必须银行与数据持有人合法授权。",
+      "data_pilot_zh": "第1天打开Mendeley 2026-10-06复现包说明和许可，核实是否含可运行非敏感样本。第2–4天用美国SBA公开7(a)/504 FOIA贷款数据字典检验起始日、审批状态、违约/charge-off标签、时间外划分和受审查窗口，做通用风险基线；SBA不含中国政府基金信息，仅练习选择偏差与预测结果检验。第5–7天出中国银行合作方最小字段权限清单：匿名企业/银行/申请日期、贷前评分、GP和投资日期、贷后12/24个月逾期、回收、担保补偿；如果借款人匿名ID无法与基金数据库合法对接，就无法开展GGF信息研究。",
+      "data_feasibility_zh": "NBER官方摘要、作者公开旧稿、Mendeley复现包说明和SBA FOIA入口公开；不能假定复现包包含完整敏感交易。中国银行脱敏记录没有可合法连接的公司键时，股权投资人的增量信用信号无法识别。缺贷款价格/资金成本只能报告预测风险，不得声称净利润；拒绝样本没有结果时审批效应存在拒绝推断问题。",
+      "read_in_days": "3–7天检查作者稿第2–4节与附录的拒绝选择问题和复现包，在SBA公开放贷样本做真正时间外的标签审计；同时向有权限的合作方确认企业键对接、投资日期以及贷前评分能否合法获取。条件不满足则不立政府基金识别题。",
+      "kill_condition": "如果企业投资事件与贷款后果不可合法联结，研究降为信贷预测方法借鉴；如果无法观测拒绝者的潜在贷款表现，则不能由预测AUC推断贷款供给扩张的因果效果；若只有违约标签则不得计算真实贷款利润。",
+      "abstract_en_summary": "Editorial English paraphrase: Delivery-platform transaction histories help predict risk for Mexican FinTech borrowers without standard credit scores. In a February 2026 public manuscript, models targeting profitability and default deliver similar modeled profits, but repayment outcomes are observed only for applicants who were accepted under previous rules.",
+      "abstract_en_url": "https://www.nber.org/papers/w33208",
+      "sources": [
+        {
+          "label": "Feb 28 2026 full author manuscript, key sections verified and first-page screenshot inspected",
+          "url": "https://seankhiggins.com/assets/pdf/ChiodaGertlerHigginsMedina_FinTechLendingToBorrowersWithNoCreditHistory.pdf",
+          "scope": "earlier-author-manuscript-sections-reviewed"
+        },
+        {
+          "label": "NBER official w33208 original November 2024 revised April 2026",
+          "url": "https://www.nber.org/papers/w33208",
+          "scope": "official-abstract-version"
+        },
+        {
+          "label": "SSRN September 2026 revision metadata",
+          "url": "https://ssrn.com/abstract=5040542",
+          "scope": "version-history"
+        },
+        {
+          "label": "Mendeley replication package Oct 6 2026 (files not downloaded)",
+          "url": "https://data.mendeley.com/datasets/yjvpj8z67v/1",
+          "scope": "replication-landing"
+        },
+        {
+          "label": "US SBA public FOIA loan dataset and data dictionary",
+          "url": "https://data.sba.gov/dataset/7a-504-foia",
+          "scope": "public-pilot-data"
+        },
+        {
+          "label": "Related PE-backed bank monitoring RFS paper",
+          "url": "https://doi.org/10.1093/rfs/hhag092",
+          "scope": "literature-collision"
+        },
+        {
+          "label": "Forthcoming JFE DOI, final article not inspected",
+          "url": "https://doi.org/10.1016/j.jfineco.2026.104413",
+          "scope": "journal-link-not-read"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "reviewer": "assistant-editorial",
+      "confidentiality": "仅公开学术信息、公开辅助数据入口与可判别研究设计；不上传私有银行贷款、公司关联或用户未发表系数。"
     }
   ]
 }
