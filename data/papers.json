@@ -1,8 +1,1900 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-04T02:02:40+00:00",
+  "updated_at": "2026-12-05T09:09:49+00:00",
   "papers": [
+    {
+      "title": "DP22247 Foul Play: The impact of financial incentives on aggression in sports",
+      "authors": [
+        "Jeffrey Cisyk, Pascal Courty, Amin Kouhbor"
+      ],
+      "abstract": "We examine the impact of match-specific monetary incentives on match outcome and team behavior in the English Premier League. Our findings reveal that higher financial stakes increase the likelihood of a team winning a match while also encouraging more aggressive play: a £1M increase in the expected award from winning a game raises the probability of winning by 1.1 percentage points and results in an expected rise of 0.07 fouls per game. Teams adapt to financial incentives to maximize success in high-stakes games. These results help sports organizations understand the trade-offs in mitigating ",
+      "source_url": "https://cepr.org/publications/dp22247",
+      "doi": "",
+      "aliases": [
+        "cepr:22247"
+      ],
+      "first_public_date": "2026-12-04",
+      "stage": "working-paper",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22247"
+        }
+      ],
+      "id": "p_423b88ac186d89",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22249 Are English Premier League teams paid like bureaucrats? An incentive analysis of monetary match importance",
+      "authors": [
+        "Pascal Courty"
+      ],
+      "abstract": "Teams playing in the top English football league—English Premier League—face three types of financial incentives: rank-based prize money, qualification to European competitions, and relegation. For each type of incentive, we compute the monetary importance of each match for each team. A team’s monetary match importance (MMI) is the difference between the team’s expected award in the event it wins versus loses the match. We find that strong EPL teams have low average MMI relative to other teams. They are paid like bureaucrats as they face no risk of relegation, yet still receive a large and gua",
+      "source_url": "https://cepr.org/publications/dp22249",
+      "doi": "",
+      "aliases": [
+        "cepr:22249"
+      ],
+      "first_public_date": "2026-12-04",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22249"
+        }
+      ],
+      "id": "p_ec3a8c8d4e1a61",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22244 Farms, Forests and Cities: Structural Transformation of Land and the Carbon Balance",
+      "authors": [
+        "Nicolas Coeurdacier, Cecile Gaubert, Emeric Henry"
+      ],
+      "abstract": "Structural transformation reallocates not only labor but also land, across agriculture, cities, and forests. This reshapes the carbon balance of the economy. We develop a quantitative spatial model in which agriculture, cities, and forestry compete for land, and calibrate it to newly assembled data for France covering 1950–2020 and approximately 1,500 regions. In the model, higher agricultural productivity raises a location’s farmland in the cross-section, but lowers it economy-wide once prices adjust. As agricultural productivity increases in the aggregate, land leaves farming, forests expand",
+      "source_url": "https://cepr.org/publications/dp22244",
+      "doi": "",
+      "aliases": [
+        "cepr:22244"
+      ],
+      "first_public_date": "2026-12-04",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22244"
+        }
+      ],
+      "id": "p_60aab47e456d2c",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22250 Who Owns Growth?",
+      "authors": [
+        "Luigi Maria Briglia, Ralph Luetticke, Łukasz Rachel"
+      ],
+      "abstract": "Why would households oppose AI when automation raises output? We combine survey evidence on capital ownership with a model of automation, wages, and saving calibrated to the United States and the euro area. Under uniform labor displacement, wages fall for decades and most households own too little capital to offset earnings losses. Only 38.7 percent of US and 32.0 percent of euro-area households gain over their lifetimes. Concentrating displacement among low earners erodes support further, whereas high-earner displacement generates majority support for untaxed automation. Taxing machine use to",
+      "source_url": "https://cepr.org/publications/dp22250",
+      "doi": "",
+      "aliases": [
+        "cepr:22250"
+      ],
+      "first_public_date": "2026-12-04",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22250"
+        }
+      ],
+      "id": "p_4b0079b102288c",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22242 Tickets as Gifts: Rationing, Resale, and Welfare",
+      "authors": [
+        "Pascal Courty"
+      ],
+      "abstract": "Fans complain that tickets to the most popular concerts sell out in minutes and resell at several times face value. Regulators respond by investigating undisclosed price increases and by considering non-transferable tickets and resale caps. These policies often miss the core problem. Underpricing is the artist's deliberate gift, valuable only if the ticket reaches a fan at face value, so the question is what a policy does to the gift. In our welfare model, the second best can mix face-value tickets, which carry the gift, with market tickets, which go to the fans with the highest valuations. Le",
+      "source_url": "https://cepr.org/publications/dp22242",
+      "doi": "",
+      "aliases": [
+        "cepr:22242"
+      ],
+      "first_public_date": "2026-12-04",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22242"
+        }
+      ],
+      "id": "p_08e22d7cd0353d",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22243 Too Big to Bind? China’s Rise and the Fragility of Trade Cooperation",
+      "authors": [
+        "Ahmad Lashkaripour"
+      ],
+      "abstract": "We develop a scalable and tractable framework to measure the fragility of trade cooperation through its weakest link: the country whose strategic gains from deviation are largest relative to potential losses from retaliation. To recover these gains and losses, we derive exact and empirically implementable optimal policy formulas that hold under arbitrary foreign policy, scale economies, imperfect labor mobility, and spillovers across industries. These formulas reduce the task of computing a global trade war, involving hundreds of thousands of policy variables, to a system of equations in obser",
+      "source_url": "https://cepr.org/publications/dp22243",
+      "doi": "",
+      "aliases": [
+        "cepr:22243"
+      ],
+      "first_public_date": "2026-12-04",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22243"
+        }
+      ],
+      "id": "p_a83717cfc648a8",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22245 Relationships and Responsibility",
+      "authors": [
+        "Laura Boudreau, Julia Cajal-Grossi, Canyon Keanu Can, Rocco Macchiavello"
+      ],
+      "abstract": "Do long-term sourcing relationships in global supply chains protect workers from economic shocks? Studying order cancellations during Covid-19 in Bangladesh’s garment industry, we find that buyers relying on long-term supplier relationships cut purchases as much as other buyers but provided more support and preserved more relationships. Employment remained stable at their suppliers but fell by 7-8% elsewhere. Their workers experienced better employment, income, savings, and health during and after the shock. A model clarifies how sourcing and employment relationships sustain each other and rat",
+      "source_url": "https://cepr.org/publications/dp22245",
+      "doi": "",
+      "aliases": [
+        "cepr:22245"
+      ],
+      "first_public_date": "2026-12-04",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22245"
+        }
+      ],
+      "id": "p_b66b658c686ab7",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22248 Are English Premier League teams paid like bureaucrats? An incentive analysis of monetary match importance",
+      "authors": [
+        "Jeffrey Cisyk, Pascal Courty, Amin Kouhbor"
+      ],
+      "abstract": "Teams playing in the top English football league—English Premier League—face three types of financial incentives: rank-based prize money, qualification to European competitions, and relegation. For each type of incentive, we compute the monetary importance of each match for each team. A team’s monetary match importance (MMI) is the difference between the team’s expected award in the event it wins versus loses the match. We find that strong EPL teams have low average MMI relative to other teams. They are paid like bureaucrats as they face no risk of relegation, yet still receive a large and gua",
+      "source_url": "https://cepr.org/publications/dp22248",
+      "doi": "",
+      "aliases": [
+        "cepr:22248"
+      ],
+      "first_public_date": "2026-12-04",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22248"
+        }
+      ],
+      "id": "p_4616ca43fc3590",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22246 The Shape of Beliefs: Forecast Skewness and Treasury Bonds",
+      "authors": [
+        "Adem Atmaz, Michael Bauer, Andrea Buffa, Mikhail Chernov"
+      ],
+      "abstract": "We study how asymmetry in the cross-section of investor beliefs affects Treasury prices and risk premia. Survey forecasts reveal substantial variation in skewness, largely independent of consensus and disagreement. We develop a dynamic equilibrium model in which the mean, variance, and skewness of expected consumption growth are distinct state variables. In equilibrium, belief skewness translates into skewness of interest-rate forecasts and captures information distinct from the time-series skewness of interest rates. The model predicts that higher cross-sectional skewness lowers short rates a",
+      "source_url": "https://cepr.org/publications/dp22246",
+      "doi": "",
+      "aliases": [
+        "cepr:22246"
+      ],
+      "first_public_date": "2026-12-04",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22246"
+        }
+      ],
+      "id": "p_24826153a4239a",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Higher‐Moment Risk",
+      "authors": [
+        "NIELS JOACHIM GORMSEN",
+        "CHRISTIAN SKOV JENSEN"
+      ],
+      "abstract": "ABSTRACT We study time variation in the shape of the distribution of stock returns. In a global sample covering 17 countries, returns are more left‐skewed and fat‐tailed during good times than during bad times. This pattern creates procyclical variation in conditional tail risk, which is the risk of losing several conditional standard deviations of returns. The variation in higher‐moment risk is hard to reconcile with the idea that disaster risk is elevated in bad times, which is otherwise a basic premise of leading disaster‐based asset pricing models.",
+      "source_url": "https://doi.org/10.1111/jofi.70107",
+      "doi": "10.1111/jofi.70107",
+      "aliases": [
+        "doi:10.1111/jofi.70107"
+      ],
+      "first_public_date": "2026-12-04",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "jf",
+          "name": "The Journal of Finance",
+          "url": "https://doi.org/10.1111/jofi.70107"
+        }
+      ],
+      "id": "p_9bc23b3e83d893",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "jf"
+        }
+      ]
+    },
+    {
+      "title": "Corporate Bond Momentum Revisited",
+      "authors": [
+        "Lifang Li"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1017/s0022109026103597",
+      "doi": "10.1017/s0022109026103597",
+      "aliases": [
+        "doi:10.1017/s0022109026103597"
+      ],
+      "first_public_date": "2026-12-04",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jfqa",
+          "name": "Journal of Financial and Quantitative Analysis",
+          "url": "https://doi.org/10.1017/s0022109026103597"
+        }
+      ],
+      "id": "p_d509bfe4132b6f",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "jfqa"
+        }
+      ]
+    },
+    {
+      "title": "Fiscal incentives and corporate investment: An Euler equation approach with evidence from the CHIPS Act",
+      "authors": [
+        "Meghana Vaidya",
+        "Vaibhav Keshav"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jcorpfin.2026.103113",
+      "doi": "10.1016/j.jcorpfin.2026.103113",
+      "aliases": [
+        "doi:10.1016/j.jcorpfin.2026.103113"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "jcf",
+          "name": "Journal of Corporate Finance",
+          "url": "https://doi.org/10.1016/j.jcorpfin.2026.103113"
+        }
+      ],
+      "id": "p_6288a4e1ee680d",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "jcf"
+        }
+      ]
+    },
+    {
+      "title": "Transfer Learning, Cross Learning and Co-Learning with Operational Data Analytics (ODA)",
+      "authors": [
+        "Qi Feng",
+        "Lei Li",
+        "J. George Shanthikumar"
+      ],
+      "abstract": "Making decisions with limited data and incomplete statistical characterization is challenging. The typical statistical-machine-learning approaches would call for migrating the experience of a related system with ample data through transfer learning or leveraging the similarity of multiple systems with limited data through data pooling. We, instead, develop new solution concepts to learn across related systems by adapting the parametric Operational Data Analytics (ODA) framework, which is known to produce uniformly optimal data-integrated decisions in the corresponding parametric settings, for ",
+      "source_url": "https://doi.org/10.1287/mnsc.2023.03688",
+      "doi": "10.1287/mnsc.2023.03688",
+      "aliases": [
+        "doi:10.1287/mnsc.2023.03688"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2023.03688"
+        }
+      ],
+      "id": "p_b94b3c34d8e6b1",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1287/mnsc.2026.eb.v72n12",
+      "doi": "10.1287/mnsc.2026.eb.v72n12",
+      "aliases": [
+        "doi:10.1287/mnsc.2026.eb.v72n12"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2026.eb.v72n12"
+        }
+      ],
+      "id": "p_fd3422722ed817",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Investing in Growth Stocks: Bimodal Payoff Distribution and Expected Returns",
+      "authors": [
+        "Jasmine Zhang",
+        "Xiao-Jun Zhang"
+      ],
+      "abstract": "This paper documents that the payoffs from investing in growth stocks, as measured by the decile-rank distributions (DRD) of future revenues, earnings, investment, and stock returns, follow a bimodal U-shaped pattern. In contrast, the DRD of value stocks follows a traditional bell-shaped distribution. This divergence in payoff structures suggests growth stocks are more prone to structural shocks, such as disruptive technologies. Consequently, their pricing is heavily influenced by investors’ attitude toward exceptional outcomes, resulting in lower expected stock returns in equilibrium. We find",
+      "source_url": "https://doi.org/10.1287/mnsc.2023.00980",
+      "doi": "10.1287/mnsc.2023.00980",
+      "aliases": [
+        "doi:10.1287/mnsc.2023.00980"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2023.00980"
+        }
+      ],
+      "id": "p_91024407962492",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Before the Storm: Firm Policies and Varying Recession Risk",
+      "authors": [
+        "Ali Kakhbod",
+        "Dmitry Livdan",
+        "Max Reppen",
+        "Tarik Umar"
+      ],
+      "abstract": "Recession risk fluctuates substantially “before the storm,” yet little is known about how firms of different sizes adapt their policies accordingly. We embed time-varying recession risk into a model of liquidity management and investment, allowing firms to time their precautionary policies. Estimation reveals that small firms are less sensitive than large firms in their issuance, payout, and investment strategies to variations in recession risk. This is because small firms proactively build larger cash reserves relative to their current cash flow volatility during periods of low recession risk",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.08861",
+      "doi": "10.1287/mnsc.2024.08861",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.08861"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.08861"
+        }
+      ],
+      "id": "p_582be5d395fe13",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Analyzing Network Formation Using Big Data Analytics: A Study of Degree Distribution, Clustering Coefficient, Diameter, and Assortativity",
+      "authors": [
+        "Hao Li",
+        "Tianzhuang Xu",
+        "Jin Qi",
+        "Ying-Ju Chen"
+      ],
+      "abstract": "This research presents an innovative approach to network development which goes beyond conventional models that use connection rules for individual agents. We show that agents can produce diverse network structures through uniform edge searches which involve random connection attempts without preference. This model offers a new viewpoint on network formation by emphasizing edges in contrast to nodes. Within this framework, edges are considerably more crucial than those in other network formation models as they represent tangible interactions such as question-and-answer exchanges, commercial tr",
+      "source_url": "https://doi.org/10.1287/mnsc.2023.00475",
+      "doi": "10.1287/mnsc.2023.00475",
+      "aliases": [
+        "doi:10.1287/mnsc.2023.00475"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2023.00475"
+        }
+      ],
+      "id": "p_5bde822ddcda78",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Distributionally Robust Group Testing with Correlation Information",
+      "authors": [
+        "Daniel Zhuoyu Long",
+        "Jin Qi",
+        "Yu Sun",
+        "Aiqi Zhang"
+      ],
+      "abstract": "Motivated by the need for more efficient and reliable methods of group testing during widespread infectious outbreaks, this paper introduces a novel operational improvement to the widely used Dorfman’s group testing procedure, where a single test is conducted on the pooled sample, followed by individual testing of positive pools. Our method minimizes a weighted sum of testing volume and misclassifications, taking prevalence rates and interindividual Pearson correlation coefficients as inputs, and employs a distributionally robust optimization (DRO) framework to address the ambiguity in the joi",
+      "source_url": "https://doi.org/10.1287/mnsc.2023.04308",
+      "doi": "10.1287/mnsc.2023.04308",
+      "aliases": [
+        "doi:10.1287/mnsc.2023.04308"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2023.04308"
+        }
+      ],
+      "id": "p_77b8d93505b135",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "A Meta-Analysis of Quasi-Hyperbolic Discounting",
+      "authors": [
+        "Stephen L. Cheung",
+        "Agnieszka Tymula",
+        "Xueting Wang"
+      ],
+      "abstract": "This paper reports a meta-analysis of 86 studies of the two parameters of quasi-hyperbolic ([Formula: see text]) discounting, the dominant model of self-control failures in behavioral economics. The central tenet of the model is that decision makers have a “present bias,” [Formula: see text], for immediate rewards, on top of standard exponential discounting of the future, [Formula: see text]. After correcting for selective reporting, we obtain a meta-analytic estimate of [Formula: see text] for money of 0.938, with 95% confidence interval [0.905, 0.972]. For nonmonetary rewards, our estimate o",
+      "source_url": "https://doi.org/10.1287/mnsc.2023.04003",
+      "doi": "10.1287/mnsc.2023.04003",
+      "aliases": [
+        "doi:10.1287/mnsc.2023.04003"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2023.04003"
+        }
+      ],
+      "id": "p_f72a3f1bcd28d4",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Soft Collateral, Bank Lending, and the Optimal Credit Registry",
+      "authors": [
+        "Lixin Huang",
+        "Andrew Winton"
+      ],
+      "abstract": "We study the design of an optimal credit registry in a general equilibrium steady-state setting where borrowers can default strategically and future access to credit markets serves as soft collateral to enforce loan repayment. We endogenize the probabilities for exclusion after default and subsequent reinstatement of clean credit records. When there are sufficient funds, optimal credit stringency is as loose as possible, subject to borrowers’ incentive constraints. When there are insufficient funds, credit stringency is driven by the need to equilibrate nonexcluded borrowers with available fun",
+      "source_url": "https://doi.org/10.1287/mnsc.2023.01327",
+      "doi": "10.1287/mnsc.2023.01327",
+      "aliases": [
+        "doi:10.1287/mnsc.2023.01327"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2023.01327"
+        }
+      ],
+      "id": "p_d1996d8a3d2e12",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "From Black to Gray: Improving Access to Antimalarial Drugs in the Presence of Deceptive Counterfeits",
+      "authors": [
+        "Jiatao Ding",
+        "Michael Freeman",
+        "Saša Zorc"
+      ],
+      "abstract": "In malaria-endemic countries, the limited availability of affordable antimalarial medication has contributed to the widespread distribution of counterfeit drugs. This paper examines such markets to determine how philanthropic donors can best allocate limited funds to subsidize the purchase or sales of antimalarial drugs via private-sector distribution channels. We develop a game-theoretic model of the antimalarial supply chain wherein the retailer strategically sources legitimate drugs from a donor-certified supplier, potentially counterfeit drugs from an uncertified supplier, or both. In cont",
+      "source_url": "https://doi.org/10.1287/mnsc.2023.00885",
+      "doi": "10.1287/mnsc.2023.00885",
+      "aliases": [
+        "doi:10.1287/mnsc.2023.00885"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2023.00885"
+        }
+      ],
+      "id": "p_0261ce5fd21086",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Collaboration, Workplace Practice Adoption, and Performance: Evidence from a Field Experiment",
+      "authors": [
+        "Francisco Brahm",
+        "Jeanne Lafortune",
+        "Catherine Magelssen",
+        "Jose Tessada"
+      ],
+      "abstract": "Many performance-enhancing workplace practices require collaboration between managers and workers for successful adoption. However, managers and workers often have diverging incentives and misunderstandings regarding what needs to be done, impeding collaboration. We conduct a field experiment involving 12,761 small- and medium-sized firms, encouraging collaboration between owners/managers and workers on workplace safety. We find that the treatment increases safety training and reduces the rate and severity of accidents. Further, firms achieve these safety improvements without an increase in th",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.08287",
+      "doi": "10.1287/mnsc.2024.08287",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.08287"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.08287"
+        }
+      ],
+      "id": "p_3181b5bca32808",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Investing in Lending Technology: IT Spending in Banking",
+      "authors": [
+        "Zhiguo He",
+        "Sheila Jiang",
+        "Douglas Xu",
+        "Xiao Yin"
+      ],
+      "abstract": "Banks’ lending technology hinges on their handling of soft and hard information in dealing with different types of credit demand. Through assembling a novel data set on banks’ investment in information technologies (IT), this paper provides concrete empirical evidence on how banks adapt their lending technologies. We find investment in communication IT is associated with improving banks’ ability to produce and transmit soft information, whereas investment in software IT helps enhance banks’ hard information processing capacity. We exploit policies that affect geographic regions differentially ",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.04608",
+      "doi": "10.1287/mnsc.2024.04608",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.04608"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.04608"
+        }
+      ],
+      "id": "p_671f1fa7beaa0c",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "The Value of Logistic Flexibility in E-commerce",
+      "authors": [
+        "Bing Bai",
+        "Tat Y. Chan",
+        "Dennis J. Zhang",
+        "Fuqiang Zhang",
+        "Yujie Chen",
+        "Haoyuan Hu"
+      ],
+      "abstract": "Shipping experience improvement has been an essential business strategy in e-commerce. Beyond investing directly in improving shipping speed, online retailers have recently expanded their focus on other shipping strategies, such as offering consumers the option to pick up orders at a local station. This paper uses the opening of hundreds of such pickup stations as a natural experiment to study the impact of these stations on consumers. We find that the introduction of pickup stations increased total sales by [Formula: see text]. In contrast with past literature, we show that shipping time redu",
+      "source_url": "https://doi.org/10.1287/mnsc.2023.00163",
+      "doi": "10.1287/mnsc.2023.00163",
+      "aliases": [
+        "doi:10.1287/mnsc.2023.00163"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2023.00163"
+        }
+      ],
+      "id": "p_8efac639d082a8",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Shared or Solo? Platform Pricing and Rider Choices in Ride-Hailing",
+      "authors": [
+        "Ming Hu",
+        "Jianfu Wang",
+        "Hengda Wen",
+        "Zhoupeng (Jack) Zhang"
+      ],
+      "abstract": "As ride-sharing becomes an integral part of ride-hailing platforms, understanding its operational and economic implications is crucial. Although shared rides can improve system efficiency and reduce congestion, they also introduce trade-offs, such as longer wait times and rider discomfort. In this paper, we develop a game-theoretic queueing model to examine how a platform operating with one of three objectives, i.e., volume, revenue, or social welfare maximization, sets prices for solo and shared rides, while self-interested riders decide whether to request a ride and, if so, whether to share.",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.04324",
+      "doi": "10.1287/mnsc.2024.04324",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.04324"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.04324"
+        }
+      ],
+      "id": "p_442836a4ed8d99",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Third-Party Quality Certification in the Market for Financial Advice",
+      "authors": [
+        "William C. Gerken",
+        "Morteza Momeni"
+      ],
+      "abstract": "We study third-party quality certification in the market for financial advice. Using Barron’s Top Financial Advisors rankings and multiple identification strategies, we find evidence that being named a top advisor increases both assets under management and accounts for individuals and their firms. The effects increase sharply around state-level thresholds for certification, suggesting that clients value the certification itself and not solely the underlying quality. Contrary to industry folklore about a “Barron’s curse,” we find that after certification, advisors are less likely to engage in m",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.05423",
+      "doi": "10.1287/mnsc.2024.05423",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.05423"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.05423"
+        }
+      ],
+      "id": "p_3d2465443f7167",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Does AI Cheapen Talk? Theory and Evidence from Global Entrepreneurship and Hiring",
+      "authors": [
+        "Bo Cowgill",
+        "Pablo Hernández-Lagos",
+        "Nataliya Langburd Wright"
+      ],
+      "abstract": "Screening human capital based on signals such as job applications or entrepreneurial pitches is crucial for organizations. Signals are often informative insofar as they require differential knowledge and effort to produce. Generative AI (GAI) complicates screening by lowering the cost of producing impressive signals. We model the informational effects of GAI, showing that applicants’ access to GAI can increase—and also decrease—an evaluator’s screening mistakes. This result depends on how GAI affects experts’ signals compared with nonexperts’. Using experiments in hiring and start-up investing",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.07027",
+      "doi": "10.1287/mnsc.2024.07027",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.07027"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.07027"
+        }
+      ],
+      "id": "p_f501f001ae50fa",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Peer Evaluation and Team Performance: An Experiment on Complex Problem Solving",
+      "authors": [
+        "John Morgan",
+        "Henrik Orzen",
+        "Dana Sisak"
+      ],
+      "abstract": "Today’s employees often work in teams on complex problems. Yet, we know very little about how to incentivize such work. We conduct two laboratory experiments where groups of three work on a complex task and are paid by the quality of their answer. We then study whether a peer evaluation which determines the individual pay share improves group performance. We do so both in an in-person as well as in an online setting. In both settings, overall group performance was not significantly affected by the peer evaluation. Yet, groups behaved differently under peer evaluation: Participants reported hig",
+      "source_url": "https://doi.org/10.1287/mnsc.2021.00840",
+      "doi": "10.1287/mnsc.2021.00840",
+      "aliases": [
+        "doi:10.1287/mnsc.2021.00840"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2021.00840"
+        }
+      ],
+      "id": "p_c785b376275aba",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "The Trillion Dollar Bonus of Private Capital Fund Managers",
+      "authors": [
+        "Ludovic Phalippou"
+      ],
+      "abstract": "Carried interest (carry) is the main performance-based component of compensation for private capital fund managers. Using fund-level cash flows and fee terms for more than 12,000 funds, we estimate which funds are in the carry and the total amount earned. Aggregate carry exceeds one trillion dollars and accounts for 18% of investor profits, about equal the contractual value-weighted rate of 19%. The difference reflects the role of hurdle rates and the relatively smooth distribution of fund outcomes. Carry is strongly related to both performance and fund size, and past carry is a stronger predi",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.06510",
+      "doi": "10.1287/mnsc.2024.06510",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.06510"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.06510"
+        }
+      ],
+      "id": "p_513a0496a3ad89",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Can Information Sharing Reduce Diagnostic Disparate Impact? Evidence from a Health Information Exchange",
+      "authors": [
+        "Minghong Yuan",
+        "Indranil Bardhan",
+        "Wen Wen"
+      ],
+      "abstract": "The literature has documented qualitative evidence of disparities in physician diagnoses, which can lead to disparities in healthcare delivery, patients’ perception of care, and health outcomes. In this research, we seek to understand whether (a) disparities in physician diagnoses can be attributed to disparate impact based on patient race, and (b) information technology–enabled health information sharing among healthcare providers can mitigate such disparate impact. Our empirical context focuses on racial disparities in diagnoses of heart disease between Hispanic patients and non-Hispanic, Wh",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.05617",
+      "doi": "10.1287/mnsc.2024.05617",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.05617"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.05617"
+        }
+      ],
+      "id": "p_5fb0c90c58cba5",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Labor Market Outcomes of Restatements for Corporate Accountants",
+      "authors": [
+        "John (Xuefeng) Jiang",
+        "Michael Shen"
+      ],
+      "abstract": "Our study examines the impact of nonfraud financial restatements on the careers of corporate accountants. Using LinkedIn data, we identify a sample of accountants working at 201 firms that restated their financial statements between 2004 and 2014. We find that compared with human resource employees within the same company or corporate accountants in matched control firms, accountants in restatement firms, particularly senior staff, have a higher rate of departure and a lower probability of moving to a higher-ranked position outside the company after a restatement is announced. Using a longer j",
+      "source_url": "https://doi.org/10.1287/mnsc.2021.00430",
+      "doi": "10.1287/mnsc.2021.00430",
+      "aliases": [
+        "doi:10.1287/mnsc.2021.00430"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2021.00430"
+        }
+      ],
+      "id": "p_6f3f05a99584cd",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Choosing Scenarios to Estimate Resilience and Stress Test Financial Institutions",
+      "authors": [
+        "Rohit Arora",
+        "Rui Gao",
+        "Stathis Tompaidis"
+      ],
+      "abstract": "We provide a systematic, data-driven methodology for choosing test scenarios among a set of potential scenarios. The test scenarios can be used to accurately estimate measures of tail risk of financial institutions, such as conditional value at risk (CVaR), and can also simultaneously be used for stress testing, that is, to identify conditions for large losses. We validate the methodology on historical data used in stress tests by the Commodity Futures Trading Commission and the Federal Reserve and connect it to the design of experiments methodology with a risk-based objective. The methodology",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.06126",
+      "doi": "10.1287/mnsc.2024.06126",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.06126"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.06126"
+        }
+      ],
+      "id": "p_92e45e26b0de8c",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Government Debt Maturity and Term Structure of Credit Spreads",
+      "authors": [
+        "Xiang Gao"
+      ],
+      "abstract": "We investigate how government borrowing behaviors influence private sectors by exploring the relationship between government debt maturity and credit term structures. Using individual corporate bonds data between 1987 and 2015, we find that a longer government debt maturity is associated with a steeper credit term structure in both the primary and secondary corporate bond markets. An instrumental variable approach and an exogenous event study help us establish a causality. Our findings are more pronounced among riskier corporate bonds, and the influences of Treasury bond supply on credit term ",
+      "source_url": "https://doi.org/10.1287/mnsc.2020.01979",
+      "doi": "10.1287/mnsc.2020.01979",
+      "aliases": [
+        "doi:10.1287/mnsc.2020.01979"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2020.01979"
+        }
+      ],
+      "id": "p_03a47ab42936e9",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Product Variety and Asset Pricing",
+      "authors": [
+        "Florin Bidian",
+        "Carlos Nunez",
+        "Ajay Subramanian",
+        "Baozhong Yang"
+      ],
+      "abstract": "We develop a general-equilibrium multi-industry model with endogenous product variety and study its implications for asset prices. We estimate the model with both the Generalized Method of Moments (GMM) and the Simulated Method of Moments (SMM) and show that the equity premium and risk-free rate are consistent with empirically reasonable risk aversions and discount factors. The market risk premium increases significantly with the interindustry product complementarity. The model also generates the additional novel predictions that the market risk premium increases with the intraindustry product",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.05040",
+      "doi": "10.1287/mnsc.2024.05040",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.05040"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.05040"
+        }
+      ],
+      "id": "p_b5ca01c0edd53a",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Backfiring AI? AI Deployment in Workplace",
+      "authors": [
+        "Di Yuan",
+        "Manmohan Aseri",
+        "Narayan Ramasubbu"
+      ],
+      "abstract": "Seeking value from artificial intelligence (AI) technologies, firms are rapidly deploying them to augment employees and improve business performance. The diffusion of AI into a firm’s business processes affords the tracking of task actions performed by high-performing employees and the codification of best practices into recommendation systems and training programs. The rising trend in AI deployment reveals managers’ expectations that AI-facilitated knowledge transfer would elevate overall firm performance. However, deploying AI in a workplace has the potential to change the competitive dynami",
+      "source_url": "https://doi.org/10.1287/mnsc.2023.03108",
+      "doi": "10.1287/mnsc.2023.03108",
+      "aliases": [
+        "doi:10.1287/mnsc.2023.03108"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2023.03108"
+        }
+      ],
+      "id": "p_effbbafa5e9abe",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Crypto Carry",
+      "authors": [
+        "Maik Schmeling",
+        "Andreas Schrimpf",
+        "Karamfil Todorov"
+      ],
+      "abstract": "We analyze the dynamics of carry in crypto markets—the difference between futures and spot prices—and document that it can reach exceptionally high levels, sometimes exceeding 40% per annum, with significant variation over time. This phenomenon reflects a substantial and volatile inconvenience yield associated with holding spot cryptocurrencies relative to futures. We trace the large and volatile crypto carry to the interplay of two main forces: (i) demand from smaller, trend-chasing investors seeking leveraged exposure and (ii) the limited deployment of arbitrage capital because of regulatory",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.05069",
+      "doi": "10.1287/mnsc.2024.05069",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.05069"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.05069"
+        }
+      ],
+      "id": "p_e43c293b4bf38b",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Crowding-Out or Crowding-In? The Effects of Idea Evaluation on Evaluators’ Idea Generation",
+      "authors": [
+        "Johanna Schnier",
+        "Christina Raasch",
+        "Tim Schweisfurth"
+      ],
+      "abstract": "Organizations rely on their employees to produce many high-quality ideas for the improvement of products, processes, and strategies. Evaluators such as managers and technical experts need to not only assess these ideas but also face expectations to contribute ideas of their own. We investigate this task duality by asking how idea evaluation activities affect evaluators’ ideation performance. Although much of the creativity and innovation literature points to a crowding-out effect, some theoretical arguments support idea crowding-in. Using data from a multinational firm’s idea management system",
+      "source_url": "https://doi.org/10.1287/mnsc.2023.03335",
+      "doi": "10.1287/mnsc.2023.03335",
+      "aliases": [
+        "doi:10.1287/mnsc.2023.03335"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2023.03335"
+        }
+      ],
+      "id": "p_9f1ef45f8fb336",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Strategic Disinformation Generation and Detection",
+      "authors": [
+        "Wenxiao Yang",
+        "Yunfei (Jesse) Yao",
+        "Pengxiang (Shawn) Zhou"
+      ],
+      "abstract": "Disinformation detection is becoming increasingly important and relevant because it is easier than ever to create and disseminate disinformation. How does detection ability affect the incentive to generate disinformation? Given the practical constraints of classification technology, how should a detector be designed? To answer these questions, this paper studies the problem where a sender strategically communicates his type to a receiver, and a lie detector generates a noisy signal on the truthfulness of the sender’s message. The receiver then infers the sender’s type both through the message ",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.06956",
+      "doi": "10.1287/mnsc.2024.06956",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.06956"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.06956"
+        }
+      ],
+      "id": "p_6c57a1df5ce220",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Revenue Management Under a Price Alert Mechanism",
+      "authors": [
+        "Bo Jiang",
+        "Zizhuo Wang",
+        "Nanxi Zhang"
+      ],
+      "abstract": "Many online platforms adopt a price alert mechanism to facilitate customers tracking price changes. This mechanism allows customers to register their valuation with the system if they find the price higher than their valuation. Once the price drops below the customers’ registered price, a message is sent to notify customers. This paper formulates the interaction between the seller and customers as a Markov decision process. We assume customers are patient and are willing to wait for K additional periods for the price to drop if the current price is high. We first analyze the model in which [Fo",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.05665",
+      "doi": "10.1287/mnsc.2024.05665",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.05665"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.05665"
+        }
+      ],
+      "id": "p_d890733eb5c4dd",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Service-Oriented Considerate Routing: Data, Predictions, and Robust Decisions",
+      "authors": [
+        "Yue Zhao",
+        "Zhixing Luo",
+        "Stanley Frederick W. T. Lim",
+        "Caihua Chen",
+        "Melvyn Sim"
+      ],
+      "abstract": "In this research, we focus on improving service-oriented routing by addressing the nuanced challenge of punctuality through the consideration of couriers’ ability to ensure on-time deliveries. We utilize a comprehensive real-world data set from a cold chain logistics firm for analysis. Our empirical investigation indicates that relying solely on travel distance is inadequate for accurate delivery time prediction. We highlight critical elements, including couriers’ fixed effects and workload, as key covariates to improve prediction performance. Distinguishing our work from existing literature, ",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.05530",
+      "doi": "10.1287/mnsc.2024.05530",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.05530"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.05530"
+        }
+      ],
+      "id": "p_f10eef259492af",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "The Information Content of Commodity Futures Markets",
+      "authors": [
+        "Romulo Alves",
+        "Yifan Ma",
+        "Marta Szymanowska"
+      ],
+      "abstract": "Among commodity futures sectors, only industrial metals returns predict future industrial production growth and revisions in producers’ expectations about future economic conditions across a wide range of countries. This predictive power is stronger in countries more exposed to the global economy, is driven by demand shocks, persists after controlling for trade dependence, continues to hold after the financialization of commodity markets, and is reflected in international stock returns. In contrast, energy and agriculture futures also contain relevant information but mainly for countries that ",
+      "source_url": "https://doi.org/10.1287/mnsc.2023.00899",
+      "doi": "10.1287/mnsc.2023.00899",
+      "aliases": [
+        "doi:10.1287/mnsc.2023.00899"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2023.00899"
+        }
+      ],
+      "id": "p_30693436d4806a",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "An Information-Based Theory of Auditor Switching",
+      "authors": [
+        "Mingcherng Deng",
+        "Jing Li",
+        "Nan Zhou"
+      ],
+      "abstract": "We model auditor switching through a tender process involving an incumbent auditor, who has private information about the client firm’s audit cost (driven by audit complexity or audit risk), and an uninformed prospective auditor. When a firm’s audit cost is high, the auditor is more susceptible to audit failure by erroneously attesting to the firm’s favorable report. We show that, in equilibrium, the client facing a high audit cost is more likely to switch to a prospective auditor because of the winner’s curse. Clients who switch auditors experience a reduction in the overall expected audit fe",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.05977",
+      "doi": "10.1287/mnsc.2024.05977",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.05977"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.05977"
+        }
+      ],
+      "id": "p_c48c0ef66172e3",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Dynamic Matching with Postallocation Service and Its Application to Refugee Resettlement",
+      "authors": [
+        "Kirk Bansak",
+        "Soonbong Lee",
+        "Vahideh Manshadi",
+        "Rad Niazadeh",
+        "Elisabeth Paulson"
+      ],
+      "abstract": "Motivated by our collaboration with a major refugee resettlement agency in the United States, we study a dynamic matching problem where each new arrival (a refugee case) must be matched immediately and irrevocably to one of the static resources (a location with a fixed annual quota). In addition to consuming the static resource, each case requires postallocation service from a server, such as a translator. Given the time-consuming nature of service, a server may not be available at a given time, thus we refer to it as a dynamic resource. Upon matching, the case will wait to avail service in a ",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.07817",
+      "doi": "10.1287/mnsc.2024.07817",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.07817"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.07817"
+        }
+      ],
+      "id": "p_43036271617cb1",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "The Market Cost of Business Cycle Fluctuations",
+      "authors": [
+        "Anisha Ghosh",
+        "Christian Julliard",
+        "Michael J. Stutzer"
+      ],
+      "abstract": "We propose a novel approach to measure the cost of aggregate economic fluctuations that does not require complete specification of investors’ risk preferences or their beliefs. With data on consumption and asset prices, an information-theoretic method is used to recover an information kernel (I-SDF). The I-SDF prices asset returns much better than tightly parametrized structural models, thereby offering a reliable candidate for the measurement of the welfare cost of business cycles. Our method enables the estimation of both the unconditional (or, average) cost of fluctuations, as well as the c",
+      "source_url": "https://doi.org/10.1287/mnsc.2023.00484",
+      "doi": "10.1287/mnsc.2023.00484",
+      "aliases": [
+        "doi:10.1287/mnsc.2023.00484"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2023.00484"
+        }
+      ],
+      "id": "p_05ff8fa790ff97",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "2026 Management Science Service Awards",
+      "authors": [],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1287/mnsc.2026.servawards.v72.n12",
+      "doi": "10.1287/mnsc.2026.servawards.v72.n12",
+      "aliases": [
+        "doi:10.1287/mnsc.2026.servawards.v72.n12"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2026.servawards.v72.n12"
+        }
+      ],
+      "id": "p_f37fa317c784fd",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Too Good to Be True – Individual and Collective Decision-Making with Misleading Signals",
+      "authors": [
+        "Sebastian Fehrler",
+        "Anna Hochleitner",
+        "Moritz Janas"
+      ],
+      "abstract": "In many situations, an abundance of misleading evidence—such as fake customer reviews—can lead to false or deceptive conclusions. We experimentally investigate individual and collective decision-making in an information structure in which signals can be correlated, depending on the state of the world. In this setting, too much evidence pointing in one direction has the potential to mislead, necessitating a level of sophistication for rational decision-making. Overall, participants’ performance is poor with only small differences in collective and individual decision-making accuracy. Interestin",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.06504",
+      "doi": "10.1287/mnsc.2024.06504",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.06504"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.06504"
+        }
+      ],
+      "id": "p_9760bdc372f4d1",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Forecasting and Managing Correlation Risks",
+      "authors": [
+        "Tim Bollerslev",
+        "Sophia Zhengzi Li",
+        "Yushan Tang"
+      ],
+      "abstract": "We propose a novel and easy-to-implement framework for forecasting time-varying correlations based on a large set of salient realized correlation features and the sparsity-encouraging Least Absolute Shrinkage and Selection Operator technique. Considering the universe of S&P 500 stocks, we find that the new approach manifests in statistically superior out-of-sample forecasts compared with commonly used procedures. We further demonstrate how the forecasts translate into significant economic gains in the form of higher pairs trading profits, better equity premium predictions, more accurate portfo",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.08294",
+      "doi": "10.1287/mnsc.2024.08294",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.08294"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.08294"
+        }
+      ],
+      "id": "p_901a2c4b4907dc",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Continuity of Fixed-Fraction Rules: Comment on “Sharing Sequentially Triggered Losses: Automated Conflict Resolution Through Smart Contracts”",
+      "authors": [
+        "René van den Brink",
+        "Elena Gavilán",
+        "Conrado Manuel",
+        "Takayuki Oishi"
+      ],
+      "abstract": "The class of fixed-fraction rules for sharing sequentially triggered losses has been axiomatized using a set of axioms that include continuity. In this note, we show that continuity is redundant because it is implied by the other axioms. This allows for a more parsimonious characterization and thus reducing complexity. This paper was accepted by Manel Baucels, behavioral economics and decision analysis. Funding: T. Oishi acknowledges financial support from the Japan Society for the Promotion of Science [KAKENHI Grant-in-Aid for Scientific Research (C), Project 24K04913]. E. Gavilán and C. Manu",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.03401",
+      "doi": "10.1287/mnsc.2025.03401",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.03401"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.03401"
+        }
+      ],
+      "id": "p_e2bbb52010aba6",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "COPPAcalypse? The YouTube Settlement’s Impact on Kids’ Content",
+      "authors": [
+        "Garrett A. Johnson",
+        "Tesary Lin",
+        "Liang Zhong",
+        "James C. Cooper"
+      ],
+      "abstract": "We examine how privacy restrictions affect online content creation and consumption by evaluating the impact of YouTube’s settlement with the Federal Trade Commission over violating the Children’s Online Privacy Protection Act. Under the settlement, YouTube limited personalization for made-for-kids (MFK) content starting in January 2020, and this included personalized ads and content engagement features such as subscriber notifications and playlists. We study the resulting impact on 5,066 top American YouTube channels by comparing the MFK content creators to their non-MFK counterparts using a d",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.05295",
+      "doi": "10.1287/mnsc.2024.05295",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.05295"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.05295"
+        }
+      ],
+      "id": "p_5a86ff4f647407",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Does the Financial Experience of SEC Regional Directors Impact SEC Investigations?",
+      "authors": [
+        "James Justin Blann"
+      ],
+      "abstract": "The U.S. Security and Exchange Commission’s (SEC’s) Division of Enforcement is frequently criticized for its ineffective oversight, and certain vocal critics attribute this to a lack of financial experience within the SEC. Using novel hand-collected data on SEC regional directors, I find that most of these senior SEC officials lack practical financial experience. I then use a staggered difference-in-differences research design and find that directors with financial experience open 62% more investigations (i.e., four to five additional investigations per office-year). This result is consistent ",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.05302",
+      "doi": "10.1287/mnsc.2024.05302",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.05302"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.05302"
+        }
+      ],
+      "id": "p_08cadaf00a774b",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Unlocking Local Market Information Through Franchising",
+      "authors": [
+        "Steven Chong Xiao",
+        "Jiadi Xu"
+      ],
+      "abstract": "This paper examines the role of franchising in enabling firms to access valuable local market information. Using comprehensive data on U.S. franchised establishments, we show that franchisee-owned establishment openings robustly predict future local economic growth reflected by house price appreciation, whereas franchisor-owned outlets lack such predictive power. Franchisee investments are especially informative in markets with greater uncertainty and complexity and when facing higher investment hurdles. Franchisors appear sensitive to information frictions, avoiding direct investment in new m",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.05903",
+      "doi": "10.1287/mnsc.2024.05903",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.05903"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.05903"
+        }
+      ],
+      "id": "p_9e9963e7467c15",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Willful Ignorance and Moral Behavior",
+      "authors": [
+        "Raphael Epperson",
+        "Andreas Gerster"
+      ],
+      "abstract": "Consumers’ willful ignorance about the consequences of their actions may impede moral behavior. We test this concern in a real-world context based on a laboratory experiment and field data. We find that willful ignorance about farming practices increases consumption of meat from intensive farming, both in the laboratory and at university canteens. Individuals who prefer to avoid costless evidence are particularly responsive to it, yet their behavioral response vanishes within two weeks. Both findings demonstrate how difficult it is for organizations and governments to address willful ignorance",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.01176",
+      "doi": "10.1287/mnsc.2025.01176",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.01176"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.01176"
+        }
+      ],
+      "id": "p_2ee4fcd4111464",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Executive Cooperativeness: Evidence from Conference Calls",
+      "authors": [
+        "Wei Cai",
+        "Kunlu Ju",
+        "Ethan Rouen",
+        "Yuan Zou"
+      ],
+      "abstract": "Cooperativeness is essential to individual and organizational success. We exploit a unique feature of conference calls to study individual executives’ cooperativeness, indicated by their directly inviting colleagues to respond to analysts’ questions, and its relation with their career outcomes and firm performance. After validating our measure, we find that cooperativeness is associated with relevant executive characteristics. Older, more senior, and more experienced executives are more likely to display cooperativeness. We also find that cooperativeness persists but can be influenced by colle",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.05902",
+      "doi": "10.1287/mnsc.2024.05902",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.05902"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.05902"
+        }
+      ],
+      "id": "p_f8088ab1738933",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Privacy Regulation and Fintech Lending",
+      "authors": [
+        "Sebastian Doerr",
+        "Leonardo Gambacorta",
+        "Luigi Guiso",
+        "Marina Sanchez del Villar"
+      ],
+      "abstract": "Consumers dislike sharing data with fintechs, but greater access to data can improve loan market outcomes through better screening. We study how the California Consumer Privacy Act (CCPA), which grants users control over and mitigates concerns about sharing their data, affects fintech lending. After the CCPA’s introduction, fintechs’ loan rates decline relative to those of other lenders. In addition, rate dispersion across fintech loans increases, fintechs deny more applications, and they make greater use of nontraditional credit scoring models, whereas their default rates decline by more than",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.02874",
+      "doi": "10.1287/mnsc.2025.02874",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.02874"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.02874"
+        }
+      ],
+      "id": "p_f4b941e1d644d7",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "“Glossy Green” Banks: The Disconnect Between Environmental Disclosures and Lending Activities",
+      "authors": [
+        "Mariassunta Giannetti",
+        "Martina Jasova",
+        "Maria Loumioti",
+        "Caterina Mendicino"
+      ],
+      "abstract": "Using confidential information on banks’ portfolios, we show that banks that emphasize the sustainability of their lending policies in their disclosures do not exhibit a reduced environmental impact and, if anything, they extend a higher volume of credit to brown borrowers, without charging higher interest rates, shortening debt maturity, or requiring more collateral. These results cannot be attributed to the financing of borrowers’ transition toward greener technologies. Examining the mechanisms behind the strategic disclosure choices reveals that banks extend credit to existing brown borrowe",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.07420",
+      "doi": "10.1287/mnsc.2024.07420",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.07420"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.07420"
+        }
+      ],
+      "id": "p_2766ad0945e462",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Evolution of Ride Services: From Ride Hailing to Autonomous Vehicles",
+      "authors": [
+        "Daehoon Noh",
+        "Tunay I. Tunca",
+        "Yi Xu"
+      ],
+      "abstract": "In recent years, the ride service industry has been evolving rapidly, driven by disruptive technologies such as mobile apps, artificial intelligence, and autonomous vehicles (AVs). Whereas platform-based decentralized ride-hailing (RH) companies have gained significant market share, vertically integrated robotaxi services using emerging AVs are starting to enter the market. In this paper, we aim to provide insights about the evolution and the future of ride services, studying these two competing business approaches. We game-theoretically model and analyze the competition between a platform-bas",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.02733",
+      "doi": "10.1287/mnsc.2025.02733",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.02733"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.02733"
+        }
+      ],
+      "id": "p_897c2e600a0a16",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Investment Performance of Private Pension Plans: Defined Benefit vs. Defined Contribution",
+      "authors": [
+        "Donghyeok Jang",
+        "Youchang Wu"
+      ],
+      "abstract": "Using data on over 160,000 U.S. private pension plans, we analyze the investment performance of defined benefit (DB) and defined contribution (DC) plans. We find a positive asset size effect in performance, stronger in DB plans partly because of greater economies of scale in administrative expenses. Small DB plans underperform small DC plans on various performance metrics and face the highest termination risk. After adjusting for investable passive benchmarks, DC plans outperform DB plans in all but the largest size decile. Our findings suggest that plan consolidation and converting small DB p",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.05241",
+      "doi": "10.1287/mnsc.2024.05241",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.05241"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.05241"
+        }
+      ],
+      "id": "p_26d510751573c5",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Estimating Effects of Long-Term Treatments",
+      "authors": [
+        "Shan Huang",
+        "Chen Wang",
+        "Yuan Yuan",
+        "Jinglong Zhao",
+        "Brocco (Jingjing) Zhang"
+      ],
+      "abstract": "Estimating the effects of long-term treatments through A/B testing is challenging. Treatments, such as updates to product functionalities, user interface designs, and recommendation algorithms, are intended to persist within the system for a long duration of time after their initial launches. However, because of the constraints of conducting long-term experiments, practitioners often rely on short-term experimental results to make product launch decisions. It remains open how to accurately estimate the effects of long-term treatments using short-term experimental data. To address this question",
+      "source_url": "https://doi.org/10.1287/mnsc.2023.02575",
+      "doi": "10.1287/mnsc.2023.02575",
+      "aliases": [
+        "doi:10.1287/mnsc.2023.02575"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2023.02575"
+        }
+      ],
+      "id": "p_d8f57176156bad",
+      "discovered_at": "2026-12-05",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-05",
+          "source_id": "ms"
+        }
+      ]
+    },
     {
       "title": "DP22240 Reducing mental-health stigma and encouraging help-seeking: A randomized online intervention in Spain",
       "authors": [
