@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-06",
   "editorial_policy": "真实论文；主发现仅在证据允许范围内陈述；研究迁移为待检验假设；官方摘要和已读论文正文分开标记；不会将旧稿新发当首次公开。仅公开资料。",
   "reviews": [
     {
@@ -630,6 +630,232 @@
       "reviewed_at": "2026-12-04",
       "reviewer": "assistant-editorial",
       "confidentiality": "仅公开学术信息、公开辅助数据入口与可判别研究设计；不上传私有银行贷款、公司关联或用户未发表系数。"
+    },
+    {
+      "paper_id": "p_9e9963e7467c15",
+      "title": "Unlocking Local Market Information Through Franchising",
+      "title_zh": "特许经营如何利用本地信息：区分本地投资的信息优势与行政偏袒",
+      "authors": [
+        "Steven Chong Xiao",
+        "Jiadi Xu"
+      ],
+      "venue": "Management Science 72(12), 10494–10512",
+      "publication_date": "2026-04-21",
+      "version_note": "2026-12期次新收录，2026-04-21首次在线，2025-10-03接受；SSRN 2024-04-30初次上线、2025-10-03修订。非12月首次公开。",
+      "circle": "core",
+      "signal": "期刊摘要及正式在线附录已核查",
+      "priority": "3–7天内做GP地理信息测度试验",
+      "confidence": "官方摘要及公开附录A、B、C节；正文未取得",
+      "evidence_level": "official-abstract",
+      "read_scope": "核对INFORMS官方摘要、SSRN修订记录、公开附录首页截图及A、B.1–B.4、C节；未取得正文、未复现估计。",
+      "recommendation_class": "直接可用",
+      "quality_gate": {
+        "fit": 5,
+        "identification_gain": 4,
+        "data_access": 3,
+        "discriminability": 4
+      },
+      "topics": [
+        "local information",
+        "organizational boundaries",
+        "VC screening",
+        "geographic granularity",
+        "government LP"
+      ],
+      "related_projects": [
+        "p1",
+        "P1-01本地信息优势",
+        "P1-02地方偏袒",
+        "P1-03GP裁量",
+        "P1-04产业联系"
+      ],
+      "finding_zh": "主体为美国特许加盟商与品牌总部；比较新开网点的所有权形式与未来当地房价增长，另考察距离和直飞连通性。邮编层面加盟商开店预测未来房价增长，总部直营开店无同样预测能力；不确定性、市场复杂度和开店门槛较高时差异更明显。尤其值得注意的是公开附录B.4将地理尺度改成县后，总部开店具有正向预测能力，加盟商不再有相同预测力。原文是预测性证据，非加盟商创造经济增长的因果证明。",
+      "data_method_zh": "附录使用NETS网点数据、2019 Entrepreneur特许品牌清单、HQDuns识别直营与加盟，并用2016麦当劳披露核验；州级数量相关系数直营0.861、加盟0.996。附录B.4使用县年固定效应及1–3年未来房价增长，另以Zillow ZHVI检验。NETS商业数据及进入退出日期有局限，正文样本期、主回归系数未核；直飞航线不自动外生。",
+      "economic_primitive_zh": "分散化组织的局部信息具有空间尺度，总部的宏观信息可能和本地代理人的细粒度知识互补。信息优势应能预测独立于行政考核及资金注入的质量信号，而非仅表现为本地选择更多。",
+      "transfer_zh": "从总部/加盟商选址换成政府LP、受委托GP与市场VC选择创业项目，从邮编未来房价换成投资前独立质量信号及事后市场验证，从加盟契约换成返投约束与GP裁量。新增问题：GP历史行业及区县/城市/省级知识与政府LP辖区是否一致？相对Beraja等的政府VC及市场跟投和Poelhekke–Wache的地方生态效应，新增的是区分信息空间尺度、行政辖区及真实经营地，而非重复本地份额回归。",
+      "bridge_assumption_zh": "政策前投资经验与实际团队办公位置能代理GP可用信息，而非政府关系、集聚或行政迁址；需要可比项目池、独立质量信号和事前变量。事后融资受投资本身影响，不能单独证明事前筛选。",
+      "alternative_zh": "真实产业联系、共同景气、财政税基、政治目标、返投合规、选择性迁址以及投资后赋能皆可能生成同样本地份额或后续融资表现。",
+      "test_zh": "以政策前固定窗口分别构造GP区县/城市/省及行业经验，用实际经营地而非迁入注册地址。比较同GP不同LP基金，在GP熟悉度×政府辖区匹配四格中检验：信息机制预测无返投但GP熟悉的地区也具有更好独立质量验证，尤其对低透明度企业；合同机制预测熟悉度相同仍有辖区和严格返投压力效应，不一定改善独立质量验证。用投资前已形成但后来公开的第三方信号（如事前专利申请，需审查信息可得性）辅助检验。独立市场后续跟投是综合结果。加入未获投本地供应商和邻地投资就业变化，分离共同景气、真实产业联系和空间挤出；行政边界不自动提供准实验。",
+      "data_ideal_zh": "GP实际办公、事前项目池及尽调和拒绝记录、LP-GP真实合同、企业生产地址、独立事前质量信号、后续融资、未获投供应商订单及邻地就业。大量微观数据需授权。",
+      "data_pilot_zh": "第1–2天读取国办发〔2025〕1号、郑州2026-09-10及09-28子基金管理机构公示、中基协公开登记；第3–5天从公开融资公告、公司官网和登记信息人工抽20–30个事件，记录GP注册/实际办公、企业注册/实际经营地址及政策前投资；第6–7天比较三个空间口径、后续独立融资与匹配缺失率。只有披露交易不能编码未见项目为零，不能建立完整未获投风险集。",
+      "data_feasibility_zh": "中基协登记、公开遴选、部分融资及公司经营信息可采；完整历史、旧地址、合同和未获投项目难得。城市年鉴部分就业工资指标因统计制度修订已取消，须审计跨期口径。NETS不默认开放。",
+      "read_in_days": "一周内完成20–30笔GP—LP辖区—经营地—历史经验小样本覆盖率与空间尺度检验；另申请正文。",
+      "kill_condition": "若仅有省级注册地址和已投资项目，则不能区分知识优势、行政辖区与资助后成长；降为描述性测量。缺邻地及未获投供应商数据不估净外溢。",
+      "abstract_en_summary": "Editorial English paraphrase: Franchisee openings forecast subsequent neighborhood house-price growth more effectively than company-owned openings; the online appendix reports a different relationship at county scale.",
+      "abstract_en_url": "https://doi.org/10.1287/mnsc.2024.05903",
+      "sources": [
+        {
+          "label": "INFORMS article and publication history",
+          "url": "https://doi.org/10.1287/mnsc.2024.05903",
+          "scope": "official-abstract"
+        },
+        {
+          "label": "INFORMS online appendix A, B.1–B.4, C",
+          "url": "https://pubsonline.informs.org/doi/suppl/10.1287/mnsc.2024.05903/suppl_file/mnsc.2024.05903.sm1.pdf",
+          "scope": "published-appendix-sections-reviewed"
+        },
+        {
+          "label": "SSRN version history",
+          "url": "https://ssrn.com/abstract=4811276",
+          "scope": "version-history"
+        },
+        {
+          "label": "Government as Venture Capitalists in AI",
+          "url": "https://www.nber.org/papers/w32701",
+          "scope": "collision-check"
+        },
+        {
+          "label": "Poelhekke–Wache local ecosystem effects",
+          "url": "https://doi.org/10.1016/j.jbusvent.2026.106588",
+          "scope": "collision-check"
+        },
+        {
+          "label": "State Council government fund guidance",
+          "url": "https://app.www.gov.cn/govdata/gov/202501/07/523418/article.html",
+          "scope": "public-policy"
+        },
+        {
+          "label": "Zhengzhou GP selection notice reproduced by industry press",
+          "url": "https://news.pedaily.cn/202609/568879.shtml",
+          "scope": "public-pilot-data-secondary-reproduction"
+        },
+        {
+          "label": "Second selection notice",
+          "url": "https://news.pedaily.cn/202609/569704.shtml",
+          "scope": "public-pilot-data-secondary-reproduction"
+        },
+        {
+          "label": "AMAC manager and product disclosure",
+          "url": "https://gs.amac.org.cn/",
+          "scope": "public-pilot-data"
+        },
+        {
+          "label": "NBS city yearbook employment-data limitation",
+          "url": "https://www.stats.gov.cn/hd/lyzx/zxgk/202508/t20250807_1960616.html",
+          "scope": "measurement-limitation"
+        }
+      ],
+      "reviewed_at": "2026-12-06",
+      "reviewer": "assistant-editorial",
+      "limitation_zh": "期刊摘要和正式附录核查；正文未读。预测证据不能当政府资本因果结果。",
+      "confidentiality": "仅公开材料及一般可证伪设计，不含私人数据、未发表系数。"
+    },
+    {
+      "paper_id": "p_2b6ab55f6526da",
+      "title": "How Does Capital Flow To Poor Countries? Evidence from Venture Capital and Private Equity",
+      "title_zh": "资本为何不去贫穷地区？随机项目画像识别投资者地理折价",
+      "authors": [
+        "Emanuele Colonnelli",
+        "Marcio Cruz",
+        "Josh Lerner",
+        "Mariana Pereira-Lopez",
+        "Yuanchang Wei"
+      ],
+      "venue": "NBER Working Paper 36036; HBS WP 27-059; BFI WP 2026-154",
+      "publication_date": "2026-11",
+      "version_note": "NBER 2026-11，BFI 2026-11-17；作者注明2025-11第一稿，曾用How Do Emerging Markets Investors Make Decisions?题目。主库11-16发现，本轮补充核查，非12月首发。",
+      "circle": "core",
+      "signal": "官方摘要及作者稿索引节选已核查",
+      "priority": "3–7天设计政府LP/市场GP随机项目画像小样本",
+      "confidence": "NBER/BFI官方摘要及2026-11稿可索引引言、2.2、3.1；未取得全文",
+      "evidence_level": "official-abstract",
+      "read_scope": "核对NBER/BFI官方摘要及作者稿可索引第2、7、11页，完整PDF打开失败，无法逐表或截图核查；不冒充全文。",
+      "recommendation_class": "可形成新题",
+      "quality_gate": {
+        "fit": 5,
+        "identification_gain": 5,
+        "data_access": 3,
+        "discriminability": 5
+      },
+      "topics": [
+        "venture capital",
+        "private equity",
+        "geographic discount",
+        "randomized investor profiles",
+        "risk management"
+      ],
+      "related_projects": [
+        "p1",
+        "P1-01信息摩擦",
+        "P1-02地方偏袒",
+        "P1-03返投契约",
+        "P1-05政治财政目标"
+      ],
+      "finding_zh": "主体为108国1485名VC/PE投资者。对现实化的假想项目画像随机呈现公司特征、所在地及融资条件，观察投资意愿评分。基本面相同的贫穷国家项目获得较低兴趣；聚焦新兴市场的投资者折价较小，主动管理国别风险者亦报告较低折价。随机化识别所在地属性对评分的作用，主动风险管理不是随机处理；没有随机分配实际资金。",
+      "data_method_zh": "2026-11可索引作者稿引言及2.2、3.1：IFC合作调查2024-12至2026-02，匹配PitchBook历史投资；每人评价10个随机组合画像，七点兴趣量表。维度含增长、盈利、团队、行业、轮次、地点和条款；明确假想，激励为同类投资者基准报告，非真实投资机会。完整回归、样本权重及附录未读；作者稿记载预注册号AEARCTR-0014577，注册细节未独立核实。",
+      "economic_primitive_zh": "地理投资折价可来自地区制度风险、投资者的信息与风险管理能力或契约约束。随机项目属性能分离地点与基本面共变，再随机化信息与合同属性可区分部分竞争机制。",
+      "transfer_zh": "由跨国VC/PE评价项目切换成政府直投、政策LP子基金与市场VC评价创业项目。将国别制度换成合法返投资格、真实经营地和明确风险分担，结果为投资意愿、预期回报/下行风险及追加尽调。相对Startups in Africa创业者融资偏好、Beraja等实际政府VC、QSBS地理扩展，新增是投资者端随机分离项目属性，而非观察地域份额与退出。核心问题：基本面、真实经营联系与信息相同后，返投资格本身带来多少额外投资意愿？",
+      "bridge_assumption_zh": "专业GP愿参与并理解假想合同；只能使用合法可行的返投资格与经营地组合，清楚说明风险补偿归属。跨国主权风险不等同中国省界，地点偏好不等于歧视，意愿不等于真实出资或福利。",
+      "alternative_zh": "返投考核和合同回报可使地域选择理性化；当地上下游需求、GP专业经验、风险补偿亦影响回报；受访者社会期许或策略性回答可改变评分。",
+      "test_zh": "预注册分层随机画像，受访者固定效应，独立变化合法的返投资格/实际经营地点、可信第三方经营订单信息、明确风险补偿；行业、成长、轮次、估值保持独立且组合合法。信息摩擦预测第三方信息缩小陌生地区折价，特别在GP缺当地经验时；合同机制预测基本面和信息相同后，返投资格仍影响意愿且严格目标下更大；风险分担预测补偿改变下行评价而不必改善质量判断。分别记录投资兴趣、预期收益、下行风险和尽调意愿。用真实项目与实际经营/供应商联系另行验证；评分实验不能识别实际投资或净外溢。",
+      "data_ideal_zh": "真实备选项目及审核评分、随机调查、LP-GP合同、真实出资、经营地、供应商关系、未获资项目；需GP合作、伦理/合规审查和数据授权。",
+      "data_pilot_zh": "第1–2天从国办指导文件、中基协登记、郑州GP遴选公示抽20个GP/基金，检查公开规则及合法组合；第3–4天做12–20张明确标识为假想的合成项目画像，独立变化合规返投资格、经营地点、第三方经营信息与补偿；第5–7天核验招募机构类型、设计操纵检查、样本量和伦理审查方案。未取得GP同意和真实评分；不使用LLM模拟回答冒充调查。",
+      "data_feasibility_zh": "公开规范、遴选、管理人登记及原文摘要/索引节选可获取；IFC微观调查、真实GP响应和申请拒绝及交易数据未获授权。公开样本能验证制度组合及招募框，不足以估计评分效应。",
+      "read_in_days": "一周内取得完整版/实验题目（如可访问），完成画像设计与合法组合、功效分析及招募可行性审查；非已执行实验。",
+      "kill_condition": "没有真实专业GP参与、无法在合法组合中独立变化属性，或仅靠模拟回答，则降为方法借鉴；只观察意愿不声称真实资本配置，缺非受资及外地结果不谈净福利。",
+      "abstract_en_summary": "Editorial English paraphrase: Randomized hypothetical company profiles reveal lower investment interest for otherwise comparable businesses in poorer countries. Emerging-market specialists display smaller location discounts; active risk management is associated with smaller discounts.",
+      "abstract_en_url": "https://www.nber.org/papers/w36036",
+      "sources": [
+        {
+          "label": "NBER w36036 official abstract",
+          "url": "https://www.nber.org/papers/w36036",
+          "scope": "official-abstract-version"
+        },
+        {
+          "label": "BFI 2026-11-17 official abstract",
+          "url": "https://bfi.uchicago.edu/working-papers/how-does-capital-flow-to-poor-countries-evidence-from-venture-capital-and-private-equity/",
+          "scope": "official-abstract-version"
+        },
+        {
+          "label": "HBS November 2026 indexed manuscript excerpts",
+          "url": "https://www.hbs.edu/ris/Publication%20Files/27-059_1_18a3fe3b-ee02-4f33-ac9d-93bd491713d9.pdf",
+          "scope": "indexed-excerpts-only"
+        },
+        {
+          "label": "Author manuscript indexed sections",
+          "url": "https://static1.squarespace.com/static/5596b3d9e4b0dd603214b252/t/6af2acfb66f5da28d9c97799/1794288891808/CCLPW_November2026.pdf",
+          "scope": "indexed-excerpts-only"
+        },
+        {
+          "label": "IFC global private capital investor survey",
+          "url": "https://www.ifc.org/en/insights-reports/global-private-capital-investors-survey",
+          "scope": "survey-description"
+        },
+        {
+          "label": "Related Startups in Africa",
+          "url": "https://www.nber.org/papers/w35261",
+          "scope": "collision-check"
+        },
+        {
+          "label": "Government as Venture Capitalists in AI",
+          "url": "https://www.nber.org/papers/w32701",
+          "scope": "collision-check"
+        },
+        {
+          "label": "QSBS geographic expansion",
+          "url": "https://www.nber.org/papers/w36039",
+          "scope": "collision-check"
+        },
+        {
+          "label": "State Council guidance",
+          "url": "https://app.www.gov.cn/govdata/gov/202501/07/523418/article.html",
+          "scope": "public-policy"
+        },
+        {
+          "label": "AMAC disclosure",
+          "url": "https://gs.amac.org.cn/",
+          "scope": "public-pilot-data"
+        },
+        {
+          "label": "Zhengzhou selection notice",
+          "url": "https://news.pedaily.cn/202609/568879.shtml",
+          "scope": "public-pilot-data-secondary-reproduction"
+        }
+      ],
+      "reviewed_at": "2026-12-06",
+      "reviewer": "assistant-editorial",
+      "limitation_zh": "PDF全文访问失败；仅官方摘要及可索引关键段落；随机呈现属性而非真实资金分配。",
+      "confidentiality": "仅公开资料及一般研究设计，不含私人样本、未发表系数或投资者身份数据。"
     }
   ]
 }
