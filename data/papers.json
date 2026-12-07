@@ -1,8 +1,135 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-06T08:56:47+00:00",
+  "updated_at": "2026-12-07T09:55:02+00:00",
   "papers": [
+    {
+      "title": "DP22255 Enlightenment Under Autocracy: The Intellectual Origins of Liberalism in China",
+      "authors": [
+        "Xizi Luo, Melanie Meng Xue"
+      ],
+      "abstract": "Can liberal ideas take root under autocracy? We investigate the intellectual origins of liberalism in China through the spread and political legacy of Wang Yangming's ideas. Wang held that every person, regardless of rank, could judge right from wrong and had a responsibility to act on that judgment. Using a corpus of more than 12,000 full-length historical books alongside local historical records, we construct measures tracing the spread of his ideas across regions and over time. Public lectures were followed by an increased presence of these ideas in local writing. Regions with greater expos",
+      "source_url": "https://cepr.org/publications/dp22255",
+      "doi": "",
+      "aliases": [
+        "cepr:22255"
+      ],
+      "first_public_date": "2026-12-06",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22255"
+        }
+      ],
+      "id": "p_6201ed7c604efc",
+      "discovered_at": "2026-12-07",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-07",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22256 Unequal Connections: Segregation, Friendship Networks and Racial Labor Market Gaps",
+      "authors": [
+        "Effrosyni Adamopoulou, Tristany Armangué-Jubert, Nezih Guner, Alessandro Ruggieri"
+      ],
+      "abstract": "We study how friendship networks contribute to racial labor market gaps in the United States. Blacks report fewer close friends than Whites, and this gap is larger in more residentially segregated states. Smaller networks tend to be more racially homophilous, particularly among Blacks. Across states, larger racial friendship gaps are associated with larger Black disadvantages in unemployment rates and duration. We use this evidence to discipline an equilibrium search model of costly network formation and job referrals, calibrated to state-level labor markets. Reducing cross-race friendship bar",
+      "source_url": "https://cepr.org/publications/dp22256",
+      "doi": "",
+      "aliases": [
+        "cepr:22256"
+      ],
+      "first_public_date": "2026-12-06",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22256"
+        }
+      ],
+      "id": "p_31d8c3014588bb",
+      "discovered_at": "2026-12-07",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-07",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22254 Prompt-Based Search Markets",
+      "authors": [
+        "Daniel Garcia, Maarten Janssen"
+      ],
+      "abstract": "Relative to search engines, chatbots enable interactive search through multiple queries. We study the effect on market prices and innovation when firms choose to produce innovative niche or broad appeal products. Interactive search is generally inefficient due to price differences between niche and broad products. Consumers benefit if, and only if, the chatbot’s quality is sufficiently high. The chatbot’s optimal quality provision crucially depends on its monetization strategy. Under a contextual-advertising business model, chatbots provide the minimum quality such that consumers adopt it. Ins",
+      "source_url": "https://cepr.org/publications/dp22254",
+      "doi": "",
+      "aliases": [
+        "cepr:22254"
+      ],
+      "first_public_date": "2026-12-06",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22254"
+        }
+      ],
+      "id": "p_11c6f42b732ccd",
+      "discovered_at": "2026-12-07",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-07",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "How judicial specialization affects the cost of equity? Evidence from China's financial courts",
+      "authors": [
+        "Xiaoyan Huo",
+        "Qiyue Sun",
+        "Lanqi Huang",
+        "Fei Guo"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jcorpfin.2026.103127",
+      "doi": "10.1016/j.jcorpfin.2026.103127",
+      "aliases": [
+        "doi:10.1016/j.jcorpfin.2026.103127"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "jcf",
+          "name": "Journal of Corporate Finance",
+          "url": "https://doi.org/10.1016/j.jcorpfin.2026.103127"
+        }
+      ],
+      "id": "p_e8a540c72b6d32",
+      "discovered_at": "2026-12-07",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-07",
+          "source_id": "jcf"
+        }
+      ]
+    },
     {
       "title": "DP22253 A Theory of Political Acquisitions",
       "authors": [
