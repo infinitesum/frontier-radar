@@ -1,8 +1,457 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-07T09:55:02+00:00",
+  "updated_at": "2026-12-08T11:56:49+00:00",
   "papers": [
+    {
+      "title": "DP22258 Dire Straits? Optimal Monetary-Fiscal Policy When Shocks and Policies Redistribute",
+      "authors": [
+        "Lukasz Rachel, Morten Ravn"
+      ],
+      "abstract": "We study optimal stabilization policy in a non-Ricardian New Keynesian model with cyclical inequality and nominal debt of arbitrary maturity. When long-term bond prices and inflation drive inequality, policy under commitment responds to cost-push shocks with a dovish monetary stance to stabilize bond prices and a fiscal tightening to contain inflation. Under discretion, debt provides partial commitment; yet controlling inflation requires a hawkish monetary response, driving bond-price volatility, inequality, and welfare losses. With heterogeneous labor income exposure, long-term debt becomes a",
+      "source_url": "https://cepr.org/publications/dp22258",
+      "doi": "",
+      "aliases": [
+        "cepr:22258"
+      ],
+      "first_public_date": "2026-12-08",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22258"
+        }
+      ],
+      "id": "p_e9d341d46e4ba7",
+      "discovered_at": "2026-12-08",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-08",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22263 The Mechanics of Recoveries",
+      "authors": [
+        "Antonio Fatás, Ilian Mihov"
+      ],
+      "abstract": "Business cycles are usually described as alternating recessions and expansions. We split each post-war U.S. expansion into two phases: a recovery, when GDP grows rapidly after the NBER trough, and a mature expansion, when growth settles at a slower pace. We date the transition cycle by cycle, as a break in GDP growth; recoveries last one to seven quarters. The two phases differ sharply. Labor productivity grows at 4.3% a year in recoveries and 1.7% afterward, and real stock prices rise about four times as fast in recoveries as afterward. When the recovery ends, GDP per capita exceeds its pre-r",
+      "source_url": "https://cepr.org/publications/dp22263",
+      "doi": "",
+      "aliases": [
+        "cepr:22263"
+      ],
+      "first_public_date": "2026-12-08",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22263"
+        }
+      ],
+      "id": "p_8a7462e5ea8841",
+      "discovered_at": "2026-12-08",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-08",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22264 Debt Overhang versus Liquidity: Equilibrium Transitions in Heterogeneous-Agent Economies",
+      "authors": [
+        "Abdoulaye Ndiaye"
+      ],
+      "abstract": "Macroeconomists routinely compute transition paths after unexpected income or policy shocks, presuming that a unique equilibrium exists. If existence fails, numerical solvers can return discretization artifacts; if uniqueness fails, a single shock yields conflicting impulse responses. I show that in the continuous-time Huggett economy, debt overhang and liquidity govern the existence and uniqueness of equilibrium transition dynamics. With short-term bonds in zero net supply, aggregate consumption must equal output at every instant, and no bond-price drop can absorb a balance-sheet shock. Exist",
+      "source_url": "https://cepr.org/publications/dp22264",
+      "doi": "",
+      "aliases": [
+        "cepr:22264"
+      ],
+      "first_public_date": "2026-12-08",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22264"
+        }
+      ],
+      "id": "p_1a02bce2e625a5",
+      "discovered_at": "2026-12-08",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-08",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22260 Robust Bayesian VARs through Power Posteriors",
+      "authors": [
+        "Florian Huber, Massimiliano Marcellino, Tobias Scheckel"
+      ],
+      "abstract": "Model misspecification in multivariate econometric models can strongly influence estimates of quantities of interest such as impulse response functions, structural parameters, and forecast distributions, even more so at longer horizons due to parameter convolution. We propose powered Bayesian VARs (pBVARs) to address specification issues. Instead of using the standard posterior, we rely on the power posterior that raises each equation-specific likelihood to a fractional power, which makes posterior inference more robust to unknown misspecification. Equation-specific learning rates are selected",
+      "source_url": "https://cepr.org/publications/dp22260",
+      "doi": "",
+      "aliases": [
+        "cepr:22260"
+      ],
+      "first_public_date": "2026-12-08",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22260"
+        }
+      ],
+      "id": "p_b238f9b151f88a",
+      "discovered_at": "2026-12-08",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-08",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22262 Imperfect Risk Sharing and Unstable Monetary Unions",
+      "authors": [
+        "Edouard Challe, Antoine Frech"
+      ],
+      "abstract": "We study monetary-fiscal interactions in a two-country monetary union when risk sharing is imperfect internationally and domestically, i.e., against within-country individual income shocks. Imperfect domestic risk sharing considerably expands the range of policy rules inconsistent with public debt stability, relative to the full within-country insurance benchmark. The culprits are (i) a feedback loop between public debt and interest rates due to domestically incomplete markets, and (ii) its spillovers to the rest of the union due to the substitutability of common-currency bonds in households’ ",
+      "source_url": "https://cepr.org/publications/dp22262",
+      "doi": "",
+      "aliases": [
+        "cepr:22262"
+      ],
+      "first_public_date": "2026-12-08",
+      "stage": "working-paper",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22262"
+        }
+      ],
+      "id": "p_f54a820416ef6c",
+      "discovered_at": "2026-12-08",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-08",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22259 Convenience Yields as Fiscal Backing in a Currency Union",
+      "authors": [
+        "Sebastian Schmidt"
+      ],
+      "abstract": "I study how convenience yields on government bonds affect price level determination and the distribution of resources in a currency union such as the euro area. I extend the fiscal theory of the price level to a two-country currency union in which one country’s bonds and central bank reserves provide convenience services. Convenience yields generate seigniorage revenues that back the union’s price level, like primary surpluses. For the price level, only total seigniorage matters. But because convenience yields differ across countries, seigniorage also redistributes resources: even when each co",
+      "source_url": "https://cepr.org/publications/dp22259",
+      "doi": "",
+      "aliases": [
+        "cepr:22259"
+      ],
+      "first_public_date": "2026-12-08",
+      "stage": "working-paper",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22259"
+        }
+      ],
+      "id": "p_9253b8142cee9d",
+      "discovered_at": "2026-12-08",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-08",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22261 Monetary Policy Expectations of Sophisticated Investors",
+      "authors": [
+        "Patrick Coggi, Francesco Franzoni, Pietro Lazzaretto, Michael Weber"
+      ],
+      "abstract": "We study how sophisticated investors form monetary policy expectations and how those expectations shape their portfolios and performance. Using a large corpus of hedge fund investor letters, we build a text-based measure of managers' expectations with a fine-tuned large language model. The expectations are consistent with a Taylor rule and respond to identified monetary policy shocks, especially to forward guidance. The aggregate consensus predicts future changes in the yield curve beyond market-implied rates, survey forecasts, and policy rules, and this edge reflects information about the eco",
+      "source_url": "https://cepr.org/publications/dp22261",
+      "doi": "",
+      "aliases": [
+        "cepr:22261"
+      ],
+      "first_public_date": "2026-12-08",
+      "stage": "working-paper",
+      "discipline": "macro",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22261"
+        }
+      ],
+      "id": "p_ad2fb2fd1c2e18",
+      "discovered_at": "2026-12-08",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-08",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22265 Mixed-Frequency Considerations for Functional VARs",
+      "authors": [
+        "Frank Schorfheide, Stephanie Ettmeier, Chi Hyun Kim"
+      ],
+      "abstract": "We extend the functional vector autoregression (fVAR), which models cross-sectional densities jointly with macroeconomic aggregates, to a mixed-frequency setting via state-space methods and distinguish two sources of information loss: low-frequency sampling of the cross-section, and observation of yearly averages in place of period-level outcomes. Using an analytical decomposition, simulation experiments, and German administrative earnings data (SIAB), we show that low-frequency sampling introduces only minor distortions under sufficient shrinkage, whereas temporal aggregation can distort esti",
+      "source_url": "https://cepr.org/publications/dp22265",
+      "doi": "",
+      "aliases": [
+        "cepr:22265"
+      ],
+      "first_public_date": "2026-12-08",
+      "stage": "working-paper",
+      "discipline": "macro",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22265"
+        }
+      ],
+      "id": "p_1305dcea6aa2e7",
+      "discovered_at": "2026-12-08",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-08",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22257 In Heels and Backwards: The Economic Cost of Women Doing More for Less",
+      "authors": [
+        "David Autor, Simen Markussen, Martin Nybom, Pascual Restrepo, Knut Røed, Anna Salomons"
+      ],
+      "abstract": "Canonical models of gender misallocation predict women will be positively selected in occupations where barriers are high but negatively selected where barriers are low. Contrary to this prediction, Norwegian and Swedish data on cognitive ability, measured from male relatives' military conscription tests, show that women in 1970 were cognitively overqualified across most jobs, exceeding men in the same occupations by $0.21\\sigma$ in Norway and $0.18\\sigma$ in Sweden, a gap that had vanished by 2020. We argue this pervasive overqualification reflects gender barriers that were highest in the mos",
+      "source_url": "https://cepr.org/publications/dp22257",
+      "doi": "",
+      "aliases": [
+        "cepr:22257"
+      ],
+      "first_public_date": "2026-12-07",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22257"
+        }
+      ],
+      "id": "p_cb9777b7cc010b",
+      "discovered_at": "2026-12-08",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-08",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Job Levels and Wages",
+      "authors": [
+        "Christian Bayer",
+        "Moritz Kuhn"
+      ],
+      "abstract": "Abstract Job levels summarize the complexity, autonomy, and responsibility involved in executing tasks. They are conceptually distinct from occupations and education. Our finding that job levels can be constructed from task execution data demonstrates their economic content. We present a novel theory of employer job design in which jobs with different levels emerge endogenously. Using matched employer-employee data, we demonstrate the theory-consistent mediating role of job levels in life-cycle wage growth, gender wage gaps, and returns to education and seniority. Our theory interprets some wa",
+      "source_url": "https://doi.org/10.1093/restud/rdag134",
+      "doi": "10.1093/restud/rdag134",
+      "aliases": [
+        "doi:10.1093/restud/rdag134"
+      ],
+      "first_public_date": "2026-12-07",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "restud",
+          "name": "The Review of Economic Studies",
+          "url": "https://doi.org/10.1093/restud/rdag134"
+        }
+      ],
+      "id": "p_55cae6890a348e",
+      "discovered_at": "2026-12-08",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-08",
+          "source_id": "restud"
+        }
+      ]
+    },
+    {
+      "title": "The Narrative AI Advantage? A Field Experiment on AI-Augmented Evaluations of Early-Stage Innovations",
+      "authors": [
+        "Jacqueline N. Lane",
+        "Léonard Boussioux",
+        "Charles Ayoubi",
+        "Ying Hao Chen",
+        "Camila Lin",
+        "Rebecca Spens",
+        "Pooja Wagh",
+        "Pei-Hsin Wang"
+      ],
+      "abstract": "How do artificial intelligence (AI)-generated explanations affect human judgment in subjective organizational decisions? We study this question in early-stage innovation screening, where evaluators decide whether to accept or reject uncertain ideas. In a field experiment with 228 evaluators screening 48 real submissions, we compare human-only evaluation, black-box large language model (LLM) recommendations, and the same LLM recommendations paired with narrative explanations. Evaluating decisions against an independent expert benchmark, we find that black-box recommendations improve decision qu",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.07984",
+      "doi": "10.1287/mnsc.2024.07984",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.07984"
+      ],
+      "first_public_date": "2026-12-07",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.07984"
+        }
+      ],
+      "id": "p_e41840928ad94c",
+      "discovered_at": "2026-12-08",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-08",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Capturing Firm Economic Events",
+      "authors": [
+        "Khrystyna Bochkay",
+        "Roman Chychyla",
+        "Anthony Joffre",
+        "Jake Krupa"
+      ],
+      "abstract": "A prevalent challenge in the disclosure literature is disentangling firms’ disclosure choices from the changes in firm economics and governance that drive them. To better capture such changes, we propose a parsimonious and dynamic measure based on the frequency of event-driven 8-K items. We validate the measure by showing that it is associated with changes in future firm performance and market participants’ uncertainty about that performance. We further show that the measure is significantly associated with changes in firms’ mandatory and voluntary disclosures and is incremental to traditional",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.06088",
+      "doi": "10.1287/mnsc.2024.06088",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.06088"
+      ],
+      "first_public_date": "2026-12-07",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.06088"
+        }
+      ],
+      "id": "p_3e6acfacd9a273",
+      "discovered_at": "2026-12-08",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-08",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Understanding Negative Risk-Return Trade-Offs",
+      "authors": [
+        "Aoxiang Yang"
+      ],
+      "abstract": "The weak or negative relation between volatility and short-horizon equity and variance risk premia poses a major challenge to standard asset-pricing models, which predict a positive risk-return trade-off. Using U.S. data from 1990 to 2025, I show that this puzzle is concentrated in periods featuring large and persistent volatility spikes, or crisis episodes. To explain this pattern, I develop a structural equilibrium model featuring two types of volatility shocks: small, transitory shocks during normal times and large, persistent shocks during crises. These shocks interact with a fading-memory",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.02917",
+      "doi": "10.1287/mnsc.2025.02917",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.02917"
+      ],
+      "first_public_date": "2026-12-07",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.02917"
+        }
+      ],
+      "id": "p_6c1fb1673e9b8d",
+      "discovered_at": "2026-12-08",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-08",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Does sharing lead to caring? The generosity effect of returning research results to participants",
+      "authors": [
+        "Duong Tien Ha My",
+        "Nguyen Thi Tam Hien",
+        "Pham Khanh Nam",
+        "Brandon J. Restrepo",
+        "Matthias Rieger"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103984",
+      "doi": "10.1016/j.jdeveco.2026.103984",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103984"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103984"
+        }
+      ],
+      "id": "p_365ad622da42f6",
+      "discovered_at": "2026-12-08",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-08",
+          "source_id": "jde"
+        }
+      ]
+    },
     {
       "title": "DP22255 Enlightenment Under Autocracy: The Intellectual Origins of Liberalism in China",
       "authors": [
