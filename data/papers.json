@@ -1,8 +1,331 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-08T11:56:49+00:00",
+  "updated_at": "2026-12-09T12:55:33+00:00",
   "papers": [
+    {
+      "title": "Extreme temperatures, health and retirement",
+      "authors": [
+        "Andrea Albanese",
+        "Olivier Deschenes",
+        "Christina Gathmann",
+        "Adrián Nieto"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jpubeco.2026.105836",
+      "doi": "10.1016/j.jpubeco.2026.105836",
+      "aliases": [
+        "doi:10.1016/j.jpubeco.2026.105836"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jpub",
+          "name": "Journal of Public Economics",
+          "url": "https://doi.org/10.1016/j.jpubeco.2026.105836"
+        }
+      ],
+      "id": "p_9d8c4fb755f8df",
+      "discovered_at": "2026-12-09",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-09",
+          "source_id": "jpub"
+        }
+      ]
+    },
+    {
+      "title": "Population dynamics of conspiracy thinking",
+      "authors": [
+        "R. Emre Aytimur",
+        "Daiki Kishishita"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jpubeco.2026.105835",
+      "doi": "10.1016/j.jpubeco.2026.105835",
+      "aliases": [
+        "doi:10.1016/j.jpubeco.2026.105835"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jpub",
+          "name": "Journal of Public Economics",
+          "url": "https://doi.org/10.1016/j.jpubeco.2026.105835"
+        }
+      ],
+      "id": "p_bda5e6641e28ee",
+      "discovered_at": "2026-12-09",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-09",
+          "source_id": "jpub"
+        }
+      ]
+    },
+    {
+      "title": "Eliciting Expectations",
+      "authors": [
+        "SAMUEL M. HARTZMARK",
+        "ABIGAIL B. SUSSMAN"
+      ],
+      "abstract": "ABSTRACT We document how variation in question format used to elicit beliefs of percentage changes (e.g., return expectations) influences reported beliefs. We provide a ground truth distribution and vary whether participants directly report beliefs or build a distribution. Participants accurately report differences in means and volatilities irrespective of method. For levels , directly asking for means induces large positive bias and significant noise. Volatilities from confidence intervals are unreliable. Reporting full distributions yields more accurate means and volatilities. Our analysis h",
+      "source_url": "https://doi.org/10.1111/jofi.70109",
+      "doi": "10.1111/jofi.70109",
+      "aliases": [
+        "doi:10.1111/jofi.70109"
+      ],
+      "first_public_date": "2026-12-09",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jf",
+          "name": "The Journal of Finance",
+          "url": "https://doi.org/10.1111/jofi.70109"
+        }
+      ],
+      "id": "p_39061cc509928f",
+      "discovered_at": "2026-12-09",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-09",
+          "source_id": "jf"
+        }
+      ]
+    },
+    {
+      "title": "DP22266 Robust Comparison of Experiments",
+      "authors": [
+        "Ricardo Alonso"
+      ],
+      "abstract": "We study the robust comparison of experiments based on limited data: an analyst observes the prior and a finite menu of calibrated posterior reports, but not their frequencies. We characterize when every feasible experiment based on one menu Blackwell-dominates every feasible experiment based on another. By defining the set of dominated posteriors, we show that convex-hull inclusion in this set is necessary and sufficient for robust comparisons. Robustly more informative menus can be constructed by selecting beliefs ``more extreme'' than the baseline reports. We also develop a theory of guaran",
+      "source_url": "https://cepr.org/publications/dp22266",
+      "doi": "",
+      "aliases": [
+        "cepr:22266"
+      ],
+      "first_public_date": "2026-12-08",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22266"
+        }
+      ],
+      "id": "p_371230d6fd0376",
+      "discovered_at": "2026-12-09",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-09",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Capital Controls, Corporate Debt, and Real Effects: Evidence from Boom and Crisis Times",
+      "authors": [
+        "Andrea Fabiani",
+        "Martha López Piñeros",
+        "José-Luis Peydró",
+        "Paul Soto"
+      ],
+      "abstract": "Abstract We analyze the effects of capital controls on corporate debt and associated real effects. For identification, we exploit a tax on foreign currency (FX) debt inflows in Colombia, the Global Financial Crisis, and firm-level and loan-level administrative data sets. Around the policy change, capital controls reduce FX debt inflows. Firms that borrowed FX from foreign banks cannot fully substitute FX debt with local debt, thereby reducing total corporate debt and imports in the boom. However, results suggest that, by preemptively reducing corporate debt, capital controls boost exports duri",
+      "source_url": "https://doi.org/10.1093/rfs/hhag107",
+      "doi": "10.1093/rfs/hhag107",
+      "aliases": [
+        "doi:10.1093/rfs/hhag107"
+      ],
+      "first_public_date": "2026-12-08",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "rfs",
+          "name": "The Review of Financial Studies",
+          "url": "https://doi.org/10.1093/rfs/hhag107"
+        }
+      ],
+      "id": "p_972acae7b514ae",
+      "discovered_at": "2026-12-09",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-09",
+          "source_id": "rfs"
+        }
+      ]
+    },
+    {
+      "title": "Does Speculation in Financial Markets have Real Effects?",
+      "authors": [
+        "Tao Li",
+        "MarK Loewenstein"
+      ],
+      "abstract": "Abstract We model investors with recursive preferences who disagree about real productivity and extraneous risks in a production economy with piecewise linear convex adjustment costs. The discontinuous marginal adjustment costs, jointly with disagreement, result in shifts between the “smooth” and “sticky” equilibrium investment phases. Speculation in financial markets, especially on extraneous risk, can decrease or increase real investment and asset prices depending on whether investors’ EIS is less than or greater than 1. Speculation on extraneous risk increases asset (consumption/investment)",
+      "source_url": "https://doi.org/10.1093/restud/rdag133",
+      "doi": "10.1093/restud/rdag133",
+      "aliases": [
+        "doi:10.1093/restud/rdag133"
+      ],
+      "first_public_date": "2026-12-08",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "restud",
+          "name": "The Review of Economic Studies",
+          "url": "https://doi.org/10.1093/restud/rdag133"
+        }
+      ],
+      "id": "p_6ae218d43f1d1e",
+      "discovered_at": "2026-12-09",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-09",
+          "source_id": "restud"
+        }
+      ]
+    },
+    {
+      "title": "Social Media, Music Consumption, and Cross-Platform Spillover Effects",
+      "authors": [
+        "Mimansa Bairathi",
+        "Anja Lambrecht",
+        "Anita Rao"
+      ],
+      "abstract": "Platforms allow users to consume digital content such as music or videos, but at the same time, they may also play a vital role in popularizing content that users consume through other platforms or channels. In this paper, we study the spillover effects of Universal Music Group’s (Universal’s) withdrawal of its licenses from TikTok in early 2024 on consumption of its songs on Spotify. Using as a control group songs by Sony and Warner that continued to be on TikTok, we demonstrate a decline in streams of Universal songs on Spotify. We suggest that this pattern is a result of platform complement",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.07720",
+      "doi": "10.1287/mnsc.2024.07720",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.07720"
+      ],
+      "first_public_date": "2026-12-08",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.07720"
+        }
+      ],
+      "id": "p_4b1d8c5d226199",
+      "discovered_at": "2026-12-09",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-09",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Approximating Choice Data by Discrete Choice Models",
+      "authors": [
+        "Haoge Chang",
+        "Yusuke Narita",
+        "Kota Saito"
+      ],
+      "abstract": "Random-coefficient discrete choice models, including mixed logit, are commonly used in empirical choice analysis for their ability to capture rich substitution patterns with applications in demand prediction, revenue management, and merger analysis. We ask when these models are sufficiently flexible to approximate any nonparametric random utility model arbitrarily well across choice sets. We show that the necessary and sufficient condition is the affine independence of the characteristic vectors. When the condition fails, we identify strict preference rankings that are difficult to approximate",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.01286",
+      "doi": "10.1287/mnsc.2025.01286",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.01286"
+      ],
+      "first_public_date": "2026-12-08",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.01286"
+        }
+      ],
+      "id": "p_f7beeaf58568d6",
+      "discovered_at": "2026-12-09",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-09",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Domestic Climate Policy and Cross-Border Lending",
+      "authors": [
+        "Emanuela Benincasa",
+        "Gazi Kabaş",
+        "Steven Ongena"
+      ],
+      "abstract": "We document that banks respond to higher domestic climate policy stringency by extending relatively more cross-border lending. Using loan fixed effects to control for loan demand, we find that the positive effect increases as the borrower country becomes less stringent and is absent if the borrower country is more stringent, consistent with a race to the bottom. Furthermore, climate policy stringency decreases loan supply to domestic borrowers with high carbon risk while increasing loan supply to high-risk borrowers abroad. Our results suggest that cross-border lending enables lenders to explo",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.03376",
+      "doi": "10.1287/mnsc.2025.03376",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.03376"
+      ],
+      "first_public_date": "2026-12-08",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.03376"
+        }
+      ],
+      "id": "p_75497450fb05ac",
+      "discovered_at": "2026-12-09",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-09",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/s0047-2727(26)00277-x",
+      "doi": "10.1016/s0047-2727(26)00277-x",
+      "aliases": [
+        "doi:10.1016/s0047-2727(26)00277-x"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jpub",
+          "name": "Journal of Public Economics",
+          "url": "https://doi.org/10.1016/s0047-2727(26)00277-x"
+        }
+      ],
+      "id": "p_448879d9acbf18",
+      "discovered_at": "2026-12-09",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-09",
+          "source_id": "jpub"
+        }
+      ]
+    },
     {
       "title": "DP22258 Dire Straits? Optimal Monetary-Fiscal Policy When Shocks and Policies Redistribute",
       "authors": [
