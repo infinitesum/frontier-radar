@@ -1,8 +1,653 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-09T12:55:33+00:00",
+  "updated_at": "2026-12-10T15:26:36+00:00",
   "papers": [
+    {
+      "title": "Editorial Board",
+      "authors": [],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jfineco.2026.104422",
+      "doi": "10.1016/j.jfineco.2026.104422",
+      "aliases": [
+        "doi:10.1016/j.jfineco.2026.104422"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jfe",
+          "name": "Journal of Financial Economics",
+          "url": "https://doi.org/10.1016/j.jfineco.2026.104422"
+        }
+      ],
+      "id": "p_1ab23af65e0271",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "jfe"
+        }
+      ]
+    },
+    {
+      "title": "Impacts and spillovers of a low-cost multifaceted economic inclusion program",
+      "authors": [
+        "Patrick Premand",
+        "Pascale Schnitzer"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jpubeco.2026.105815",
+      "doi": "10.1016/j.jpubeco.2026.105815",
+      "aliases": [
+        "doi:10.1016/j.jpubeco.2026.105815"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jpub",
+          "name": "Journal of Public Economics",
+          "url": "https://doi.org/10.1016/j.jpubeco.2026.105815"
+        }
+      ],
+      "id": "p_82f9798e4976b9",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "jpub"
+        }
+      ]
+    },
+    {
+      "title": "The broader effects of occupational licensing: evidence from nurse practitioners",
+      "authors": [
+        "Benjamin J. McMichael"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jpubeco.2026.105834",
+      "doi": "10.1016/j.jpubeco.2026.105834",
+      "aliases": [
+        "doi:10.1016/j.jpubeco.2026.105834"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jpub",
+          "name": "Journal of Public Economics",
+          "url": "https://doi.org/10.1016/j.jpubeco.2026.105834"
+        }
+      ],
+      "id": "p_6461b26d3693b2",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "jpub"
+        }
+      ]
+    },
+    {
+      "title": "DP22269 When Non-Natives Compete for Top Schools: Displacement and Attainment in Primary Education",
+      "authors": [
+        "Elisa Facchetti, Francesco Fasani, Elisabetta Pasini, Barbara Petrongolo"
+      ],
+      "abstract": "We study how migration-induced demand shocks affect natives' access to public schools by examining competition for primary-school places in England after the 2004 EU enlargement. The post-enlargement inflow was large and concentrated among Polish migrants, who were disproportionately likely to satisfy faith-based admissions criteria, intensifying competition for high-performing public Catholic schools. We instrument post-2004 Polish settlement with the location and capacity of post-World War II Polish resettlement camps, and use administrative data covering all public primary-school pupils to ",
+      "source_url": "https://cepr.org/publications/dp22269",
+      "doi": "",
+      "aliases": [
+        "cepr:22269"
+      ],
+      "first_public_date": "2026-12-10",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22269"
+        }
+      ],
+      "id": "p_9b13da422e3ac3",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22270 An Automated Pipeline for Building Family Trees from Scanned Chinese Genealogies",
+      "authors": [
+        "Yue Yu, Carol Shiue, Wolfgang Keller"
+      ],
+      "abstract": "Chinese genealogies are among the longest continuous records of families available for any historical population. Although tens of thousands of these books survive, many covering fifteen or twenty generations, only a small fraction have been used in quantitative research. The challenge is not simply one of transcription. Genealogies typically express kinship relationships between individuals spatially in page layouts, and biographical entries of close relatives may extend across pages, sometimes in different sections of the volume, requiring individuals to be identified from references scatter",
+      "source_url": "https://cepr.org/publications/dp22270",
+      "doi": "",
+      "aliases": [
+        "cepr:22270"
+      ],
+      "first_public_date": "2026-12-10",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22270"
+        }
+      ],
+      "id": "p_4bab78dc3482fc",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22268 Trade Policy Cooperation under the World Trade Organisation: 1995 - 2019",
+      "authors": [
+        "Meredith A. Crowley, Pauline Wibaux"
+      ],
+      "abstract": "Trade policy cooperation between the world's two largest economies collapsed in 2018–2019 when the United States and China raised tariffs in breach of their WTO commitments. Subsequently, the United States shut down the WTO's Appellate Body for dispute resolution. We investigate systematic aspects of WTO dispute settlement from 1995-2019 to identify factors underpinning trade policy cooperation and disagreement. Our analysis examines how twelve major economies applied contingent protection over imports under WTO rules, with a focus on possible use of tariffs to reduce the (export) income of fo",
+      "source_url": "https://cepr.org/publications/dp22268",
+      "doi": "",
+      "aliases": [
+        "cepr:22268"
+      ],
+      "first_public_date": "2026-12-10",
+      "stage": "working-paper",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22268"
+        }
+      ],
+      "id": "p_138ac4e63d7d4c",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Carbon Offsets: Decarbonization or Transition‐Washing?",
+      "authors": [
+        "SEHOON KIM",
+        "TAO LI",
+        "YANBIN WU"
+      ],
+      "abstract": "ABSTRACT Using rich hand‐collected data, we examine how firms use carbon offset credits issued by third‐party developers to claim emission reductions. Guided by a conceptual framework, we show that following an exogenous ESG rating downgrade, firms facing greater internal abatement costs, including those with lower emissions, retire more carbon offsets rather than decarbonize in‐house. Firms that lack climate‐related governance mechanisms or face limited external scrutiny of climate claims strategically retire larger quantities of low‐quality, inexpensive offsets. Our findings are consistent w",
+      "source_url": "https://doi.org/10.1111/jofi.70108",
+      "doi": "10.1111/jofi.70108",
+      "aliases": [
+        "doi:10.1111/jofi.70108"
+      ],
+      "first_public_date": "2026-12-10",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jf",
+          "name": "The Journal of Finance",
+          "url": "https://doi.org/10.1111/jofi.70108"
+        }
+      ],
+      "id": "p_730ed18c5cc9a8",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "jf"
+        }
+      ]
+    },
+    {
+      "title": "Production-Based Option Pricing",
+      "authors": [
+        "Andrea Gamba",
+        "Alessio Saretto"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1017/s0022109026103561",
+      "doi": "10.1017/s0022109026103561",
+      "aliases": [
+        "doi:10.1017/s0022109026103561"
+      ],
+      "first_public_date": "2026-12-10",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jfqa",
+          "name": "Journal of Financial and Quantitative Analysis",
+          "url": "https://doi.org/10.1017/s0022109026103561"
+        }
+      ],
+      "id": "p_2e692014039d21",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "jfqa"
+        }
+      ]
+    },
+    {
+      "title": "NGO Activism: Exposure vs. Influence",
+      "authors": [
+        "Michele Fioretti",
+        "Victor Saint-Jean",
+        "Simon C. Smith"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1017/s002210902610355x",
+      "doi": "10.1017/s002210902610355x",
+      "aliases": [
+        "doi:10.1017/s002210902610355x"
+      ],
+      "first_public_date": "2026-12-10",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jfqa",
+          "name": "Journal of Financial and Quantitative Analysis",
+          "url": "https://doi.org/10.1017/s002210902610355x"
+        }
+      ],
+      "id": "p_a6ee7fe5c3fef0",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "jfqa"
+        }
+      ]
+    },
+    {
+      "title": "Pre-IPO Analyst Coverage: Information Production or Hype?",
+      "authors": [
+        "Chunxin Jia",
+        "Ruichang Lu",
+        "Jay R. Ritter",
+        "Zhen Xie",
+        "Donghang Zhang"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1017/s0022109026103585",
+      "doi": "10.1017/s0022109026103585",
+      "aliases": [
+        "doi:10.1017/s0022109026103585"
+      ],
+      "first_public_date": "2026-12-10",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jfqa",
+          "name": "Journal of Financial and Quantitative Analysis",
+          "url": "https://doi.org/10.1017/s0022109026103585"
+        }
+      ],
+      "id": "p_1391dec1e400c8",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "jfqa"
+        }
+      ]
+    },
+    {
+      "title": "Voting Rationales",
+      "authors": [
+        "Roni Michaely",
+        "Silvina Rubio",
+        "Irene Yi"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1017/s0022109026103573",
+      "doi": "10.1017/s0022109026103573",
+      "aliases": [
+        "doi:10.1017/s0022109026103573"
+      ],
+      "first_public_date": "2026-12-10",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jfqa",
+          "name": "Journal of Financial and Quantitative Analysis",
+          "url": "https://doi.org/10.1017/s0022109026103573"
+        }
+      ],
+      "id": "p_34bd2fb83124aa",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "jfqa"
+        }
+      ]
+    },
+    {
+      "title": "Managerial Incentives and Share Repurchase Decisions: Evidence from Global Board Reforms",
+      "authors": [
+        "Paul Brockman",
+        "Donglai Ning",
+        "Yukihiro Yasuda"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1017/s0022109026103627",
+      "doi": "10.1017/s0022109026103627",
+      "aliases": [
+        "doi:10.1017/s0022109026103627"
+      ],
+      "first_public_date": "2026-12-10",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jfqa",
+          "name": "Journal of Financial and Quantitative Analysis",
+          "url": "https://doi.org/10.1017/s0022109026103627"
+        }
+      ],
+      "id": "p_c0716c31720f40",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "jfqa"
+        }
+      ]
+    },
+    {
+      "title": "DP22267 Electricity Generation, Carbon Pricing, and Air Quality: Evidence from the EU ETS",
+      "authors": [
+        "Nico Lukas Kasparetz, Laure de Preux, Ulrich Wagner"
+      ],
+      "abstract": "We develop an integrated framework to quantify the short-run impacts of carbon pricing on climate and air pollution externalities in the electricity sector. Combining machine learning and chemical transport modeling, we track policy impacts all the way from electricity dispatch and emissions of CO2 and air pollutants at the generating unit to formation of secondary PM2.5, population exposure and associated premature deaths. Using hourly data from 732 fossil generating units in 13 European countries, we estimate that carbon pricing under the European Union Emissions Trading System (EU ETS) redu",
+      "source_url": "https://cepr.org/publications/dp22267",
+      "doi": "",
+      "aliases": [
+        "cepr:22267"
+      ],
+      "first_public_date": "2026-12-09",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22267"
+        }
+      ],
+      "id": "p_44ea6f407fbc6b",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Finance and Climate Resilience: Evidence from the Long 1950s U.S. Drought",
+      "authors": [
+        "RAGHURAM G. RAJAN",
+        "RODNEY RAMCHARAN"
+      ],
+      "abstract": "ABSTRACT The local availability of credit shaped whether, and how, farmers adapted to the long 1950s drought in the United States. Investment in irrigation increased substantially more in drought‐exposed areas with greater access to bank finance. Overall, these areas suffered significantly less population decline, both in the short term and long term. The results suggest that enhancing local access to finance can help communities adapt to large adverse climatic shocks, mitigating outmigration.",
+      "source_url": "https://doi.org/10.1111/jofi.70103",
+      "doi": "10.1111/jofi.70103",
+      "aliases": [
+        "doi:10.1111/jofi.70103"
+      ],
+      "first_public_date": "2026-12-09",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "jf",
+          "name": "The Journal of Finance",
+          "url": "https://doi.org/10.1111/jofi.70103"
+        }
+      ],
+      "id": "p_20de54eaa84fde",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "jf"
+        }
+      ]
+    },
+    {
+      "title": "Financial Advice and Investor Beliefs: Experimental Evidence on Active vs. Passive Strategies",
+      "authors": [
+        "Antoinette Schoar",
+        "Yang Sun"
+      ],
+      "abstract": "Abstract Using a randomized controlled trial, we examine the demand side of financial advice: how do retail investors assess and update beliefs if the advice either aligns with or contradicts their priors. We compare advice narratives emphasizing passive versus active strategies. Participants rate advice higher that aligns with their priors, but update beliefs toward the advice they received. Responses are heterogeneous: Financially literate subjects react positively to passive strategies and reject active strategies. Less literate subjects respond symmetrically to both. Subjects with higher s",
+      "source_url": "https://doi.org/10.1093/rfs/hhag104",
+      "doi": "10.1093/rfs/hhag104",
+      "aliases": [
+        "doi:10.1093/rfs/hhag104"
+      ],
+      "first_public_date": "2026-12-09",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "rfs",
+          "name": "The Review of Financial Studies",
+          "url": "https://doi.org/10.1093/rfs/hhag104"
+        }
+      ],
+      "id": "p_bce8430c26eeb7",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "rfs"
+        }
+      ]
+    },
+    {
+      "title": "Measuring Local Climate Change Attention: Does It Affect Households and Firms?",
+      "authors": [
+        "Leonard Kostovetsky",
+        "Lin Peng",
+        "Christopher Rauh",
+        "Muhammed Yönaç"
+      ],
+      "abstract": "Abstract We develop a novel, high-frequency measure of local climate change attention based on a comprehensive data set covering over 5,000 U.S. newspapers across all major population centers. Heightened attention significantly increases household investment in green ETFs and purchases of flood insurance, prompts local firms to discuss climate risk more frequently, and improves firms’ environmental performance. Our measure captures substantial spatial and temporal variation associated with local demographics, social media, and environmental events, and it reflects variation from newspaper owne",
+      "source_url": "https://doi.org/10.1017/s0022109026103433",
+      "doi": "10.1017/s0022109026103433",
+      "aliases": [
+        "doi:10.1017/s0022109026103433"
+      ],
+      "first_public_date": "2026-12-09",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "jfqa",
+          "name": "Journal of Financial and Quantitative Analysis",
+          "url": "https://doi.org/10.1017/s0022109026103433"
+        }
+      ],
+      "id": "p_59900fcabb8638",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "jfqa"
+        }
+      ]
+    },
+    {
+      "title": "Committing to Grow: Employment Targets and Firm Dynamics",
+      "authors": [
+        "Ufuk Akcigit",
+        "Harun Alp",
+        "André Diegmann",
+        "Nicolas Serrano-Velarde"
+      ],
+      "abstract": "Abstract We study the firm-level and aggregate effects of government-imposed employment targets. We develop a dynamic general equilibrium model with heterogeneous firms and endogenous productivity growth in which penalties for below-target hiring generate a polarization mechanism: low-productivity firms exit, while others expand employment beyond efficient levels, and firms invest in productivity to avoid future penalties. We test and confirm the model’s firm level predictions using unique contractual data on more than 18,000 employment commitments from the East German privatization, exploitin",
+      "source_url": "https://doi.org/10.1093/restud/rdag137",
+      "doi": "10.1093/restud/rdag137",
+      "aliases": [
+        "doi:10.1093/restud/rdag137"
+      ],
+      "first_public_date": "2026-12-09",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "restud",
+          "name": "The Review of Economic Studies",
+          "url": "https://doi.org/10.1093/restud/rdag137"
+        }
+      ],
+      "id": "p_fd6e126c7a2280",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "restud"
+        }
+      ]
+    },
+    {
+      "title": "Optimal Bailouts in Diversified Financial Networks",
+      "authors": [
+        "Krishna Dasaratha",
+        "Santosh S Venkatesh",
+        "Rakesh Vohra"
+      ],
+      "abstract": "Abstract Widespread default involves substantial deadweight costs which could be countered by injecting capital into failing firms. Injections have positive spillovers that can trigger a repayment cascade. But which firms should a regulator bailout so as to maximize total firm value for a given amount of cash? While the problem is, in general, NP-hard, for a wide range of networks that arise from a stochastic block model, we show that the optimal bailout can be implemented by a simple policy that targets firms based on their characteristics and position in the network. Specific examples of the",
+      "source_url": "https://doi.org/10.1093/restud/rdag120",
+      "doi": "10.1093/restud/rdag120",
+      "aliases": [
+        "doi:10.1093/restud/rdag120"
+      ],
+      "first_public_date": "2026-12-09",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "restud",
+          "name": "The Review of Economic Studies",
+          "url": "https://doi.org/10.1093/restud/rdag120"
+        }
+      ],
+      "id": "p_23e2c382683232",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "restud"
+        }
+      ]
+    },
+    {
+      "title": "Financial Frictions and the Market for Firms",
+      "authors": [
+        "Rafael Guntin",
+        "Federico Kochen"
+      ],
+      "abstract": "Abstract We study and quantify the aggregate implications of the trade of firms in the presence of financial frictions. Empirically, we document that one in four U.S. entrepreneurs purchased their business, with younger, smaller, and higher average revenue product of capital (ARPK) firms having the highest trading rates. After trade, capital outpaces output, reducing firms’ ARPK over time. To explain these findings, we propose a general equilibrium model of entrepreneurship with a frictional market for firms in which firm trade alleviates financial constraints. We show that the predictions of ",
+      "source_url": "https://doi.org/10.1093/restud/rdag136",
+      "doi": "10.1093/restud/rdag136",
+      "aliases": [
+        "doi:10.1093/restud/rdag136"
+      ],
+      "first_public_date": "2026-12-09",
+      "stage": "journal",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "restud",
+          "name": "The Review of Economic Studies",
+          "url": "https://doi.org/10.1093/restud/rdag136"
+        }
+      ],
+      "id": "p_d3409da36b70ba",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "restud"
+        }
+      ]
+    },
+    {
+      "title": "Learning and selection in the sorting of households across sectors",
+      "authors": [
+        "Jean-François Gauthier",
+        "Teresa Molina",
+        "Anant Nyshadham"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103970",
+      "doi": "10.1016/j.jdeveco.2026.103970",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103970"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103970"
+        }
+      ],
+      "id": "p_3a10913cd47722",
+      "discovered_at": "2026-12-10",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-10",
+          "source_id": "jde"
+        }
+      ]
+    },
     {
       "title": "Extreme temperatures, health and retirement",
       "authors": [
