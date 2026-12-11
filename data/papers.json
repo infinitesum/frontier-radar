@@ -1,8 +1,428 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-10T15:26:36+00:00",
+  "updated_at": "2026-12-11T16:28:45+00:00",
   "papers": [
+    {
+      "title": "The mortgage credit channel of macroeconomic transmission",
+      "authors": [
+        "Daniel L. Greenwald"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jfineco.2026.104415",
+      "doi": "10.1016/j.jfineco.2026.104415",
+      "aliases": [
+        "doi:10.1016/j.jfineco.2026.104415"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "macro",
+      "sources": [
+        {
+          "id": "jfe",
+          "name": "Journal of Financial Economics",
+          "url": "https://doi.org/10.1016/j.jfineco.2026.104415"
+        }
+      ],
+      "id": "p_d941239a2ca883",
+      "discovered_at": "2026-12-11",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-11",
+          "source_id": "jfe"
+        }
+      ]
+    },
+    {
+      "title": "Valuing America’s best idea: Demand for the U.S. National Park System",
+      "authors": [
+        "Andrew Earle"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jpubeco.2026.105833",
+      "doi": "10.1016/j.jpubeco.2026.105833",
+      "aliases": [
+        "doi:10.1016/j.jpubeco.2026.105833"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jpub",
+          "name": "Journal of Public Economics",
+          "url": "https://doi.org/10.1016/j.jpubeco.2026.105833"
+        }
+      ],
+      "id": "p_e666dc9596ffe1",
+      "discovered_at": "2026-12-11",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-11",
+          "source_id": "jpub"
+        }
+      ]
+    },
+    {
+      "title": "DP22271 Inflation Volatility and Forecast Passthrough",
+      "authors": [
+        "Isaac Baley, Javier Turen, Felipe Bordini"
+      ],
+      "abstract": "How does inflation volatility change what professional forecasters believe and when they revise their reported forecasts? Using professional forecasts of US inflation, we document more frequent and larger forecast revisions, larger forecast errors, and greater disagreement during volatile periods. Our estimates point to stronger pass-through of monetary policy and oil shocks to reported forecasts in volatile years, with the clearest evidence for oil supply surprises. We interpret these facts with a forecasting model in which the current inflation state is observed, forecasters hold heterogeneo",
+      "source_url": "https://cepr.org/publications/dp22271",
+      "doi": "",
+      "aliases": [
+        "cepr:22271"
+      ],
+      "first_public_date": "2026-12-11",
+      "stage": "working-paper",
+      "discipline": "macro",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22271"
+        }
+      ],
+      "id": "p_41e7fb7e4a776a",
+      "discovered_at": "2026-12-11",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-11",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22274 Empire Building, Wages and Output",
+      "authors": [
+        "Francesco Caselli"
+      ],
+      "abstract": "When managers derive non-pecuniary benefits from firm size (empire building), wages are higher than when managers only care about profits. When managers are residual claimants to the entirety of firm profits, empire building always weakly reduces output by (i) distorting the allocation of workers to managers with different talent, and (ii) distorting the occupational choice between being a manager and a worker. However the decline in output is second order for small amounts of empire building. When managers share profits with external owners, empire building can increase output, because the oc",
+      "source_url": "https://cepr.org/publications/dp22274",
+      "doi": "",
+      "aliases": [
+        "cepr:22274"
+      ],
+      "first_public_date": "2026-12-11",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22274"
+        }
+      ],
+      "id": "p_6363dd1e1def41",
+      "discovered_at": "2026-12-11",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-11",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22272 Stablecoin 101",
+      "authors": [
+        "Gianluca Benigno, Boris Hofmann"
+      ],
+      "abstract": "When a dollar becomes a stablecoin, it does not vanish: it lands on some balance sheet, and which one depends on what the issuer is allowed to hold against the token. In this paper we follow the issuance of one stablecoin through the balance sheets of households, banks, dealers, money-market funds, the treasury, and the central bank under the regulatory frameworks of the United States, the European Union, and the United Kingdom. Four results follow. First, regulation decides who absorbs stablecoin growth, because the asset the issuer must hold against the token determines whose balance sheet t",
+      "source_url": "https://cepr.org/publications/dp22272",
+      "doi": "",
+      "aliases": [
+        "cepr:22272"
+      ],
+      "first_public_date": "2026-12-11",
+      "stage": "working-paper",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22272"
+        }
+      ],
+      "id": "p_14e70abc93aa12",
+      "discovered_at": "2026-12-11",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-11",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22273 The Macroeconomic Effects of a Crypto Winter",
+      "authors": [
+        "Francesco Bianchi, Guillermo Ordoñez, David Rappoport"
+      ],
+      "abstract": "The cryptocurrency market reached $4.31 trillion in total market capitalization in October 2025, about 14 percent of US GDP, and by December 2026 Bitcoin had lost almost 70 percent of its peak value. We quantify the macroeconomic impact of a 70 percent decline in the price of Bitcoin and the accompanying crypto winter through three channels: direct wealth effects on household consumption and firms’ capital expenditures; financial spillovers that tighten credit supply and depress consumption and investment further; and a macroeconomic multiplier that amplifies the aggregate demand shortfall. Ou",
+      "source_url": "https://cepr.org/publications/dp22273",
+      "doi": "",
+      "aliases": [
+        "cepr:22273"
+      ],
+      "first_public_date": "2026-12-11",
+      "stage": "working-paper",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22273"
+        }
+      ],
+      "id": "p_14374c36d78aa9",
+      "discovered_at": "2026-12-11",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-11",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "The China-U.S. Equity Valuation Gap",
+      "authors": [
+        "Geert Bekaert",
+        "Shuojia Ke",
+        "Xue Wang",
+        "Xiaoyan Zhang"
+      ],
+      "abstract": "Abstract The Chinese earnings yield differential relative to U.S. switches from negative to positive around 2009. This aggregate shift masks substantial cross-sectoral variation. Changes in sectoral composition and growth expectations are not important determinants of the variation in China-U.S. valuation differentials. Instead, the key contributors are the cross-sectional and temporal variation in financial openness and ownership structure in China. Financial openness improves the information environment and reduces investor disagreement in China. Ownership structure affects valuation, partly",
+      "source_url": "https://doi.org/10.1093/rfs/hhag108",
+      "doi": "10.1093/rfs/hhag108",
+      "aliases": [
+        "doi:10.1093/rfs/hhag108"
+      ],
+      "first_public_date": "2026-12-11",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "rfs",
+          "name": "The Review of Financial Studies",
+          "url": "https://doi.org/10.1093/rfs/hhag108"
+        }
+      ],
+      "id": "p_099b4b20d8a150",
+      "discovered_at": "2026-12-11",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-11",
+          "source_id": "rfs"
+        }
+      ]
+    },
+    {
+      "title": "Household Responses to Phantom Riches",
+      "authors": [
+        "Samuli Knüpfer",
+        "Ville Rantala",
+        "Erkki Vihriälä",
+        "Petra Vokata"
+      ],
+      "abstract": "Abstract We study the consequences of investment fraud victimization using unique administrative data on Ponzi scheme investors. A matched control event-study design shows that the victims experience a 6% annual labor income loss. Income first declines when an investor joins the scheme, consistent with distorted beliefs lowering labor supply. The scheme’s collapse triggers a further decrease, which we attribute to financial stress. Investors also face higher indebtedness and tilt their portfolios away from delegated investments. The income loss persists in the long run, equals twice the direct",
+      "source_url": "https://doi.org/10.1093/rfs/hhag110",
+      "doi": "10.1093/rfs/hhag110",
+      "aliases": [
+        "doi:10.1093/rfs/hhag110"
+      ],
+      "first_public_date": "2026-12-11",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "rfs",
+          "name": "The Review of Financial Studies",
+          "url": "https://doi.org/10.1093/rfs/hhag110"
+        }
+      ],
+      "id": "p_d05b2a8e062836",
+      "discovered_at": "2026-12-11",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-11",
+          "source_id": "rfs"
+        }
+      ]
+    },
+    {
+      "title": "Political Affiliation and Media Distrust: Evidence from Stock Market Investors – CORRIGENDUM",
+      "authors": [
+        "Mancy Luo",
+        "Alberto Manconi",
+        "Massimo Massa"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1017/s0022109026103548",
+      "doi": "10.1017/s0022109026103548",
+      "aliases": [
+        "doi:10.1017/s0022109026103548"
+      ],
+      "first_public_date": "2026-12-11",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "jfqa",
+          "name": "Journal of Financial and Quantitative Analysis",
+          "url": "https://doi.org/10.1017/s0022109026103548"
+        }
+      ],
+      "id": "p_2f88dd341c5301",
+      "discovered_at": "2026-12-11",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-11",
+          "source_id": "jfqa"
+        }
+      ]
+    },
+    {
+      "title": "Machine Forecast Disagreement in the Cryptocurrency Market",
+      "authors": [
+        "Gang Chu",
+        "Dehua Shen",
+        "Zhaobo Zhu"
+      ],
+      "abstract": "Abstract This article uses machine learning models to construct a crypto-level measure of simulated investor belief disagreement, termed machine forecast disagreement (MFD), for cryptocurrencies. Simulated investors use their individual models and a common data information set to form their individual return forecasts. Consistent with Miller’s argument, we find a significantly negative relation between MFD and future cryptocurrency returns in the cross section. Past return variables are the top drivers of MFD, suggesting that disagreement is strongly associated with information contained in pa",
+      "source_url": "https://doi.org/10.1017/s0022109026103408",
+      "doi": "10.1017/s0022109026103408",
+      "aliases": [
+        "doi:10.1017/s0022109026103408"
+      ],
+      "first_public_date": "2026-12-11",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "jfqa",
+          "name": "Journal of Financial and Quantitative Analysis",
+          "url": "https://doi.org/10.1017/s0022109026103408"
+        }
+      ],
+      "id": "p_4c236223516bf5",
+      "discovered_at": "2026-12-11",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-11",
+          "source_id": "jfqa"
+        }
+      ]
+    },
+    {
+      "title": "Power Tussle: Hedge Fund Activists and Short Sellers",
+      "authors": [
+        "Tao Li",
+        "Pedro A. C. Saffi",
+        "Daheng Yang"
+      ],
+      "abstract": "Abstract We study interactions between activist hedge funds and large short sellers using European data on activist campaigns and mandatory disclosures of large short positions. Large short sellers are associated with a 21% higher likelihood of activist targeting, higher campaign success, and profitability. Using the EU’s 2012 harmonization of short-position disclosure rules as an exogenous shock, we find causal evidence that the regulatory change affected activist targeting. Our evidence is consistent with an information channel: only hedge fund short sellers predict targeting, and the effect",
+      "source_url": "https://doi.org/10.1017/s0022109026103445",
+      "doi": "10.1017/s0022109026103445",
+      "aliases": [
+        "doi:10.1017/s0022109026103445"
+      ],
+      "first_public_date": "2026-12-11",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jfqa",
+          "name": "Journal of Financial and Quantitative Analysis",
+          "url": "https://doi.org/10.1017/s0022109026103445"
+        }
+      ],
+      "id": "p_34e4c7867a1c1d",
+      "discovered_at": "2026-12-11",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-11",
+          "source_id": "jfqa"
+        }
+      ]
+    },
+    {
+      "title": "The Impact of Secondary School Subsidies on Skills, Education, and Labor Market Outcomes: Experimental Evidence from Ghana",
+      "authors": [
+        "Esther Duflo",
+        "Pascaline Dupas",
+        "Michael Kremer"
+      ],
+      "abstract": "Abstract In 2008, we randomly awarded scholarships to a third of approximately 2,000 Ghanaian youths who qualified for secondary school but could not afford enrollment. Drawing on 15 years of follow-up data, we examine effects on education, skills, and labor market outcomes. Scholarships increased the probability of secondary school graduation from 45% to 73%, added 1.3 years of schooling, improved knowledge and skills, and raised the probability of tertiary enrollment from 18% to 25%. Labor market entry was slow as secondary school graduates repeatedly sought tertiary admission. By 2023, labo",
+      "source_url": "https://doi.org/10.1093/qje/qjag063",
+      "doi": "10.1093/qje/qjag063",
+      "aliases": [
+        "doi:10.1093/qje/qjag063"
+      ],
+      "first_public_date": "2026-12-11",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "qje",
+          "name": "The Quarterly Journal of Economics",
+          "url": "https://doi.org/10.1093/qje/qjag063"
+        }
+      ],
+      "id": "p_b37f0b1058dcb2",
+      "discovered_at": "2026-12-11",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-11",
+          "source_id": "qje"
+        }
+      ]
+    },
+    {
+      "title": "U.S. Interest Rate Surprises and Currency Returns",
+      "authors": [
+        "Juan Antolin-Diaz",
+        "Gino Cenedese",
+        "Shangqi Han",
+        "Lucio Sarno"
+      ],
+      "abstract": "Abstract Currencies that are more exposed to U.S. monetary policy yield positive average excess returns. This result holds for both monetary policy shocks and central bank information shocks that are identified via sign restrictions on intraday changes in interest rates around Federal Open Market Committee (FOMC) announcements. Currency characteristics help explain the heterogeneity of exposures to shocks across currencies and time. We build exposure indices to gauge this effect around policy announcements. Long-short trading strategies that condition on such exposure indices display positive ",
+      "source_url": "https://doi.org/10.1093/rfs/hhag109",
+      "doi": "10.1093/rfs/hhag109",
+      "aliases": [
+        "doi:10.1093/rfs/hhag109"
+      ],
+      "first_public_date": "2026-12-10",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "rfs",
+          "name": "The Review of Financial Studies",
+          "url": "https://doi.org/10.1093/rfs/hhag109"
+        }
+      ],
+      "id": "p_1bb9f22660ba8c",
+      "discovered_at": "2026-12-11",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-11",
+          "source_id": "rfs"
+        }
+      ]
+    },
     {
       "title": "Editorial Board",
       "authors": [],
