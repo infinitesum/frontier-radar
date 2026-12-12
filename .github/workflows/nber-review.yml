@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          fetch-depth: 2
+          fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-python@v6
         with:
@@ -39,17 +39,64 @@ jobs:
           assert counts['unchanged'] == 25 and current == before, counts
           print('Verified 22 additions, 3 merges, 25 idempotent records.')
           PY
-      - name: Live NBER source check (no writes)
+  live-coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Live source availability and reviewed batch reconciliation (no writes)
         run: |
           python - <<'PY'
-          import json, sys
-          from datetime import datetime, timezone, timedelta
+          import json, sys, os
+          from datetime import datetime, timezone, timedelta, date
+          from pathlib import Path
           sys.path.insert(0, 'scripts')
           import ingest
-          from nber_source import load_nber
+          from backfill_nber import MANIFEST
+          from nber_source import load_nber, nber_ids
           end = datetime.now(timezone.utc).date()
+          start = end - timedelta(days=28)
           source = {'id':'nber','name':'NBER Working Papers','url':'https://www.nber.org/rss/new.xml'}
-          rows, truncated, diagnostics = load_nber(source, (end-timedelta(days=28)).isoformat(), end.isoformat(), 250, ingest.known_tags, ingest.clean_html, recovery=True)
-          print(json.dumps({'count':len(rows), 'truncated':truncated, 'diagnostics':diagnostics}, indent=2))
-          assert rows and not truncated, 'NBER live coverage not yet proven'
+          rows, truncated, diagnostics = load_nber(source, start.isoformat(), end.isoformat(), 250, ingest.known_tags, ingest.clean_html, recovery=True)
+          manifest = json.loads(MANIFEST.read_text())
+          expected = {p['paper'] for p in manifest['papers']}
+          observed = {n for row in rows for n in nber_ids(row)}
+          archive = json.loads(Path('data/papers.json').read_text())
+          stored = {n for row in archive['papers'] for n in nber_ids(row)}
+          batch_in_window = start <= date.fromisoformat(manifest['release_date']) <= end
+          report = {'count':len(rows), 'truncated':truncated, 'diagnostics':diagnostics,
+                    'reviewed_batch':{'date':manifest['release_date'],'expected':len(expected),
+                    'present_in_archive':len(expected & stored),
+                    'present_in_live_results':len(expected & observed),
+                    'missing_from_live_results':sorted(expected-observed),
+                    'release_date_in_window':batch_in_window}}
+          print(json.dumps(report, indent=2))
+          path = Path(os.environ['RUNNER_TEMP']) / 'nber-live-report.json'
+          path.write_text(json.dumps(report), encoding='utf-8')
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:
+              f.write('## NBER live source diagnostics\n\n')
+              for label, info in diagnostics.items():
+                  if label != 'coverage':
+                      f.write(f"- {label}: {info.get('status')}; {info.get('count', 0)} records\n")
+              f.write(f"- Reviewed batch: {len(expected & stored)}/{len(expected)} in archive; {len(expected & observed)}/{len(expected)} returned live (release date in window: {batch_in_window})\n")
+              f.write(f"- Rolling-window coverage: {'not proven' if truncated else 'passed configured checks'}\n")
+          assert expected.issubset(stored), 'Reviewed batch missing from branch archive'
+          assert rows, 'No live NBER metadata retrieved from any source'
+          PY
+      - name: Require rolling-window coverage (strict release gate)
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          report = json.loads((Path(os.environ['RUNNER_TEMP']) / 'nber-live-report.json').read_text())
+          assert report['count'] and not report['truncated'], 'NBER live coverage not yet proven; do not merge on this result'
+          batch = report['reviewed_batch']
+          if batch['release_date_in_window']:
+              assert not batch['missing_from_live_results'], 'Known reviewed release IDs missing from live results'
           PY
