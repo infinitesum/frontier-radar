@@ -34,6 +34,11 @@ def main():
     if total and ok * 4 < total * 3:
         print("::error::Less than 75% of configured journals were retrieved")
         return 1
+    if any(s.get("id") == "nber" and s.get("enabled") for s in cfg.get("rss", [])):
+        nber = next((s for s in runs[-1].get("sources", []) if s.get("id") == "nber"), {})
+        if nber.get("status") != "ok" or not nber.get("fetched") or nber.get("truncated"):
+            print("::error::NBER collection incomplete; inspect data/runs.json diagnostics")
+            return 1
     return 0
 
 

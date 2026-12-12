@@ -1,0 +1,55 @@
+name: NBER repair review (read-only)
+on:
+  push:
+    branches: [fix/nber-recovery-2026-12-12]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Full repository tests and data integrity
+        run: |
+          python -m unittest discover -s tests -v
+          python scripts/validate.py
+          node --check site/app.js
+          python scripts/build_site.py
+      - name: Reproduce reviewed batch against original archive
+        run: |
+          python - <<'PY'
+          import json, subprocess, sys, copy
+          sys.path.insert(0, 'scripts')
+          from backfill_nber import backfill, MANIFEST
+          base = json.loads(subprocess.check_output(['git','show','1cdb83c3952468998ab2174c4cb0457627cdacd8:data/papers.json']))
+          current = json.load(open('data/papers.json'))
+          manifest = json.loads(MANIFEST.read_text())
+          counts, _ = backfill(base, manifest, '2026-12-12')
+          assert (counts['added'], counts['updated']) == (22, 3), counts
+          assert base['papers'] == current['papers'], 'Committed records differ from Python backfill'
+          before = copy.deepcopy(current)
+          counts, _ = backfill(current, manifest, '2026-12-12')
+          assert counts['unchanged'] == 25 and current == before, counts
+          print('Verified 22 additions, 3 merges, 25 idempotent records.')
+          PY
+      - name: Live NBER source check (no writes)
+        run: |
+          python - <<'PY'
+          import json, sys
+          from datetime import datetime, timezone, timedelta
+          sys.path.insert(0, 'scripts')
+          import ingest
+          from nber_source import load_nber
+          end = datetime.now(timezone.utc).date()
+          source = {'id':'nber','name':'NBER Working Papers','url':'https://www.nber.org/rss/new.xml'}
+          rows, truncated, diagnostics = load_nber(source, (end-timedelta(days=28)).isoformat(), end.isoformat(), 250, ingest.known_tags, ingest.clean_html, recovery=True)
+          print(json.dumps({'count':len(rows), 'truncated':truncated, 'diagnostics':diagnostics}, indent=2))
+          assert rows and not truncated, 'NBER live coverage not yet proven'
+          PY

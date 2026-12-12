@@ -1,0 +1,320 @@
+{
+  "release_date": "2026-12-07",
+  "release_date_evidence": "https://academic-door.github.io/nber-working-papers-cn/weekly/2026-12-07.html",
+  "official_release_index": "https://www.nber.org/papers",
+  "official_release_schedule": "https://www.nber.org/about-nber",
+  "date_note": "Official issue month preserved. The 2026-12-07 weekly batch date is independently archived; exact original issue day has not been verified. w35995 has November issue month on its individual official page. Abstracts intentionally omitted pending source fetch.",
+  "papers": [
+    {
+      "paper": "w36110",
+      "doi": "10.3386/w36110",
+      "title": "Reference Points as Information",
+      "authors": [
+        "Mark Dean",
+        "Benjamin Enke",
+        "Thomas Graeber",
+        "Pietro Ortoleva"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36110"
+    },
+    {
+      "paper": "w36109",
+      "doi": "10.3386/w36109",
+      "title": "Police can Improve Arrest Rates for Shootings: A Quasi-experimental Evaluation of the Denver FAST Unit",
+      "authors": [
+        "Anthony A. Braga",
+        "Philip J. Cook",
+        "Ajenai Clemmons",
+        "Lisa Barao",
+        "Aaron Chalfin",
+        "John MacDonald",
+        "Ben Struhl"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36109"
+    },
+    {
+      "paper": "w36108",
+      "doi": "10.3386/w36108",
+      "title": "Interest Rate Caps, Corporate Lending, and Bank Market Power: Evidence from Bangladesh",
+      "authors": [
+        "Yusuke Kuroishi",
+        "Cameron LaPoint",
+        "Yuhei Miyauchi"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36108"
+    },
+    {
+      "paper": "w36107",
+      "doi": "10.3386/w36107",
+      "title": "The Returns to College(s): Evaluating College Value-Added",
+      "authors": [
+        "Jack Mountjoy",
+        "Brent R. Hickman"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36107"
+    },
+    {
+      "paper": "w36106",
+      "doi": "10.3386/w36106",
+      "title": "A Theory of Strategic Sovereignty",
+      "authors": [
+        "Sultan Mehmood",
+        "Shahir Safi",
+        "Leonard Wantchekon"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36106"
+    },
+    {
+      "paper": "w36104",
+      "doi": "10.3386/w36104",
+      "title": "Market Returns, Social Value, and the Direction of Innovation: Evidence from U.S. Biomedical R&D",
+      "authors": [
+        "Luis Cabral",
+        "Chiara Gardenghi",
+        "Deepak Hegde",
+        "Junrui Lin"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36104"
+    },
+    {
+      "paper": "w36103",
+      "doi": "10.3386/w36103",
+      "title": "Optimal Tariffs with Trade Dynamics",
+      "authors": [
+        "George A. Alessandria",
+        "Jiaxiaomei Ding",
+        "Shafaat Y. Khan",
+        "Carter B. Mix"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36103"
+    },
+    {
+      "paper": "w36102",
+      "doi": "10.3386/w36102",
+      "title": "Relationships and Responsibility",
+      "authors": [
+        "Laura E. Boudreau",
+        "Julia Cajal-Grossi",
+        "Canyon Can",
+        "Rocco Macchiavello"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36102",
+      "existing_cepr_alias": "cepr:22245"
+    },
+    {
+      "paper": "w36101",
+      "doi": "10.3386/w36101",
+      "title": "Pricing the Graduate Ladder: Years, Degrees, and the Measured Return to Education",
+      "authors": [
+        "Sarah Turner"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36101"
+    },
+    {
+      "paper": "w36100",
+      "doi": "10.3386/w36100",
+      "title": "Social Security Math and Modeling: A Primer for Economists",
+      "authors": [
+        "Kent Smetters"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36100"
+    },
+    {
+      "paper": "w36099",
+      "doi": "10.3386/w36099",
+      "title": "The Limits of Capital: Grant and Loan Experiments with an Anti-Poverty Program in Uganda",
+      "authors": [
+        "Lasse Brune",
+        "Kim Fe Cramer",
+        "Dean Karlan",
+        "Natalia Seimel",
+        "Christopher R. Udry"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36099",
+      "existing_cepr_alias": "cepr:22239"
+    },
+    {
+      "paper": "w36098",
+      "doi": "10.3386/w36098",
+      "title": "Do Firm Effects Add Up?",
+      "authors": [
+        "Xun Huang",
+        "Thibaut Lamadon",
+        "Magne Mogstad",
+        "Daniel Wilhelm",
+        "Azeem Shaikh"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36098"
+    },
+    {
+      "paper": "w36097",
+      "doi": "10.3386/w36097",
+      "title": "The Rate of Return on an Investment to Eliminate Hepatitis C in the U.S.",
+      "authors": [
+        "Tomas J. Philipson",
+        "Deyu Zhang",
+        "Shumaila Abbasi",
+        "Qi Zhao",
+        "Katherine J. Kosch",
+        "Manish Mittal"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36097"
+    },
+    {
+      "paper": "w36096",
+      "doi": "10.3386/w36096",
+      "title": "Not All Bids Are Equal: Racial Gaps in the Housing Market",
+      "authors": [
+        "Zach Babat",
+        "Jonathan Goodman",
+        "Lu Han",
+        "Christopher Timmins"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36096"
+    },
+    {
+      "paper": "w36095",
+      "doi": "10.3386/w36095",
+      "title": "Skills That Pay: The Differential Returns to Academic Achievement",
+      "authors": [
+        "Cameron Conrad",
+        "Nolan G. Pope",
+        "George W. Zuo"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36095"
+    },
+    {
+      "paper": "w36094",
+      "doi": "10.3386/w36094",
+      "title": "Unafraid and Underpaid: Occupational Choice When Workers Disagree About AI",
+      "authors": [
+        "Joshua S. Gans",
+        "Peter Landry"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36094"
+    },
+    {
+      "paper": "w36093",
+      "doi": "10.3386/w36093",
+      "title": "The Rise of the Contract Workforce in U.S. Manufacturing",
+      "authors": [
+        "Matthew Dey",
+        "Susan N. Houseman"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36093"
+    },
+    {
+      "paper": "w36092",
+      "doi": "10.3386/w36092",
+      "title": "Do Information Sharing Platforms Facilitate Coordination? Evidence from the Collapse of a Cartel",
+      "authors": [
+        "Robert Clark",
+        "Jean-François Houde"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36092"
+    },
+    {
+      "paper": "w36091",
+      "doi": "10.3386/w36091",
+      "title": "Climate Risk in Dynamic Spatial Equilibrium",
+      "authors": [
+        "Adrien Bilal",
+        "Santiago Franco",
+        "Esteban Rossi-Hansberg"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36091",
+      "existing_cepr_alias": "cepr:22231"
+    },
+    {
+      "paper": "w36090",
+      "doi": "10.3386/w36090",
+      "title": "Equality of Opportunity vs Equality of Outcomes: A Theory of Optimal Predistribution",
+      "authors": [
+        "Raj Chetty",
+        "Henrik Kleven",
+        "Damián Vergara",
+        "Danny Yagan"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36090"
+    },
+    {
+      "paper": "w36089",
+      "doi": "10.3386/w36089",
+      "title": "Structural Macroeconomics with AI Agents",
+      "authors": [
+        "Antonio Coppola",
+        "Andreas Schaab"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36089"
+    },
+    {
+      "paper": "w36088",
+      "doi": "10.3386/w36088",
+      "title": "Where It All Begins: Eurodollars and International Monetary Policy Transmission under Bretton Woods",
+      "authors": [
+        "Guillaume Bazot",
+        "Eric Monnet",
+        "Matthias Morys"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36088"
+    },
+    {
+      "paper": "w36087",
+      "doi": "10.3386/w36087",
+      "title": "Optimal Immigration and Long-Run Growth",
+      "authors": [
+        "Andrew B. Abel",
+        "Stavros Panageas"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36087"
+    },
+    {
+      "paper": "w36086",
+      "doi": "10.3386/w36086",
+      "title": "Misallocation in Differentiated Product Markets: Evidence from Collusion under Uniform Pricing",
+      "authors": [
+        "Daniel V. Chaves",
+        "Robert Clark",
+        "Marco Duarte",
+        "Jean-François Houde"
+      ],
+      "issue_date": "2026-12",
+      "official_url": "https://www.nber.org/papers/w36086"
+    },
+    {
+      "paper": "w35995",
+      "doi": "10.3386/w35995",
+      "title": "The Innovation Engel Curve",
+      "authors": [
+        "Vasco M. Carvalho",
+        "Nir Jaimovich",
+        "Sergio Rebelo"
+      ],
+      "issue_date": "2026-11",
+      "official_url": "https://www.nber.org/papers/w35995"
+    }
+  ]
+}

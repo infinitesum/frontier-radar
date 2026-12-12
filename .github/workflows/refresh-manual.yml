@@ -5,9 +5,12 @@ name: Refresh papers (daily + manual)
 # Push changes run an incremental validation; use workflow_dispatch for explicit backfills.
 on:
   push:
+    branches: [main]
     paths:
       - '.github/workflows/refresh-manual.yml'
       - 'scripts/ingest.py'
+      - 'scripts/nber_source.py'
+      - 'scripts/source_health.py'
       - 'scripts/conference_papers.py'
       - 'config/sources.json'
   # Use explicit UTC cron; recent runs did not honor the expected local-time offset.
@@ -40,6 +43,7 @@ concurrency:
 
 jobs:
   refresh-and-build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     outputs:
       artifact_name: ${{ steps.artifact_name.outputs.name }}

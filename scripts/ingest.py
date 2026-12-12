@@ -24,6 +24,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
+from nber_source import load_nber, nber_ids, nber_title_match, paper_number, preferred_date
 
 BASE = Path(__file__).resolve().parents[1]
 TODAY = datetime.now(timezone.utc).date()
@@ -128,14 +129,29 @@ def dedupe_aliases(item):
 
 def find_match(papers, incoming):
     incoming_aliases = set(dedupe_aliases(incoming))
-    for entry in papers:
-        if incoming_aliases.intersection(dedupe_aliases(entry)):
-            return entry
+    incoming_nber = nber_ids(incoming)
+    identities = [entry for entry in papers if incoming_aliases.intersection(dedupe_aliases(entry))
+                  or (incoming_nber and incoming_nber.intersection(nber_ids(entry)))]
+    if len(identities) > 1:
+        raise ValueError("Ambiguous paper identity; manual review required")
+    if identities:
+        return identities[0]
+    # NBER/CEPR versions may carry a DP prefix or an RSS author suffix. Require
+    # exact canonical title and corroborating authors for these cross-source merges.
+    nber_matches = [entry for entry in papers if nber_title_match(incoming, entry, normalize_title)]
+    if len(nber_matches) > 1:
+        raise ValueError("Ambiguous NBER title/author match; manual review required")
+    if nber_matches:
+        return nber_matches[0]
+    if incoming_nber:
+        return None
     wanted = normalize_title(incoming.get("title", ""))
     if len(wanted) < 22:
         return None
     incoming_authors = [normalize_title(s).split(" ")[-1] for s in incoming.get("authors", []) if s.strip()]
     for entry in papers:
+        if nber_ids(entry):
+            continue  # NBER cross-source matches use the stricter rule above.
         existing = normalize_title(entry.get("title", ""))
         if len(existing) < 22 or SequenceMatcher(None, wanted, existing).ratio() < 0.96:
             continue
@@ -166,10 +182,30 @@ def upsert(papers, incoming, today=None):
             altered = True
     existing["aliases"].sort()
     for candidate in incoming.get("sources", []):
-        if not any(s.get("id") == candidate.get("id") and s.get("url") == candidate.get("url") for s in existing.setdefault("sources", [])):
+        number = paper_number(candidate.get("url")) if candidate.get("id") == "nber" else ""
+        matching_source = next((s for s in existing.setdefault("sources", [])
+                                if s.get("id") == candidate.get("id") and
+                                (s.get("url") == candidate.get("url") or
+                                 (number and paper_number(s.get("url")) == number))), None)
+        if matching_source is None:
             existing["sources"].append(candidate)
             altered = True
             existing.setdefault("events", []).append({"kind": "source-added", "date": today, "source_id": candidate.get("id")})
+        elif number:
+            # Keep one canonical NBER URL; preserve the original discovery event.
+            before = dict(matching_source)
+            matching_source["url"] = "https://www.nber.org/papers/" + number
+            issue = preferred_date(matching_source.get("issue_date"), candidate.get("issue_date"))
+            if issue:
+                matching_source["issue_date"] = issue
+            release = preferred_date(matching_source.get("release_date"), candidate.get("release_date"))
+            if release and release != matching_source.get("release_date"):
+                matching_source["release_date"] = release
+                if candidate.get("release_date_evidence"):
+                    matching_source["release_date_evidence"] = candidate["release_date_evidence"]
+            if candidate.get("metadata_url") and not matching_source.get("metadata_url"):
+                matching_source["metadata_url"] = candidate["metadata_url"]
+            altered = altered or before != matching_source
     if not existing.get("abstract") and incoming.get("abstract"):
         existing["abstract"] = incoming["abstract"]
         altered = True
@@ -184,8 +220,14 @@ def upsert(papers, incoming, today=None):
         existing["source_url"] = incoming.get("source_url", existing.get("source_url"))
         existing.setdefault("events", []).append({"kind": "journal-publication", "date": today, "source_id": incoming.get("sources", [{}])[0].get("id")})
         altered = True
-    if not existing.get("first_public_date") or (incoming.get("first_public_date") and incoming["first_public_date"] < existing["first_public_date"]):
-        existing["first_public_date"] = incoming.get("first_public_date", existing.get("first_public_date"))
+    old_date = existing.get("first_public_date", "")
+    new_date = incoming.get("first_public_date", "")
+    if nber_ids(existing) or nber_ids(incoming):
+        chosen = preferred_date(old_date, new_date)
+    else:
+        chosen = min(old_date, new_date) if old_date and new_date else old_date or new_date
+    if chosen and chosen != old_date:
+        existing["first_public_date"] = chosen
         altered = True
     return "updated" if altered else "unchanged"
 
@@ -326,13 +368,26 @@ def ingest(since_days=14, max_per_source=250, backfill_days=0):
     publication_floor = (TODAY - timedelta(days=max(120, since_days * 3, backfill_days))).isoformat()
     counters = {"added": 0, "updated": 0, "unchanged": 0, "errors": 0}
     collector_results = []
+    history = [(r.get("run_at", "")[:10], s) for r in run_db.get("runs", [])
+               for s in r.get("sources", []) if s.get("id") == "nber"]
+    recovery = bool(backfill_days or (history and (history[-1][1].get("status") != "ok" or history[-1][1].get("truncated"))))
+    nber_start = (TODAY - timedelta(days=max(28, since_days, backfill_days))).isoformat()
+    if recovery:
+        last_good = next((day for day, s in reversed(history) if s.get("status") == "ok" and not s.get("truncated")), "")
+        if last_good:
+            nber_start = min(nber_start, (datetime.fromisoformat(last_good).date() - timedelta(days=7)).isoformat())
 
     def collect(source, records_fn):
         result = {"id": source["id"], "name": source["name"], "status": "ok", "fetched": 0, "added": 0, "updated": 0, "error": "", "truncated": False}
         try:
-            rows, truncated = records_fn()
+            loaded = records_fn()
+            rows, truncated = loaded[:2]
+            if len(loaded) == 3:
+                result["diagnostics"] = loaded[2]
             result["fetched"] = len(rows)
             result["truncated"] = truncated
+            if source["id"] == "nber" and not rows:
+                raise RuntimeError("All NBER sources unavailable or invalid; see diagnostics")
             for item in rows:
                 event = upsert(papers, item, today)
                 counters[event] += 1
@@ -349,6 +404,8 @@ def ingest(since_days=14, max_per_source=250, backfill_days=0):
         if not source.get("enabled"):
             continue
         def rss_loader(source=source):
+            if source["id"] == "nber":
+                return load_nber(source, nber_start, today, max_per_source, known_tags, clean_html, recovery=recovery)
             rows = parse_rss(get_bytes(source["url"]), source)
             return rows[:max_per_source], len(rows) > max_per_source
         collect(source, rss_loader)
