@@ -1,8 +1,165 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-11T16:28:45+00:00",
+  "updated_at": "2026-12-12T15:40:28+00:00",
   "papers": [
+    {
+      "title": "DP22276 Cities and Peers: How Governments Can(not) Lead Collective Effort Against Climate Change",
+      "authors": [
+        "Jakob Famulok, Michael Kosfeld, Christine Laudenbach"
+      ],
+      "abstract": "Mitigating climate change requires coordinated action by governments and individuals. In an experiment with a random sample of city residents drawn from the population register, we show that information about city-led climate initiatives crowds out incentivized donations to carbon offsetting among residents who expected little municipal engagement. Responses to information about peers differ significantly and point in the opposite direction. Our results suggest that cities, and governments more generally, may do better to turn the spotlight on their citizens rather than on themselves.",
+      "source_url": "https://cepr.org/publications/dp22276",
+      "doi": "",
+      "aliases": [
+        "cepr:22276"
+      ],
+      "first_public_date": "2026-12-12",
+      "stage": "working-paper",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22276"
+        }
+      ],
+      "id": "p_4d4983d26c8d4e",
+      "discovered_at": "2026-12-12",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-12",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22277 The Age of Unrealized Uncertainty",
+      "authors": [
+        "Francesco Bianchi, Sydney Ludvigson, Sai Ma, Bill Shu"
+      ],
+      "abstract": "Statistical uncertainty measures, estimated from realized forecast errors, are silent on how decision-makers perceive uncertainty. News-based measures, by contrast, are by construction measures of human perception. We document that, since the global financial crisis, news-based measures have increasingly diverged from statistical ones. Specifically, they have remained elevated when realized uncertainty is low, trended upward, and grown more right-skewed. We call this divergence \"unrealized uncertainty.\" To study this phenomenon, we specify and estimate a model of beliefs and find decision-make",
+      "source_url": "https://cepr.org/publications/dp22277",
+      "doi": "",
+      "aliases": [
+        "cepr:22277"
+      ],
+      "first_public_date": "2026-12-12",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22277"
+        }
+      ],
+      "id": "p_4071682d15c12a",
+      "discovered_at": "2026-12-12",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-12",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Demand in the Option Market and the Pricing Kernel",
+      "authors": [
+        "CAIO ALMEIDA",
+        "GUSTAVO FREIRE"
+      ],
+      "abstract": "ABSTRACT We show that net demand in the S&P 500 option market is fundamental to explain empirical puzzles related to the pricing kernel and its shape. When public investors (nonmarket makers) are exposed to variance risk by net‐selling options, the pricing kernel is U‐shaped, expected option returns are low, and the variance risk premium is high. Conversely, when public investors are protected against variance risk by net‐buying options, the pricing kernel is decreasing in market returns, expected option returns are high, and the variance risk premium is low. Our findings support equilibrium m",
+      "source_url": "https://doi.org/10.1111/jofi.70101",
+      "doi": "10.1111/jofi.70101",
+      "aliases": [
+        "doi:10.1111/jofi.70101"
+      ],
+      "first_public_date": "2026-12-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jf",
+          "name": "The Journal of Finance",
+          "url": "https://doi.org/10.1111/jofi.70101"
+        }
+      ],
+      "id": "p_5106efc3626fd8",
+      "discovered_at": "2026-12-12",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-12",
+          "source_id": "jf"
+        }
+      ]
+    },
+    {
+      "title": "DP22275 Shifting Influence? China and the 2025 U.S. Aid Retrenchment",
+      "authors": [
+        "Andreas Fuchs, Valentin Lang, Andrea Presbitero, Johannes Rosenbusch"
+      ],
+      "abstract": "When a hegemon withdraws, how does its main rival react? We study the 2025 suspension of most U.S. foreign aid to examine whether China filled the void. Using high-frequency customs data and a difference-in-differences design, we find no increase in Chinese aid to countries more exposed to the U.S. withdrawal. The null is precisely estimated: each dollar of pre-shock U.S. aid is associated with at most 1.2 cents of additional Chinese aid. Yet this aggregate null masks selective reallocation toward exposed recipients where China had a meaningful, though smaller, presence alongside the United St",
+      "source_url": "https://cepr.org/publications/dp22275",
+      "doi": "",
+      "aliases": [
+        "cepr:22275"
+      ],
+      "first_public_date": "2026-12-11",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22275"
+        }
+      ],
+      "id": "p_a4fbf50e2d9f34",
+      "discovered_at": "2026-12-12",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-12",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Decentralisation, political inclusion, and healthcare utilisation: Evidence from India’s PESA reform",
+      "authors": [
+        "Bharti Nandwani",
+        "Ishita Varma"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103983",
+      "doi": "10.1016/j.jdeveco.2026.103983",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103983"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103983"
+        }
+      ],
+      "id": "p_2a08fb8894521e",
+      "discovered_at": "2026-12-12",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-12",
+          "source_id": "jde"
+        }
+      ]
+    },
     {
       "title": "The mortgage credit channel of macroeconomic transmission",
       "authors": [
