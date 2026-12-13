@@ -1,8 +1,135 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-12T15:40:28+00:00",
+  "updated_at": "2026-12-13T14:31:44+00:00",
   "papers": [
+    {
+      "title": "DP22279 Dominant Firms and Systemic Cyber Risk: An Empirical Study",
+      "authors": [
+        "Teyyub Mutallimov, Tyler Moore, Neil Gandal"
+      ],
+      "abstract": "Do large firms have better cybersecurity posture than smaller firms? We link revenue, installed \"information technology\" products, and associated vulnerabilities for U.S. firms in 2018 and 2022 from the Spiceworks Ziff Davis Company Intelligence Database (CIDB). We then measure security breadth as the number of the five National Institute of Standards and Technology (NIST) Cybersecurity Framework functions (Identify, Protect, Detect, Respond, Recover) covered by a firm's installed security products. Using the four-digit North American Industry Classification System (NAICS), if we do not contro",
+      "source_url": "https://cepr.org/publications/dp22279",
+      "doi": "",
+      "aliases": [
+        "cepr:22279"
+      ],
+      "first_public_date": "2026-12-13",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22279"
+        }
+      ],
+      "id": "p_090909272b2e90",
+      "discovered_at": "2026-12-13",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-13",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22278 Two Shades of Institutional Investors:  Quants vs. Traditional",
+      "authors": [
+        "Ron Kaniel, Gideon Saar, Sheridan Titman, Pingle Wang"
+      ],
+      "abstract": "This paper distinguishes the trading behavior of quantitative and traditional institutional investors using a unique NYSE dataset. Quants exhibit positive-feedback trading, while traditional institutions are contrarian. Around earnings announcements, traditional institutions increase trading and reduce agreement, consistent with heterogeneous interpretations of private information, whereas quants reduce activity until new information is incorporated into their models. Traditional institutions also buy before high-uncertainty FOMC announcements, while quants reduce exposure afterward. Trading b",
+      "source_url": "https://cepr.org/publications/dp22278",
+      "doi": "",
+      "aliases": [
+        "cepr:22278"
+      ],
+      "first_public_date": "2026-12-12",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22278"
+        }
+      ],
+      "id": "p_81cb16ce8a35a9",
+      "discovered_at": "2026-12-13",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-13",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Crisis and Absolutism: A Design-Based Analysis of the Thirty Years War",
+      "authors": [
+        "Luis Bosshart",
+        "Matthias Weigand"
+      ],
+      "abstract": "Abstract We examine how the Thirty Years’ War (1618–48), the largest conflict in pre-modern Europe, contributed to the rise of absolutism. We use planned troop movements from secret military communications to estimate the effect of town-level troop presence on the expansion of ruler-controlled fiscal and military capacity and the dismantling of parliaments. During the war, troop presence increased the value of delegating resource mobilization to rulers. After the war, rulers used this capacity, in collaboration with landed elites, to weaken parliaments. Courts and city leagues limited parliame",
+      "source_url": "https://doi.org/10.1093/qje/qjag064",
+      "doi": "10.1093/qje/qjag064",
+      "aliases": [
+        "doi:10.1093/qje/qjag064"
+      ],
+      "first_public_date": "2026-12-12",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "qje",
+          "name": "The Quarterly Journal of Economics",
+          "url": "https://doi.org/10.1093/qje/qjag064"
+        }
+      ],
+      "id": "p_95c83e838e0154",
+      "discovered_at": "2026-12-13",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-13",
+          "source_id": "qje"
+        }
+      ]
+    },
+    {
+      "title": "The redistribution of bank risk in an aging economy",
+      "authors": [
+        "Shuangjian Li",
+        "Guoqiang Tian",
+        "Yangyang Zhang"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jcorpfin.2026.103128",
+      "doi": "10.1016/j.jcorpfin.2026.103128",
+      "aliases": [
+        "doi:10.1016/j.jcorpfin.2026.103128"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "jcf",
+          "name": "Journal of Corporate Finance",
+          "url": "https://doi.org/10.1016/j.jcorpfin.2026.103128"
+        }
+      ],
+      "id": "p_434f76c6e13618",
+      "discovered_at": "2026-12-13",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-13",
+          "source_id": "jcf"
+        }
+      ]
+    },
     {
       "title": "DP22276 Cities and Peers: How Governments Can(not) Lead Collective Effort Against Climate Change",
       "authors": [
