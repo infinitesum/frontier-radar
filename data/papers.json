@@ -1,8 +1,228 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-13T14:31:44+00:00",
+  "updated_at": "2026-12-14T15:47:15+00:00",
   "papers": [
+    {
+      "title": "DP22281 Time Pressure and Heterogeneous Coordination in the Stag Hunt Game",
+      "authors": [
+        "Marianna Belloc, Ennio Bilancini, Leonardo Boncinelli, Simone D'Alessandro"
+      ],
+      "abstract": "Previous research (Belloc, Bilancini, Boncinelli, and D’Alessandro 2019) shows that, in a laboratory stag hunt game, individuals under time pressure are more likely than those free to deliberate to coordinate on the payoff-dominant action (stag), consistent with the Social Heuristics Hypothesis (SHH) extended to a pure-coordination setting. Using data from the same experiment, this paper goes beyond the average effect and asks when, and for whom, time pressure shapes behavior. We show that the effect of time pressure is not uniform: it is concentrated among participants with little previous ex",
+      "source_url": "https://cepr.org/publications/dp22281",
+      "doi": "",
+      "aliases": [
+        "cepr:22281"
+      ],
+      "first_public_date": "2026-12-14",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22281"
+        }
+      ],
+      "id": "p_d91a9c110f7c8c",
+      "discovered_at": "2026-12-14",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-14",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22284 Inference for Macroeconomic Policy Counterfactuals",
+      "authors": [
+        "Daniel Lewis, Utso Pal Mustafi"
+      ],
+      "abstract": "Recent innovations (Barnichon and Mesters 2023; McKay and Wolf 2023) have generated considerable interest in policy counterfactuals based on macroeconometric tools. Computation of these counterfactuals constitutes a ``regression in impulse response space'' that resembles an instrumental variables regression. We use this platform to develop a suite of tools for frequentist inference about policy counterfactuals, including a bias-based test for weak identification, a test for whether a counterfactual can be implemented in the data, and methods for inference on the counterfactual responses under ",
+      "source_url": "https://cepr.org/publications/dp22284",
+      "doi": "",
+      "aliases": [
+        "cepr:22284"
+      ],
+      "first_public_date": "2026-12-14",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22284"
+        }
+      ],
+      "id": "p_53b84b7ce5f9ee",
+      "discovered_at": "2026-12-14",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-14",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22283 Rising Gaps, Falling Inequality: Wealth in Sweden, 1999–2020",
+      "authors": [
+        "Olle Hammar, Paula Roth, Felicia Stokke, Daniel Waldenström"
+      ],
+      "abstract": "We study the wealth distribution in Sweden between 1999 and 2020, using new population-wide administrative data linked to national accounts. Wealth rose sharply across most of the distribution. While absolute gaps between the top and middle widened, overall wealth inequality declined: the Gini coefficient fell from 0.87 to 0.77 and the top decile wealth share from 67 to 57 percent. Funded pension wealth contributed to lower inequality, whereas business wealth increased concentration at the top. Top-share growth mainly reflected turnover in top wealth ranks, liquid wealth became more concentrat",
+      "source_url": "https://cepr.org/publications/dp22283",
+      "doi": "",
+      "aliases": [
+        "cepr:22283"
+      ],
+      "first_public_date": "2026-12-14",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22283"
+        }
+      ],
+      "id": "p_f67f8ab92b060e",
+      "discovered_at": "2026-12-14",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-14",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22282 History-Dependent Discrimination: When Statistical Discrimination Outlives Its Statistical Basis",
+      "authors": [
+        "Sebastian Goerg, Abu Siddique, Michael Vlassopoulos, Yves Zenou"
+      ],
+      "abstract": "What happens to discrimination when the statistical differences that once gave rise to it disappear? We design an experiment to study this transition directly. Participants make repeated purchasing decisions from two sellers after observing a signal of product quality. In the history-formation phase, seller identity is objectively informative for one group of participants: conditional on the product rating, one seller is more likely to deliver good quality than the other. In the second phase, we make the two sellers objectively identical for everyone. The treatment gap generated in the first p",
+      "source_url": "https://cepr.org/publications/dp22282",
+      "doi": "",
+      "aliases": [
+        "cepr:22282"
+      ],
+      "first_public_date": "2026-12-14",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22282"
+        }
+      ],
+      "id": "p_bbeb45121c77d3",
+      "discovered_at": "2026-12-14",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-14",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22280 Double Duty: A Subsidy Design for Quality Promotion and Price Discipline",
+      "authors": [
+        "Colleen Carey, Ying Fan, Yiyi Zhou"
+      ],
+      "abstract": "This paper studies how the design of quality-linked subsidies shapes firm incentives in both quality choices and pricing decisions. We examine a major reform in Medicare Advantage that links subsidies to quality through two distinct policy parameters. We develop and estimate a structural model of demand and supply to evaluate the reform, decompose its effects, and compare alternative quality-linked subsidy designs. More generally, we show that a subsidy design that links product quality to both the subsidy level and the consumer sensitivity to firm prices can simultaneously raise quality and d",
+      "source_url": "https://cepr.org/publications/dp22280",
+      "doi": "",
+      "aliases": [
+        "cepr:22280"
+      ],
+      "first_public_date": "2026-12-14",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22280"
+        }
+      ],
+      "id": "p_f72aca8ab4e6c0",
+      "discovered_at": "2026-12-14",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-14",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Markups, Labor Market Inequality and the Nature of Work",
+      "authors": [
+        "Greg Kaplan",
+        "Piotr Zoch"
+      ],
+      "abstract": "Abstract We study how changes in markups affect the distribution of labor income. We distinguish between production and expansionary uses of labor and demonstrate that an increase in markups redistributes earnings away from production labor toward expansionary labor, with ambiguous effects on the overall labor share, depending on the balance of these activities in the economy. Using data on the co-movement of occupational income shares with markup-induced changes in the labor share, we estimate that approximately one-fifth of U.S. labor income compensates expansionary activities and that occup",
+      "source_url": "https://doi.org/10.1093/restud/rdag135",
+      "doi": "10.1093/restud/rdag135",
+      "aliases": [
+        "doi:10.1093/restud/rdag135"
+      ],
+      "first_public_date": "2026-12-14",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "restud",
+          "name": "The Review of Economic Studies",
+          "url": "https://doi.org/10.1093/restud/rdag135"
+        }
+      ],
+      "id": "p_9216e7aba45a80",
+      "discovered_at": "2026-12-14",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-14",
+          "source_id": "restud"
+        }
+      ]
+    },
+    {
+      "title": "Climate change and heterogeneous impacts on sectoral labor allocation in Africa",
+      "authors": [
+        "Antoine Castet",
+        "Martin Paul Jr. Tabe-Ojong",
+        "Kibrom A. Abay"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103982",
+      "doi": "10.1016/j.jdeveco.2026.103982",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103982"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103982"
+        }
+      ],
+      "id": "p_bece04295ef76d",
+      "discovered_at": "2026-12-14",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-14",
+          "source_id": "jde"
+        }
+      ]
+    },
     {
       "title": "DP22279 Dominant Firms and Systemic Cyber Risk: An Empirical Study",
       "authors": [
