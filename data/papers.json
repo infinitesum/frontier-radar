@@ -1,8 +1,712 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-14T15:47:15+00:00",
+  "updated_at": "2026-12-15T20:25:47+00:00",
   "papers": [
+    {
+      "title": "Monetary policy transmission through cross-selling banks",
+      "authors": [
+        "Christoph Basten",
+        "Ragnar Juelsrud"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jfineco.2026.104418",
+      "doi": "10.1016/j.jfineco.2026.104418",
+      "aliases": [
+        "doi:10.1016/j.jfineco.2026.104418"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "jfe",
+          "name": "Journal of Financial Economics",
+          "url": "https://doi.org/10.1016/j.jfineco.2026.104418"
+        }
+      ],
+      "id": "p_d405552cfdc509",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "jfe"
+        }
+      ]
+    },
+    {
+      "title": "DP22286 Dissecting Treasury Market Resilience",
+      "authors": [
+        "Kristy Jansen, Wenhao Li, Lukas Schmid"
+      ],
+      "abstract": "How resilient is the U.S. Treasury market to foreign selling, inflation, and quantitative tightening? We answer this question by embedding an empirically estimated sector-level Treasury demand system in a forward-looking equilibrium model with risk-averse arbitrageurs who price expected future demand. Equal-sized foreign dollar retrenchments from different countries generate heterogeneous yield responses because countries differ in their maturity composition, yield elasticities, and macroeconomic sensitivity. Inflation affects long-term yields through opposing portfolio reallocations: falling ",
+      "source_url": "https://cepr.org/publications/dp22286",
+      "doi": "",
+      "aliases": [
+        "cepr:22286"
+      ],
+      "first_public_date": "2026-12-15",
+      "stage": "working-paper",
+      "discipline": "macro",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22286"
+        }
+      ],
+      "id": "p_be71c714c2c24c",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22291 The Vote is Cast: The Effect of Corporate Governance on Shareholder Value",
+      "authors": [
+        "Vicente Cuñat, Mireia Giné, Maria Guadalupe"
+      ],
+      "abstract": "This paper investigates whether improvements in the firm's internal corporate governance create value for shareholders. We analyze the market reaction to governance proposals that pass or fail by a small margin of votes in annual meetings. This provides a clean causal estimate that deals with the endogeneity of internal governance rules. We find that passing a proposal leads to significant positive abnormal returns. Adopting one governance proposal increases shareholder value by 2.8%. The market reaction is larger in firms with more antitakeover provisions, higher institutional ownership, stro",
+      "source_url": "https://cepr.org/publications/dp22291",
+      "doi": "",
+      "aliases": [
+        "cepr:22291"
+      ],
+      "first_public_date": "2026-12-15",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22291"
+        }
+      ],
+      "id": "p_4c1668d03b0ff5",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22293 Why the current global wine industry crisis?",
+      "authors": [
+        "Kym Anderson"
+      ],
+      "abstract": "Occasional boom-bust cycles have long characterized national wine industries, but without them coinciding with the cycles of other countries. Today’s wine crisis is different in that prices for all but high-quality wines are depressed in all major wine-producing countries, and the world is awash with a large surplus of (especially red) non-premium wine. This article first outlines the nature and extent of the crisis. It explores its various causes, arguing that they are structural rather than just cyclical. It then suggests what is required for profits to return to normal. To simplify the anal",
+      "source_url": "https://cepr.org/publications/dp22293",
+      "doi": "",
+      "aliases": [
+        "cepr:22293"
+      ],
+      "first_public_date": "2026-12-15",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22293"
+        }
+      ],
+      "id": "p_2acd32c5b32e4b",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22288 Vertical Integration in Platforms: Two-sided Monetization and Commitments",
+      "authors": [
+        "Radostina Shopova"
+      ],
+      "abstract": "Digital platforms have gained substantial market power through network effects and seek to expand further, sometimes by vertically integrating with producers to gain control over their products. The EU's Digital Markets Act closely monitors such mergers to prevent market exclusion and reduced innovation. This paper models vertical integration in digital platforms, incorporating two key aspects: 1) platforms’ two-sided monetization, collecting commissions from sellers and charging access fees to consumers, and 2) the repeated nature of interactions between parties. Post-merger, to build a large",
+      "source_url": "https://cepr.org/publications/dp22288",
+      "doi": "",
+      "aliases": [
+        "cepr:22288"
+      ],
+      "first_public_date": "2026-12-15",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22288"
+        }
+      ],
+      "id": "p_5682549fd43c18",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22287 The Wage Effects of Generative AI",
+      "authors": [
+        "José Azar, Mireia Giné, Javier Sanz Espín"
+      ],
+      "abstract": "The release of ChatGPT in November 2022 changed the labor market for exposed occupations before most firms had adopted the technology. Using employer-employee data and job postings, we find that moving from the 10th to the 90th percentile of GenAI exposure lowered relative starting wages of new positions by about 6% after the release and by about 9% by early 2026. Posted salaries and occupation-level OEWS data show similar declines. The decline starts in January 2023, before measures of adoption rise, and it is present at firms that show no sign of adopting GenAI. Exposed workers also became l",
+      "source_url": "https://cepr.org/publications/dp22287",
+      "doi": "",
+      "aliases": [
+        "cepr:22287"
+      ],
+      "first_public_date": "2026-12-15",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22287"
+        }
+      ],
+      "id": "p_3a3a000d64d684",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22285 Why Do Firms Prefer the US over the EU?",
+      "authors": [
+        "Hugo Reichardt, Ricardo Reis"
+      ],
+      "abstract": "When a European firm moves its headquarters to the United States, when a US firm expands by hiring across many states, or when a Japanese firm raises funding from US investors, these choices reveal what makes the United States attractive to firms. This paper builds a model in which firms choose locations across multiple activities--where to hire production workers, where to expand their sales staff, where to raise funding, where to headquarter--and these choices reveal the sources of a region's attractiveness. It constructs a new global database that tracks where firms locate these activities,",
+      "source_url": "https://cepr.org/publications/dp22285",
+      "doi": "",
+      "aliases": [
+        "cepr:22285"
+      ],
+      "first_public_date": "2026-12-15",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22285"
+        }
+      ],
+      "id": "p_1e4dac82c44f46",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22292 The Cost of Losing China: Import Exposure in the Age of Geoeconomics",
+      "authors": [
+        "Céline Azémar, Rodolphe Desbordes, Markus Eberhardt"
+      ],
+      "abstract": "International trade allows countries access to foreign suppliers, but in a multi-polar world of shifting geopolitical alliances, trade wars, and proxy conflicts, it also exposes them to potentially losing a major supplier. What would it cost an economy to lose global export champions like China, the United States, or Germany as a supplier? We answer this question for 137 countries with a product-level price index that expresses the loss of a supplier as a share of real income. Losing China would cost the median country 3 percent of real income in 2021--23, about ten times as much as in 1995--9",
+      "source_url": "https://cepr.org/publications/dp22292",
+      "doi": "",
+      "aliases": [
+        "cepr:22292"
+      ],
+      "first_public_date": "2026-12-15",
+      "stage": "working-paper",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22292"
+        }
+      ],
+      "id": "p_e6a594a5c2cdba",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22289 AI Adoption and the Demand for Managerial Expertise",
+      "authors": [
+        "Liudmila Alekseeva, José Azar, Mireia Giné, Sampsa Samila"
+      ],
+      "abstract": "This paper investigates how AI adoption influences the demand for managers and their required skills. Using a skills-based measure of AI adoption derived from Lightcast job postings data, we show that when firms intensify their AI adoption they experience a significant increase in the number and share of managerial vacancies, indicating that AI implementation drives a greater demand for managerial roles. Furthermore, AI adoption shifts the skill requirements for managers, increasing the demand for cognitive and interpersonal skills such as collaboration, creativity, stakeholder management, and",
+      "source_url": "https://cepr.org/publications/dp22289",
+      "doi": "",
+      "aliases": [
+        "cepr:22289"
+      ],
+      "first_public_date": "2026-12-15",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22289"
+        }
+      ],
+      "id": "p_5311d1513329f9",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22290 Beyond the Target: M&A Decisions and Rival Ownership",
+      "authors": [
+        "Miguel Antón, José Azar, Mireia Giné, Luca X. Lin"
+      ],
+      "abstract": "Diversified acquirer shareholders can profit from value-destroying acquisitions not only through their target stakes, but also through stakes in non-merging rival firms. Announcement losses are largely mitigated for the average acquirer shareholder when accounting for wealth effects on their rival stakes. Ownership by acquirer shareholders in non-merging rivals is negatively associated with deal quality and positively associated with deal completion. Funds with more rival ownership are more likely to vote in favor of the acquisition. Overall, these results show that many so-called “bad deals” ",
+      "source_url": "https://cepr.org/publications/dp22290",
+      "doi": "",
+      "aliases": [
+        "cepr:22290"
+      ],
+      "first_public_date": "2026-12-15",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22290"
+        }
+      ],
+      "id": "p_a1edc19f6dc2a6",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Hiding in Plain Sight: The Global Implications of Manager Disclosure",
+      "authors": [
+        "Richard B. Evans",
+        "Miguel Ferreira",
+        "Michael Young"
+      ],
+      "abstract": "Abstract We examine global variation in the disclosure of mutual fund manager identities using a comprehensive sample. Eleven percent of mutual funds do not disclose their management teams. Anonymously managed funds underperform those with named managers and are less likely to deviate from their benchmarks. Exploiting changes in SEC disclosure regulations, performance comparisons of anonymous twin funds, and allocation of anonymous managers within fund families, we find that underperformance reflects both lower effort by skilled managers who remain anonymous and the concealment of less skilled",
+      "source_url": "https://doi.org/10.1017/s0022109026103342",
+      "doi": "10.1017/s0022109026103342",
+      "aliases": [
+        "doi:10.1017/s0022109026103342"
+      ],
+      "first_public_date": "2026-12-15",
+      "stage": "journal",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "jfqa",
+          "name": "Journal of Financial and Quantitative Analysis",
+          "url": "https://doi.org/10.1017/s0022109026103342"
+        }
+      ],
+      "id": "p_4baea3d8a53d78",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "jfqa"
+        }
+      ]
+    },
+    {
+      "title": "Fractional Ownership and Copyright Licensing: Evidence from the Music Industry",
+      "authors": [
+        "El Hadi Caoui",
+        "Alberto Galasso"
+      ],
+      "abstract": "Creative content is often the product of collaboration, which may lead to fractional ownership of intellectual property. We study the effect of fractional ownership on the licensing of copyrighted material and its reuse. To do so, we compile new data on the copyright ownership structure of songs and their licensing for use in movies. We document that fractional song ownership has increased substantially: the mean number of songwriters and publishers per song has tripled between 1958 and 2021. We show that, conditional on a rich set of controls, greater fractionalization is associated with lowe",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.08410",
+      "doi": "10.1287/mnsc.2024.08410",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.08410"
+      ],
+      "first_public_date": "2026-12-15",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.08410"
+        }
+      ],
+      "id": "p_8a4ee37fdbeff3",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Supporting Seniors: How Low-Income Elderly Individuals Respond to a Retirement Support Program",
+      "authors": [
+        "Sumit Agarwal",
+        "Wenlan Qian",
+        "Tianyue Ruan",
+        "Bernard Yeung"
+      ],
+      "abstract": "Longer life expectancy and insufficient savings expose individuals to financial vulnerability in older ages and prompt government support measures. We study the consumption, income, and housing responses to a government subsidy program for the low-income elderly population in Singapore. Using comprehensive, high-frequency transaction data, we estimate a marginal propensity to consume (MPC) out of the permanent income increases of 0.7 driven by precautionary savings and bequest motives. More liquidity-constrained recipients exhibit an MPC of one. We find no evidence of income substitution or ot",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.05067",
+      "doi": "10.1287/mnsc.2024.05067",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.05067"
+      ],
+      "first_public_date": "2026-12-15",
+      "stage": "journal",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.05067"
+        }
+      ],
+      "id": "p_0b2869cc8d11b0",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Agent Selection and Belief Polarization in Distributive Bargaining",
+      "authors": [
+        "David Hagmann",
+        "Daniel C. Feiler"
+      ],
+      "abstract": "Many negotiations—from legal disputes to labor contracts—are conducted through agents rather than directly by principals. Although significant attention has been given to the misalignment of interests between principals and agents, little is known about how the process of selecting an agent affects bargaining outcomes. Across four preregistered experiments (n = 4,385), we show that principals systematically choose agents who go on to make overly aggressive offers. Principals on each side preferentially select agents whose beliefs about fair and achievable outcomes are especially favorable to t",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.05539",
+      "doi": "10.1287/mnsc.2024.05539",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.05539"
+      ],
+      "first_public_date": "2026-12-14",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.05539"
+        }
+      ],
+      "id": "p_ebf411b8446f15",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Consumers’ Reactions to Corporate ESG Performance: Evidence from Store Visits",
+      "authors": [
+        "Tinghua Duan",
+        "Frank Weikai Li",
+        "Roni Michaely"
+      ],
+      "abstract": "We investigate end consumers’ attitudes toward firms’ ESG behavior, and the ability of consumers to affect firms’ ESG policies, using microlevel data. We find that consumers care about firms’ approach toward ESG, and consumers’ behavior can impact firms’ attitudes. Further, the reduction in store visits after ESG incidents is more evident for ESG-conscious consumers, such as those living in democratic counties, counties with a higher fraction of educated and younger residents, and counties where the majority of residents express concern about climate change. Online shopping interest data yield",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.04803",
+      "doi": "10.1287/mnsc.2024.04803",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.04803"
+      ],
+      "first_public_date": "2026-12-14",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.04803"
+        }
+      ],
+      "id": "p_fd39792aa0b0d7",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Nonprofit Organization Boards as Platforms for Political Connections: Evidence from a Quasi-Natural Experiment",
+      "authors": [
+        "Wei Shi",
+        "Jiangyan Li",
+        "Pengdong Zhang",
+        "Yue Pan"
+      ],
+      "abstract": "We reveal a novel avenue of corporate political strategy by exploring whether firm executives leverage directorships at nonprofit organizations (NPOs) to cultivate political connections. When regulatory constraints limit firms from building overt political connections, they might turn to more opaque channels to re-establish them. Using China’s “Rule 18” anticorruption initiative as our research context, we find that executives from firms that lose political directors on corporate boards are more likely to hold directorships on NPO boards with government officials. These postshock appointments ",
+      "source_url": "https://doi.org/10.1287/mnsc.2023.03103",
+      "doi": "10.1287/mnsc.2023.03103",
+      "aliases": [
+        "doi:10.1287/mnsc.2023.03103"
+      ],
+      "first_public_date": "2026-12-14",
+      "stage": "journal",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2023.03103"
+        }
+      ],
+      "id": "p_b864a5584b40c8",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Can Banning AI-Generated Content Save User-Generated Q&A Platforms?",
+      "authors": [
+        "Xiaoxiao Wang",
+        "Jinyang Zheng"
+      ],
+      "abstract": "The rapid diffusion of generative artificial intelligence (GenAI), exemplified by ChatGPT, has prompted many online content platforms, especially question-and-answer (Q&A) communities, to restrict AI-generated content (AIGC). Yet the ecosystem-level consequences of such interventions remain poorly understood, in part because GenAI reshapes platform activity through multiple channels. We develop a conceptual framework that distinguishes between an internal channel, through which GenAI augments and democratizes within-platform content production, and an external channel, through which users subs",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.05263",
+      "doi": "10.1287/mnsc.2024.05263",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.05263"
+      ],
+      "first_public_date": "2026-12-14",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.05263"
+        }
+      ],
+      "id": "p_6c11477ef8aebd",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Promoting Generics: Effects on Pharmaceutical Quality",
+      "authors": [
+        "Hessam Bavafa",
+        "Christian C. Blanco",
+        "In Joon Noh"
+      ],
+      "abstract": "Generic drugs are a cornerstone of affordable healthcare. To facilitate competition and drive down drug prices, Congress enacted the Generic Drug User Fee Amendments (GDUFA) in 2012, a landmark legislation that armed the U.S. Food and Drug Administration (FDA) with resources to improve the timeliness of generic drug application reviews. Although GDUFA succeeded in shortening the total application review time, the possibility that this policy may have inadvertently weakened scrutiny of applicant manufacturing and quality-control capabilities has not received empirical examination. This study fi",
+      "source_url": "https://doi.org/10.1287/mnsc.2022.03711",
+      "doi": "10.1287/mnsc.2022.03711",
+      "aliases": [
+        "doi:10.1287/mnsc.2022.03711"
+      ],
+      "first_public_date": "2026-12-14",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2022.03711"
+        }
+      ],
+      "id": "p_549ab5495aac67",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Strategic Implications of Firm Corporate Social Responsibility Preferences",
+      "authors": [
+        "Lukas Großmann",
+        "Roman Inderst",
+        "Eftichios S. Sartzetakis"
+      ],
+      "abstract": "Growing evidence suggests that markets are increasingly shaped by consumer and corporate preferences for more sustainable outcomes. We develop a model in which firms can reduce emissions by choosing a cleaner production technology and examine how different types of firms’ corporate social responsibility (CSR) preferences affect pricing and abatement decisions. When CSR concerns are narrowly tied to a firm’s own emission reductions, this softens price competition and steers demand to the potentially more polluting rival. Such leakage can more than offset the firm’s own abatement. Broader CSR pr",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.03652",
+      "doi": "10.1287/mnsc.2025.03652",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.03652"
+      ],
+      "first_public_date": "2026-12-14",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.03652"
+        }
+      ],
+      "id": "p_6fe1cbb797af30",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Corporate social responsibility and firm survival",
+      "authors": [
+        "Thomas J. Chemmanur",
+        "Dimitrios Gounopoulos",
+        "Panagiotis Koutroumpis",
+        "Yu Zhang"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jcorpfin.2026.103129",
+      "doi": "10.1016/j.jcorpfin.2026.103129",
+      "aliases": [
+        "doi:10.1016/j.jcorpfin.2026.103129"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jcf",
+          "name": "Journal of Corporate Finance",
+          "url": "https://doi.org/10.1016/j.jcorpfin.2026.103129"
+        }
+      ],
+      "id": "p_ca7c34b3a7872c",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "jcf"
+        }
+      ]
+    },
+    {
+      "title": "Credit without collateral: Firm size and debt structure",
+      "authors": [
+        "Beatriz González",
+        "Andrea Sy"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jcorpfin.2026.103118",
+      "doi": "10.1016/j.jcorpfin.2026.103118",
+      "aliases": [
+        "doi:10.1016/j.jcorpfin.2026.103118"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jcf",
+          "name": "Journal of Corporate Finance",
+          "url": "https://doi.org/10.1016/j.jcorpfin.2026.103118"
+        }
+      ],
+      "id": "p_e8c7cd715572a0",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "jcf"
+        }
+      ]
+    },
+    {
+      "title": "Falling domes",
+      "authors": [
+        "Ge Zhu"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103987",
+      "doi": "10.1016/j.jdeveco.2026.103987",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103987"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103987"
+        }
+      ],
+      "id": "p_9f02e768969cdc",
+      "discovered_at": "2026-12-15",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-15",
+          "source_id": "jde"
+        }
+      ]
+    },
     {
       "title": "DP22281 Time Pressure and Heterogeneous Coordination in the Stag Hunt Game",
       "authors": [
