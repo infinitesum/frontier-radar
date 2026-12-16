@@ -1,8 +1,256 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-15T20:25:47+00:00",
+  "updated_at": "2026-12-16T12:32:29+00:00",
   "papers": [
+    {
+      "title": "DP22295 Immigrant care workers and women's response to an increase in retirement age",
+      "authors": [
+        "Bianca Balsimelli Ghelli, Giovanni Peri, Michele Raitano"
+      ],
+      "abstract": "We study whether the local supply of immigrant care workers shapes how pension reforms affect women’s labor supply near retirement age. Italy’s 2011 Monti-Fornero reform unexpectedly raised the retirement age for cohorts close to eligibility, suddenly pushing them to extend their working lives. Using linked survey-administrative labor market histories for 2008–2015, we exploit this shock together with pre-reform provincial variation in the presence of immigrants specialized in domestic and care services in a heterogeneous difference-in-differences design. As expected, the reform sharply reduce",
+      "source_url": "https://cepr.org/publications/dp22295",
+      "doi": "",
+      "aliases": [
+        "cepr:22295"
+      ],
+      "first_public_date": "2026-12-16",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22295"
+        }
+      ],
+      "id": "p_e680c33a239568",
+      "discovered_at": "2026-12-16",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-16",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22296 Scholars and the Machine - On Automation and Academic Performance",
+      "authors": [
+        "Alessio Garau, Alessio Moro, Marco Nieddu"
+      ],
+      "abstract": "We study how automation affects productivity and rewards within a single high-skilled occupation: research economists. We use the arrival of DYNARE, a software package that automated the numerical solution of DSGE models, as a shock to research production. A heterogeneous-agent model predicts that automating a technical task induces entry and congestion, hurting non-adopting incumbents. Exploiting differential exposure across fields, we find that DYNARE raised output by 34%, almost entirely outside top-25 journals and without improving impact, with an inflow of new authors. The most exposed in",
+      "source_url": "https://cepr.org/publications/dp22296",
+      "doi": "",
+      "aliases": [
+        "cepr:22296"
+      ],
+      "first_public_date": "2026-12-16",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22296"
+        }
+      ],
+      "id": "p_085454e077c6c2",
+      "discovered_at": "2026-12-16",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-16",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22294 Child Equity Funds: A Path to Higher Stock Market Participation?",
+      "authors": [
+        "Luigi Guiso, Tullio Jappelli, Claudio Michelacci"
+      ],
+      "abstract": "In a randomized survey experiment, we offer a representative sample of Italian households a tax-exempt, diversified European equity fund opened in a child’s name, with contributions invested until retirement. Demand is strong even among those who do not participate in the stock market: more than a quarter of non-stockholders would open the fund for their children or grandchildren. Take-up rises most when respondents learn how much the fund would be worth today had it been opened at their birth. Government guarantees and public co-contributions also raise take-up, with larger effects among non-",
+      "source_url": "https://cepr.org/publications/dp22294",
+      "doi": "",
+      "aliases": [
+        "cepr:22294"
+      ],
+      "first_public_date": "2026-12-15",
+      "stage": "working-paper",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22294"
+        }
+      ],
+      "id": "p_d187e453e04b46",
+      "discovered_at": "2026-12-16",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-16",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "High-Skill Immigration, Offshore R&D, and Firm Dynamics",
+      "authors": [
+        "Jingting Fan",
+        "Eunhee Lee",
+        "Valerie Smeets"
+      ],
+      "abstract": "Abstract We study firms’ decision to use foreign R&D inputs—immigrant researchers and imported R&D services—and their impact on firm performance and aggregate productivity. Using Danish administrative data, we document that firms employing immigrant researchers are substantially more likely to source R&D services from abroad, and that both foreign inputs enhance R&D efficiency and firm performance. We develop and estimate a model of firm dynamics that rationalizes these patterns and highlights two complementarities. First, immigrant researchers lower the cost of sourcing R&D services from abro",
+      "source_url": "https://doi.org/10.1093/restud/rdag138",
+      "doi": "10.1093/restud/rdag138",
+      "aliases": [
+        "doi:10.1093/restud/rdag138"
+      ],
+      "first_public_date": "2026-12-15",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "restud",
+          "name": "The Review of Economic Studies",
+          "url": "https://doi.org/10.1093/restud/rdag138"
+        }
+      ],
+      "id": "p_a4521053d31a67",
+      "discovered_at": "2026-12-16",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-16",
+          "source_id": "restud"
+        }
+      ]
+    },
+    {
+      "title": "Finance, technology and labor markets: institutions, structural change and economic development",
+      "authors": [
+        "Shrabani Saha",
+        "Kaushik Basu",
+        "Kunal Sen",
+        "Sushanta Mallick",
+        "Siddhartha Bandyopadhyay"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103990",
+      "doi": "10.1016/j.jdeveco.2026.103990",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103990"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103990"
+        }
+      ],
+      "id": "p_6f1bd4e3f1b588",
+      "discovered_at": "2026-12-16",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-16",
+          "source_id": "jde"
+        }
+      ]
+    },
+    {
+      "title": "Recent Referees",
+      "authors": [],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1086/745351",
+      "doi": "10.1086/745351",
+      "aliases": [
+        "doi:10.1086/745351"
+      ],
+      "first_public_date": "2026-11-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jpe",
+          "name": "Journal of Political Economy",
+          "url": "https://doi.org/10.1086/745351"
+        }
+      ],
+      "id": "p_02e47496816642",
+      "discovered_at": "2026-12-16",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-16",
+          "source_id": "jpe"
+        }
+      ]
+    },
+    {
+      "title": "Front Matter",
+      "authors": [],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1086/745350",
+      "doi": "10.1086/745350",
+      "aliases": [
+        "doi:10.1086/745350"
+      ],
+      "first_public_date": "2026-11-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jpe",
+          "name": "Journal of Political Economy",
+          "url": "https://doi.org/10.1086/745350"
+        }
+      ],
+      "id": "p_2506ad527a8e96",
+      "discovered_at": "2026-12-16",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-16",
+          "source_id": "jpe"
+        }
+      ]
+    },
+    {
+      "title": "JPE Turnaround Times",
+      "authors": [],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1086/745051",
+      "doi": "10.1086/745051",
+      "aliases": [
+        "doi:10.1086/745051"
+      ],
+      "first_public_date": "2026-11-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jpe",
+          "name": "Journal of Political Economy",
+          "url": "https://doi.org/10.1086/745051"
+        }
+      ],
+      "id": "p_7e600ae4f4f2f0",
+      "discovered_at": "2026-12-16",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-16",
+          "source_id": "jpe"
+        }
+      ]
+    },
     {
       "title": "Monetary policy transmission through cross-selling banks",
       "authors": [
