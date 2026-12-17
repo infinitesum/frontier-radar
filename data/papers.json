@@ -1,8 +1,1385 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-16T12:32:29+00:00",
+  "updated_at": "2026-12-17T07:22:53+00:00",
   "papers": [
+    {
+      "title": "What Do Questions Reveal? The Detection, Recognition, and Implications of Topic-Specific Expertise in Capital Markets",
+      "authors": [
+        "Ling Cen",
+        "Yanru Han",
+        "Jarrad Harford"
+      ],
+      "abstract": "Abstract We provide a generalizable methodology to identify analysts’ topic-specific expertise based on their past earnings conference call questions. When their topic-specific expertise aligns with the content of new information, such expertise leads to more accurate forecasts, more influential stock recommendations, and better career prospects. While analyst expertise diversity improves the ability of prices to reflect future earnings, it discourages buy-side information production and weakens managerial learning from prices.",
+      "source_url": "https://doi.org/10.1093/rfs/hhag105",
+      "doi": "10.1093/rfs/hhag105",
+      "aliases": [
+        "doi:10.1093/rfs/hhag105"
+      ],
+      "first_public_date": "2026-12-16",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "rfs",
+          "name": "The Review of Financial Studies",
+          "url": "https://doi.org/10.1093/rfs/hhag105"
+        }
+      ],
+      "id": "p_a201dcd2734034",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "rfs"
+        }
+      ]
+    },
+    {
+      "title": "Pocketbook Politics: The Impact of Wealth on Political Preferences and Participation",
+      "authors": [
+        "Anton Brännlund",
+        "David Cesarini",
+        "Karl-Oskar Lindgren",
+        "Erik Lindqvist",
+        "Sven Oskarsson",
+        "Robert Östling"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1086/745386",
+      "doi": "10.1086/745386",
+      "aliases": [
+        "doi:10.1086/745386"
+      ],
+      "first_public_date": "2026-12-16",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jpe",
+          "name": "Journal of Political Economy",
+          "url": "https://doi.org/10.1086/745386"
+        }
+      ],
+      "id": "p_b01f4b66684835",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "jpe"
+        }
+      ]
+    },
+    {
+      "title": "Breaking the Spiral of Silence",
+      "authors": [
+        "Yuen Ho",
+        "Yihong Huang"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1086/745388",
+      "doi": "10.1086/745388",
+      "aliases": [
+        "doi:10.1086/745388"
+      ],
+      "first_public_date": "2026-12-16",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jpe",
+          "name": "Journal of Political Economy",
+          "url": "https://doi.org/10.1086/745388"
+        }
+      ],
+      "id": "p_7e5051ab8f186d",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "jpe"
+        }
+      ]
+    },
+    {
+      "title": "College Application Mistakes and the Design of Information Policies at Scale",
+      "authors": [
+        "Tomas Larroucau",
+        "Ignacio Rios",
+        "Anaïs Fabre",
+        "Christopher Neilson"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1086/745387",
+      "doi": "10.1086/745387",
+      "aliases": [
+        "doi:10.1086/745387"
+      ],
+      "first_public_date": "2026-12-16",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jpe",
+          "name": "Journal of Political Economy",
+          "url": "https://doi.org/10.1086/745387"
+        }
+      ],
+      "id": "p_1a3b58c89b3067",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "jpe"
+        }
+      ]
+    },
+    {
+      "title": "Learning from Viral Information",
+      "authors": [
+        "Krishna Dasaratha",
+        "Kevin He"
+      ],
+      "abstract": "Abstract Motivated by social media, we study an equilibrium model of agents interacting with and learning from each other’s signals. Rational agents arrive sequentially, observe a signal (corresponding to a news story) and a sample of predecessors’ signals (corresponding to a news feed), and decide which of these signals to endorse. The observed sample is jointly determined by predecessors’ endorsement behavior and a sampling rule (capturing a platform algorithm). We focus on how often the sampling rule selects more viral (i.e., widely endorsed) signals. Showing agents viral signals can increa",
+      "source_url": "https://doi.org/10.1093/restud/rdag141",
+      "doi": "10.1093/restud/rdag141",
+      "aliases": [
+        "doi:10.1093/restud/rdag141"
+      ],
+      "first_public_date": "2026-12-16",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "restud",
+          "name": "The Review of Economic Studies",
+          "url": "https://doi.org/10.1093/restud/rdag141"
+        }
+      ],
+      "id": "p_1fce513e164db2",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "restud"
+        }
+      ]
+    },
+    {
+      "title": "Managerial Blame and Defensive Adherence: How Organizations Create Artificial Intelligence Overreliance",
+      "authors": [
+        "Hossein Nikpayam",
+        "Mirko Kremer",
+        "Francis de Véricourt"
+      ],
+      "abstract": "We empirically test a theory of artificial intelligence (AI) overreliance/underreliance in a delegated and AI-assisted decision-making environment that endogenizes institutional incentives for decision makers (DMs) to rely on algorithmic recommendations; because algorithms produce case-specific and auditable reference points for managerial judgments of decisions and outcomes, they provide the conditions for managers to blame DMs for algorithm overrides and DMs to exercise their discretion (to override algorithms) defensively. We develop a model that captures these dynamics and provide empirica",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.07861",
+      "doi": "10.1287/mnsc.2024.07861",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.07861"
+      ],
+      "first_public_date": "2026-12-16",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.07861"
+        }
+      ],
+      "id": "p_a34a44fed88005",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "How Do Group Size and Group Relative Performance Information Affect Honesty in Managerial Reporting?",
+      "authors": [
+        "Lori Shefchik Bhaskar",
+        "Timothy R. Mallon",
+        "Geoffrey B. Sprinkle",
+        "Dan Way"
+      ],
+      "abstract": "The revelation of private information is an important agency friction in firms, and prior research finds that managers’ honesty is greater when they are grouped for reporting and profit-sharing purposes. Using a laboratory experiment, we examine how two important group-level control choices, group size and group relative performance information (RPI), influence managerial honesty. We find that honesty is significantly lower in larger groups than in smaller groups and that the effect of RPI on honesty depends on group size. Whereas RPI mitigates decreases in honesty over time in smaller groups,",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.00523",
+      "doi": "10.1287/mnsc.2025.00523",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.00523"
+      ],
+      "first_public_date": "2026-12-16",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.00523"
+        }
+      ],
+      "id": "p_1a770a4e16d7f1",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "FX Hedging, Currency Choice, and Dollar Dominance",
+      "authors": [
+        "Martina Fraschini",
+        "Thibaut Piquard",
+        "Tammaro Terracciano"
+      ],
+      "abstract": "Exporters pricing their goods in a foreign currency are exposed to foreign exchange (FX) risk, but they can hedge it by underwriting FX derivative contracts. This paper provides firm-level evidence on how the cost of FX hedging affects exporters’ currency choice. We formalize this channel in a model in which a firm jointly chooses its invoicing currency and its optimal hedging ratio, predicting that cheaper hedging makes foreign currency pricing more attractive. Consistent with our model, we empirically find that hedging firms price their exports more in foreign currency (especially in U.S. do",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.00285",
+      "doi": "10.1287/mnsc.2025.00285",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.00285"
+      ],
+      "first_public_date": "2026-12-16",
+      "stage": "journal",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.00285"
+        }
+      ],
+      "id": "p_3c27c2ef1270f4",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "The Center of the World Economy: Past, Present, and Future -- by Jeffrey D. Sachs",
+      "authors": [],
+      "abstract": "Where is the center of the world economy, and how has it moved? This paper computes the geographic centers of world output, population and land on the sphere, distinguishing the center of mass, the Fréchet mean and the geodesic median, and adds a transport-cost center, the Weber point on a land–sea network with ports, chokepoints and Arctic ice. In 2026, on gridded purchasing-power-parity output, the geodesic median lies on the Russia–Kazakhstan border between Troitsk and Kostanay (about 54°N, 63°E). It is a broad plateau rather than a point, and the Fréchet mean departs from it only as an art",
+      "source_url": "https://www.nber.org/papers/w36105#fromrss",
+      "doi": "10.3386/w36105",
+      "aliases": [
+        "doi:10.3386/w36105",
+        "nber:w36105"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36105#fromrss"
+        }
+      ],
+      "id": "p_2a02014a54e39c",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Optimal Dose Stretching Under Vaccine Supply Constraints -- by Michael Kremer, Christopher M. Snyder, Witold Więcek",
+      "authors": [],
+      "abstract": "The urgency to quell an epidemic by vaccinating a large population as quickly as possible can lead to shortages, which can be alleviated with fractional doses. Using a tractable model capturing the essence of more complex epidemiological studies, we show how the optimal dose varies with the scarcity of supplies, shape of the dose-response function, and extent of side effects and other vaccination costs. Quantitative results from a dynamic epidemiological model, allowing mortality and disease transmission to vary by age, calibrated to Covid-19 parameters, suggests fractional dosing can reduce m",
+      "source_url": "https://www.nber.org/papers/w36111#fromrss",
+      "doi": "10.3386/w36111",
+      "aliases": [
+        "doi:10.3386/w36111",
+        "nber:w36111"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36111#fromrss"
+        }
+      ],
+      "id": "p_37f7461370474e",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "The [Christmas]times They Are A-Changin’ -- by Michał Myck, Daniel S. Hamermesh",
+      "authors": [],
+      "abstract": "We examine time use around Christmas using data from Poland (2003, 2023) and the U.S. (2003-07, 2021-25), the only countries whose data make this research possible. In both professedly religious countries little time was spent recently in religious activities during Christmas Week, 16 minutes/day in Poland, 8 in the U.S. This has not changed relative to a comparison week in the U.S., and it is low even on Christmas Day. Poland shows a sharp drop in religious activities, including at Christmastime. The biggest change in both countries is in TV-watching, which decreased in Poland, increased in t",
+      "source_url": "https://www.nber.org/papers/w36112#fromrss",
+      "doi": "10.3386/w36112",
+      "aliases": [
+        "doi:10.3386/w36112",
+        "nber:w36112"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36112#fromrss"
+        }
+      ],
+      "id": "p_6af04f808197e9",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Early Childhood Programs Change Test Scores but Do They Change Brain Activity? -- by Karen J. Ye, Anya Samek, Keith Yoder, Jean Decety, Ali Hortaçsu, John A. List",
+      "authors": [],
+      "abstract": "Early childhood programs impact test scores, but do they also affect brain activity, and how do these neural changes impact future skills? To study these questions, we use a field experiment that randomized children to preschool or to a control group for one year. Following the intervention, we simultaneously collected data on children’s neural activity during academic and executive functioning tasks using electroencephalography (EEG). Compared to children in the control group, children assigned to preschool had greater brain activity related to executive functioning. Further, this activity wa",
+      "source_url": "https://www.nber.org/papers/w36113#fromrss",
+      "doi": "10.3386/w36113",
+      "aliases": [
+        "doi:10.3386/w36113",
+        "nber:w36113"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36113#fromrss"
+        }
+      ],
+      "id": "p_bc1a84908d89ee",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "How Do Venture Capitalists Make Decisions? Ten Years Later -- by Paul Gompers, Will Gornall, Steven N. Kaplan, Ilya A. Strebulaev",
+      "authors": [],
+      "abstract": "We survey 1,234 institutional venture capitalists (VCs) at 1,076 firms in 2026 and compare their answers to those of the 885 institutional VCs at 681 firms we surveyed in 2016. Using the framework in Kaplan and Strömberg (2001), we examine how VCs’ practices in pre-investment screening, structuring investments, and post-investment monitoring and advising have changed. Of the 61 comparable outcomes examined across the two surveys, 30 changed significantly, with some VC practices changing substantially since 2016. VCs close deals faster, perform less due diligence, target smaller ownership stake",
+      "source_url": "https://www.nber.org/papers/w36114#fromrss",
+      "doi": "10.3386/w36114",
+      "aliases": [
+        "doi:10.3386/w36114",
+        "nber:w36114"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36114#fromrss"
+        }
+      ],
+      "id": "p_586227ee2a5c04",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Public Paid Leave and Private Benefits: Evidence on Crowd-Out and Welfare -- by Johanna Catherine Maclean, Stefan Pichler, Nicolas R. Ziebarth",
+      "authors": [],
+      "abstract": "The United States is one of the few high-income countries without a national paid leave program. Since 2017, ten U.S. states and the District of Columbia have enacted paid family and medical leave (PFML) programs, financed through payroll taxes. Do firms adjust their fringe benefits when such social insurance is introduced? We use restricted-use, representative firm-job-level data from the National Compensation Survey for 2009-2023 and estimate staggered difference-in-differences models that exploit the start of PFML benefits in D.C., Washington, Massachusetts, and Connecticut between 2020 and",
+      "source_url": "https://www.nber.org/papers/w36115#fromrss",
+      "doi": "10.3386/w36115",
+      "aliases": [
+        "doi:10.3386/w36115",
+        "nber:w36115"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36115#fromrss"
+        }
+      ],
+      "id": "p_ea76a387e647f4",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Human Capital Circulation among Israelis: Evidence from LinkedIn -- by Itai Ater, Paul Gompers, Zak Hirsch, Jonah Weiniger",
+      "authors": [],
+      "abstract": "As skilled emigration from Israel rises, we examine how Israelis’ attachments to Israel changed from 2015 to 2024. Using LinkedIn employment and education histories for about 1.16 million Israeli-classified profiles, we track new work and study starts in Israel and abroad. Among Israelis active abroad, the annual share beginning new work or study in Israel fell from 5.2% in 2022 to 2.5% in 2024, even as this population grew. The same decline is also evident among high-tech workers, STEM graduates, and IDF Unit 8200 alumni. New starts abroad fell less sharply, increasing the net outflow of acti",
+      "source_url": "https://www.nber.org/papers/w36116#fromrss",
+      "doi": "10.3386/w36116",
+      "aliases": [
+        "doi:10.3386/w36116",
+        "nber:w36116"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36116#fromrss"
+        }
+      ],
+      "id": "p_51dfedf03a9451",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Rare Earth Supply Chains: Predatory Pricing for Strategic Dominance -- by Jaedo Choi, Nitya Pandalai-Nayar, Hiroshi Toma",
+      "authors": [],
+      "abstract": "Rare earth elements are critical inputs for high-technology industries, yet their global supply chain, particularly in the refining stage, is dominated by China. We develop a quantitative multi-country general equilibrium model with three vertically linked sectors (mining, refining, and advanced manufacturing). In this model, an incumbent refining firm deters entry through strategic overproduction, which endogenously determines the market structure of the refining sector. Using confidential US microdata and an instrument based on China's 2011 export restriction, we estimate the demand elastici",
+      "source_url": "https://www.nber.org/papers/w36117#fromrss",
+      "doi": "10.3386/w36117",
+      "aliases": [
+        "doi:10.3386/w36117",
+        "nber:w36117"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36117#fromrss"
+        }
+      ],
+      "id": "p_46af669d973f62",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Coworkers and Careers: Workplace Skill Composition and the Upward Mobility of Non-College Workers -- by Francis M. Dillon, Edward L. Glaeser, William R. Kerr",
+      "authors": [],
+      "abstract": "Does workplace skill composition shape the careers of non-college workers? Using LEHD data, we show that greater exposure to college-educated coworkers predicts substantially higher long-run earnings, even within firms. Event studies around large worker movements show that earnings differences emerge gradually following changes in coworker composition. These gains also appear to persist when workers subsequently change employers. Linking workers to occupations observed in the Census and ACS, we further find that workplace task exposure predicts the task content of later occupations. Together, ",
+      "source_url": "https://www.nber.org/papers/w36118#fromrss",
+      "doi": "10.3386/w36118",
+      "aliases": [
+        "doi:10.3386/w36118",
+        "nber:w36118"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36118#fromrss"
+        }
+      ],
+      "id": "p_585046ab1d3d5d",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Structural Transformation of Land and the Carbon Balance -- by Nicolas Coeurdacier, Cécile Gaubert, Emeric Henry",
+      "authors": [],
+      "abstract": "Structural transformation reallocates not only labor but also land, across agriculture, cities, and forests. This reshapes the carbon balance of the economy. We develop a quantitative spatial model in which agriculture, cities, and forestry compete for land, and calibrate it to newly assembled data for France covering 1950–2020 and approximately 1,500 regions. In the model, higher agricultural productivity raises a location's farmland in the cross-section, but lowers it economy-wide once prices adjust. As agricultural productivity increases in the aggregate, land leaves farming, forests expand",
+      "source_url": "https://www.nber.org/papers/w36119#fromrss",
+      "doi": "10.3386/w36119",
+      "aliases": [
+        "doi:10.3386/w36119",
+        "nber:w36119"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36119#fromrss"
+        }
+      ],
+      "id": "p_898e08c81d3cf3",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "The What and How of Measuring Digital Platform Work -- by Anne Polivka",
+      "authors": [],
+      "abstract": "The rapid expansion of digital technologies and online platforms has transformed labor markets, creating new forms of digitally mediated work commonly described as digital platform employment (DPE). Despite growing scholarly, policy, and public interest in platform work, there remains no widely accepted definition of what constitutes a digital platform worker. As a result, estimates of the size and characteristics of the platform workforce vary substantially across studies, institutions, and countries, limiting comparability and complicating efforts to assess its economic significance and info",
+      "source_url": "https://www.nber.org/papers/w36120#fromrss",
+      "doi": "10.3386/w36120",
+      "aliases": [
+        "doi:10.3386/w36120",
+        "nber:w36120"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36120#fromrss"
+        }
+      ],
+      "id": "p_de19b01b5d1f3c",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Beyond Beliefs: Experimental Evidence on Follow-Through Frictions at School Transitions -- by Carla Coccia, Eric V. Edmonds, Martina Jakob, Mauricio Romero",
+      "authors": [],
+      "abstract": "Why do households underinvest in education despite high returns? We study barriers to acting on schooling plans in a randomized trial across 231 schools in rural Guatemala. We contrast an information-only intervention with a mentoring intervention that combines the same information with individualized counseling and socioemotional training. In the control group, 65 percent of students planned to enter lower secondary school, and 34 percent of planners did not enroll. Information had no detectable effect. Mentoring increased enrollment by 7.6 percentage points relative to information. The estim",
+      "source_url": "https://www.nber.org/papers/w36121#fromrss",
+      "doi": "10.3386/w36121",
+      "aliases": [
+        "doi:10.3386/w36121",
+        "nber:w36121"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36121#fromrss"
+        }
+      ],
+      "id": "p_1ff582e8bf4523",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Aggregating the Effect of Bank Credit Supply Shocks on Firms -- by Juan Herreño",
+      "authors": [],
+      "abstract": "A body of compelling evidence shows that reductions in bank credit supply to corporate customers lead to declines in employment and credit at affected firms. I characterize the aggregate implications of these cross-sectional effects. I aggregate these effects using a model that connects firm-level, regional, and aggregate responses. The model explicitly incorporates the key general equilibrium effects that cross-sectional regressions difference out. Cross-sectional employment and credit elasticities are informative but insufficient to identify aggregate effects of credit supply shocks. Regiona",
+      "source_url": "https://www.nber.org/papers/w36122#fromrss",
+      "doi": "10.3386/w36122",
+      "aliases": [
+        "doi:10.3386/w36122",
+        "nber:w36122"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36122#fromrss"
+        }
+      ],
+      "id": "p_3f79a56256a5c6",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "In Heels and Backwards: The Economic Cost of Women Doing More for Less -- by David Autor, Simen Markussen, Martin Nybom, Pascual Restrepo, Knut Røed, Anna M. Salomons",
+      "authors": [],
+      "abstract": "Canonical models of gender misallocation predict women will be positively selected in occupations where barriers are high but negatively selected where barriers are low. Instead, Norwegian and Swedish data on cognitive ability, measured from male relatives' military conscription tests, show that women in 1970 were cognitively overqualified across most jobs, exceeding men in the same occupations by $0.21σ in Norway and $0.18σ in Sweden, a gap that had vanished by 2020. We argue this overqualification reflects gender barriers that were highest in the most cognitively demanding occupations, creat",
+      "source_url": "https://www.nber.org/papers/w36123#fromrss",
+      "doi": "10.3386/w36123",
+      "aliases": [
+        "doi:10.3386/w36123",
+        "nber:w36123"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36123#fromrss"
+        }
+      ],
+      "id": "p_7f8afc546fe248",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Gender Views: A Mission Impossible for Women and a Restricted Path for Men -- by Joshua T. Dean, Christine L. Exley, David Klinowski, Muriel Niederle, Heather Sarsons",
+      "authors": [],
+      "abstract": "We introduce a framework for measuring beliefs about how society views women and men who engage in several career-advancing behaviors, such as being confident, competitive, or a leader, negotiating, and self-promoting. For each behavior, we elicit whether people expect a woman and a man to be praised and to be criticized. Women face two mission impossible results: compared with men, fewer people expect them to be praised (66 versus 91 percent) and more expect them to be criticized (61 versus 21 percent). To measure societal incentives, we also elicit beliefs about the counterfactual: women and",
+      "source_url": "https://www.nber.org/papers/w36124#fromrss",
+      "doi": "10.3386/w36124",
+      "aliases": [
+        "doi:10.3386/w36124",
+        "nber:w36124"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36124#fromrss"
+        }
+      ],
+      "id": "p_8c47627c43052f",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Cross-asset Risk Allocation of Dealer Banks -- by Falk Bräuning, Wenxin Du, Hillary Stein",
+      "authors": [],
+      "abstract": "We study the interrelation between trading desk risk limits and asset market dynam- ics across multiple asset classes. We first show that desk limits respond endogenously to risk-adjusted intermediation income. We then document significant spillovers between the limits of different asset classes, using a causal identification scheme that hinges on exogenous desk closures and associated loss in intermediation capacity. In response to idiosyncratic desk closures, remaining desks in a given asset market experience higher trading margins, and banks increase trading limits in these assets, but the ",
+      "source_url": "https://www.nber.org/papers/w36125#fromrss",
+      "doi": "10.3386/w36125",
+      "aliases": [
+        "doi:10.3386/w36125",
+        "nber:w36125"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36125#fromrss"
+        }
+      ],
+      "id": "p_a312d41fae5d2b",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Geographic Funding Risk and Market Power in Deposit Markets -- by Juan Martin Morelli, Matias Moretti, Venky Venkateswaran",
+      "authors": [],
+      "abstract": "We develop a spatial model to study how banks’ geographic footprints shape deposit pricing. In the model, deposit spreads reflect both markups and risk premia from undiversified geographic funding risk. We discipline the model with rich micro data and find sizable risk premia, especially in small counties, where banks are less diversified. Evidence from past mergers shows that the estimated responses of spreads to risk premia and markups line up well with the model’s predictions. Changes in banks’ geographic footprints since the 1990s have reduced risk premia, mostly in small counties, while m",
+      "source_url": "https://www.nber.org/papers/w36126#fromrss",
+      "doi": "10.3386/w36126",
+      "aliases": [
+        "doi:10.3386/w36126",
+        "nber:w36126"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36126#fromrss"
+        }
+      ],
+      "id": "p_e2d2aee7471def",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "The Shape of Beliefs: Forecast Skewness and Treasury Bonds -- by Adem Atmaz, Michael D. Bauer, Andrea M. Buffa, Mikhail Chernov",
+      "authors": [],
+      "abstract": "We study how asymmetry in the cross-section of investor beliefs affects Treasury prices and risk premia. Survey forecasts reveal substantial variation in skewness, largely independent of consensus and disagreement. We develop a dynamic equilibrium model in which the mean, variance, and skewness of expected consumption growth are distinct state variables. In equilibrium, belief skewness translates into skewness of interest-rate forecasts and captures information distinct from the time-series skewness of interest rates. The model predicts that higher cross-sectional skewness lowers short rates a",
+      "source_url": "https://www.nber.org/papers/w36127#fromrss",
+      "doi": "10.3386/w36127",
+      "aliases": [
+        "doi:10.3386/w36127",
+        "nber:w36127"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36127#fromrss"
+        }
+      ],
+      "id": "p_5fc2dcbfa185c0",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "The Effects of Exposure to Waterborne Lead on AFQT Scores -- by Joseph P. Ferrie, Bhashkar Mazumder, Karl Schulze",
+      "authors": [],
+      "abstract": "Lead pipes are much more likely to contaminate drinking water at both very high (low acidity) and very low (high acidity) levels of pH. We exploit differences in water chemistry across cities with historical lead piping to identify the causal effects of waterborne lead exposure on cognitive ability. Combining historical piping and pH measurement data with the AFQT scores of the universe of applicants to the US military from 1976 to 1991, we find that childhood exposure to lead pipes in cities with extreme pH levels lowers AFQT scores by at least 1.3 percentiles. By contrast, differences in wat",
+      "source_url": "https://www.nber.org/papers/w36128#fromrss",
+      "doi": "10.3386/w36128",
+      "aliases": [
+        "doi:10.3386/w36128",
+        "nber:w36128"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36128#fromrss"
+        }
+      ],
+      "id": "p_90f3b293036f84",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement -- by Ryan E. Kessler, Dmitry Taubinsky",
+      "authors": [],
+      "abstract": "Evaluating product changes using A/B tests, conjoint analyses, and quasi-experiments is time consuming, expensive, and often still leaves a meaningful margin for error. We develop a statistical framework for using auxiliary forecasts, such as those produced by agentic AI, to augment these empirical analyses. We characterize the optimal use of the forecasts, both in isolation and in combination with empirical estimates. To compare the value of different forecasting methodologies, we introduce forecast information as the fraction of the variation in the forecasts attributable to the underlying t",
+      "source_url": "https://www.nber.org/papers/w36129#fromrss",
+      "doi": "10.3386/w36129",
+      "aliases": [
+        "doi:10.3386/w36129",
+        "nber:w36129"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36129#fromrss"
+        }
+      ],
+      "id": "p_dd48979f9c229a",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Majority Voting with Multidimensional Single-Crossing Preferences -- by Joshua S. Gans",
+      "authors": [],
+      "abstract": "With one characteristic, single-crossing preferences make the median voter decisive. With several, majorities can cycle even with single-crossing in each. A supermajority protects a type’s ideal policy exactly when the voters weakly below that type in every characteristic, and those weakly above, can each block a challenge. In two dimensions, a supermajority guarantees a stable policy exactly when it protects some type, not necessarily the median. Under independence, the supermajority that guarantees stability on every finite menu also guarantees a stable policy that rises with the electorate.",
+      "source_url": "https://www.nber.org/papers/w36130#fromrss",
+      "doi": "10.3386/w36130",
+      "aliases": [
+        "doi:10.3386/w36130",
+        "nber:w36130"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36130#fromrss"
+        }
+      ],
+      "id": "p_37bc1d8b7dedf3",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Mixed-Frequency Considerations for Functional VARs -- by Stephanie Ettmeier, Chi Hyun Kim, Frank Schorfheide",
+      "authors": [],
+      "abstract": "We extend the functional vector autoregression (fVAR), which models cross-sectional densities jointly with macroeconomic aggregates, to a mixed-frequency setting via state-space methods and distinguish two sources of information loss: low-frequency sampling of the cross-section, and observation of yearly averages in place of period-level outcomes. Using an analytical decomposition, simulation experiments, and German administrative earnings data (SIAB), we show that low-frequency sampling introduces only minor distortions under sufficient shrinkage, whereas temporal aggregation can distort esti",
+      "source_url": "https://www.nber.org/papers/w36131#fromrss",
+      "doi": "10.3386/w36131",
+      "aliases": [
+        "doi:10.3386/w36131",
+        "nber:w36131"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "macro",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36131#fromrss"
+        }
+      ],
+      "id": "p_d710e2f17588bb",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Working from Home: Heterogeneous Gains and the Role of Managers -- by Alessandra Fenizia, Tom Kirchmaier",
+      "authors": [],
+      "abstract": "Evidence on how working from home (WFH) affects productivity is strikingly mixed. Using administrative data from a setting where workers rotate exogenously between home and office and an algorithm assigns tasks, we estimate the average and distributional effects of WFH. WFH reduces absenteeism and, conditional on working, raises productivity by 8%, primarily through reduced distractions. The average masks substantial heterogeneity: 29% of workers are less productive when assigned to WFH. When supervisors match tasks to work locations, productivity gains increase from 8% to 18%. Who works from ",
+      "source_url": "https://www.nber.org/papers/w36132#fromrss",
+      "doi": "10.3386/w36132",
+      "aliases": [
+        "doi:10.3386/w36132",
+        "nber:w36132"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36132#fromrss"
+        }
+      ],
+      "id": "p_1761524451a8e7",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "How the Great Recession Shaped U.S. Fertility Rates -- by Geer Ang, Martha Bailey, Lisa Dettling",
+      "authors": [],
+      "abstract": "This paper investigates how the Great Recession contributed to the decline in U.S. birth rates after 2007. Leveraging variation in the recession’s severity across commuting zones, we find that a deeper recession explains around one-quarter of the decline in U.S. birth rates between 2007 and 2019, almost exclusively through its effects on the fertility rates of Hispanic/Latina women. A mediation analysis suggests the collapse in construction employment as a key mechanism.",
+      "source_url": "https://www.nber.org/papers/w36133#fromrss",
+      "doi": "10.3386/w36133",
+      "aliases": [
+        "doi:10.3386/w36133",
+        "nber:w36133"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36133#fromrss"
+        }
+      ],
+      "id": "p_5268c1ab4c0da2",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Do Recreational Marijuana Laws Ignite Youth Vaping? -- by Joaquin Arellanes, Anthony Chuo, Dhaval M. Dave, Joseph J. Sabia",
+      "authors": [],
+      "abstract": "Recreational marijuana laws (RMLs) legalize marijuana access for adults while adolescents remain prohibited from purchasing the product, raising an important question about how adult-use legalization affects underage consumers and related substance markets. Using 2015–2023 State Youth Risk Behavior Surveillance System data and a generalized difference-in-differences framework, we find no evidence that RMLs increase youth use of electronic nicotine delivery systems (ENDS). Instead, RML adoption is followed by lagged reductions in male nicotine vaping, concentrated in states and periods permitti",
+      "source_url": "https://www.nber.org/papers/w36134#fromrss",
+      "doi": "10.3386/w36134",
+      "aliases": [
+        "doi:10.3386/w36134",
+        "nber:w36134"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36134#fromrss"
+        }
+      ],
+      "id": "p_328a53fbeeadda",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Him Too? Analyzing the Effects of Epstein Connections -- by Marina Gertsberg, Michaela Pagel, Ekaterina Volkova",
+      "authors": [],
+      "abstract": "Who benefits from elite connections? We use the Epstein Files to reconstruct contacts between Jeffrey Epstein and directors of U.S. public companies. Firms with connected directors experience more misconduct incidents. Misconduct rises after a director's first contact, within firms and within directors, especially when emails indicate closer ties. When the connections became public in January 2026, investors penalized firms covered in the news. We find no benefits to firms or professional gains for directors. Instead, directors obtained non-pecuniary benefits such as hospitality, status, and p",
+      "source_url": "https://www.nber.org/papers/w36135#fromrss",
+      "doi": "10.3386/w36135",
+      "aliases": [
+        "doi:10.3386/w36135",
+        "nber:w36135"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36135#fromrss"
+        }
+      ],
+      "id": "p_8ad8aa83971735",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All? -- by Tianyu Fan, Pascual Restrepo",
+      "authors": [],
+      "abstract": "AI can automate some components of a job but not all, leaving workers to decide what to delegate. We develop a theory of partial automation. Who wins depends not on how much of a job is automated but on which components are. Automating core components, where the return to job-specific skill is steepest, brings commoditization, as wages compress and top incumbents lose. Automating peripheral components brings winner-takes-all, as wages disperse and top incumbents gain. Using large language models to measure the coreness and automation exposure of O*NET tasks, we find support for the theory in 1",
+      "source_url": "https://www.nber.org/papers/w36136#fromrss",
+      "doi": "10.3386/w36136",
+      "aliases": [
+        "doi:10.3386/w36136",
+        "nber:w36136"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36136#fromrss"
+        }
+      ],
+      "id": "p_f544a69a7a30c2",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "The Labor Market Costs of Mental Health: Evidence from Depression, Anxiety, and Self-harm -- by Emily Cuddy, Ronja Helénsdotter, Elisa Jácome, Asenat Mantovani",
+      "authors": [],
+      "abstract": "Depression and anxiety are among the leading causes of disability worldwide, yet causal evidence on their labor market consequences is scarce. Using Swedish administrative data linking health, social insurance, and employment records, we estimate the labor market costs of severe depression, anxiety, and self-harm. Leveraging the unpredictability in the timing of acute deterioration, we compare individuals hospitalized for these conditions to individuals hospitalized for the same conditions several years later. Mental health crises reduce employment by 13 percent and earnings by 22 percent over",
+      "source_url": "https://www.nber.org/papers/w36137#fromrss",
+      "doi": "10.3386/w36137",
+      "aliases": [
+        "doi:10.3386/w36137",
+        "nber:w36137"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36137#fromrss"
+        }
+      ],
+      "id": "p_0caf94251e3a9b",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Unconditional Transfers, Food Security, and Newborn Health -- by Pablo Blanchard, Noemí Katzkowicz, Victor Lavy",
+      "authors": [],
+      "abstract": "This paper assesses the impact of an unconditional, restricted-use transfer program implemented in Uruguay on newborn health outcomes. We estimate the effect on birth weight and the incidence of low birth weight among women whose household was enrolled in the program at conception or at birth. For identification, we exploit program assignment based on a discontinuous function of a poverty score. We find that the program increased birth weight by approximately 110 grams and reduced the incidence of low birth weight by around 5 percentage points. We also examine potential mechanisms behind these",
+      "source_url": "https://www.nber.org/papers/w36138#fromrss",
+      "doi": "10.3386/w36138",
+      "aliases": [
+        "doi:10.3386/w36138",
+        "nber:w36138"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36138#fromrss"
+        }
+      ],
+      "id": "p_670128e389d6b4",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Non-Parametric Identification of Demand Using Variation in Product Availability -- by Adam Dearing",
+      "authors": [],
+      "abstract": "Without micro data, non-parametric identification of multi-product demand typically relies on instruments for all prices and quantities. Micro data can eliminate the need for quantity instruments, but existing results require rich variation driven by at least as many observed consumer attributes as products. We show that variation in products' availability to consumers within markets alleviates much of the burden on consumer attributes. Such variation identifies marginal diversion ratios arising from quality changes, enabling far less rich consumer-attribute-driven variation to obviate quantit",
+      "source_url": "https://www.nber.org/papers/w36139#fromrss",
+      "doi": "10.3386/w36139",
+      "aliases": [
+        "doi:10.3386/w36139",
+        "nber:w36139"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36139#fromrss"
+        }
+      ],
+      "id": "p_0b0f7eb433007d",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "The Labor Market Returns to College Grades -- by Kennedy Johnston, Jonathan Meer",
+      "authors": [],
+      "abstract": "How strong is the association between college grades and early-career labor market outcomes? We link course-level grades for graduates of Texas public universities to earnings data and estimate a set of descriptive relationships. Higher GPAs are strongly associated with higher first-year earnings, with a rich set of observable characteristics attenuating the earnings shortfall at low GPA levels, but explaining little of the premium at high levels. The gaps are largest for men and engineering graduates.",
+      "source_url": "https://www.nber.org/papers/w36140#fromrss",
+      "doi": "10.3386/w36140",
+      "aliases": [
+        "doi:10.3386/w36140",
+        "nber:w36140"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36140#fromrss"
+        }
+      ],
+      "id": "p_0a93520775a97f",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "The H-1B Wage Gap and the Bonus Bias -- by George J. Borjas",
+      "authors": [],
+      "abstract": "The salaries of newly hired H-1B workers are about 17 percent lower than the earnings of comparable natives. The estimate compares administrative data on base pay of H-1B workers with survey data on native earnings that typically include bonuses. It has been argued that much of the wage gap may reflect this difference in earnings concepts. This paper quantifies the bonus bias. I estimate the H-1B wage gap using the American Community Survey, the March CPS (ASEC), and the CPS Outgoing Rotation Groups (ORG), where the earnings measure does not explicitly include bonuses. Once well-known problems",
+      "source_url": "https://www.nber.org/papers/w36141#fromrss",
+      "doi": "10.3386/w36141",
+      "aliases": [
+        "doi:10.3386/w36141",
+        "nber:w36141"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36141#fromrss"
+        }
+      ],
+      "id": "p_78a7c207569651",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Coverage Without Capacity? Doula Supply and the Effectiveness of Medicaid Doula Coverage Policies -- by Sara Markowitz",
+      "authors": [],
+      "abstract": "As Medicaid coverage of doula services expands across the United States, a key question is whether the size and accessibility of the doula workforce are sufficient to serve Medicaid beneficiaries and improve maternal and infant health. Using administrative data, this paper examines trends in and the geographic distribution of doulas who obtain National Provider Identifiers and enroll in Medicaid. Linking these data to natality records reveals a substantial mismatch between the locations of doulas and Medicaid births. I then estimate the effects of Medicaid doula coverage policies on doula supp",
+      "source_url": "https://www.nber.org/papers/w36142#fromrss",
+      "doi": "10.3386/w36142",
+      "aliases": [
+        "doi:10.3386/w36142",
+        "nber:w36142"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36142#fromrss"
+        }
+      ],
+      "id": "p_e0613d326591ca",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Finance and the Politics of Corporate Externalities -- by Nadya Malenko",
+      "authors": [],
+      "abstract": "Can financial markets help address corporate externalities when the rules under which firms operate are themselves shaped by politics? Much of the finance literature studies how investors influence corporate externalities through capital allocation and corporate governance, taking these rules as given. However, regulation itself can respond to investors’ actions and citizens’ financial holdings. Differences in whose preferences are represented in corporate and political decision-making can provoke political opposition to investor action, while the global reach of finance can create tensions wi",
+      "source_url": "https://www.nber.org/papers/w36143#fromrss",
+      "doi": "10.3386/w36143",
+      "aliases": [
+        "doi:10.3386/w36143",
+        "nber:w36143"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36143#fromrss"
+        }
+      ],
+      "id": "p_8b9218dc626794",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Occupational Income Scores for the U.S. Full-Count Censuses, 1850-1950: Construction and Validation -- by Joseph P. Ferrie",
+      "authors": [],
+      "abstract": "We build occupational income scores that vary by year and state, and for farmers by county as well, 1850-1950, to be used in conjunction with the IPUMS 100% files from these censuses. The scores cover every individual with an occupation in the U.S. full-count censuses. The paper also repairs gaps in the occupation coding and provides women with their own scores, built on women’s earnings benchmarks rather than a combined figure that mixes in men’s pay. In generating the scores, occupations that had previously been either untranscribed or uncoded were added for nearly 10 million individuals.",
+      "source_url": "https://www.nber.org/papers/w36144#fromrss",
+      "doi": "10.3386/w36144",
+      "aliases": [
+        "doi:10.3386/w36144",
+        "nber:w36144"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36144#fromrss"
+        }
+      ],
+      "id": "p_fa695093d320a0",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Homeownership and the Cost of Living -- by Gabriel Chodorow-Reich, Edward L. Glaeser, Xavier Jaravel, Avi Lipton",
+      "authors": [],
+      "abstract": "How should price indices treat durable goods like housing, which are debt-financed, held for years, and resold? The U.S. Consumer Price Index equates owner costs with rental costs, which is correct if households are always indifferent between owning and renting. The substantial divergence of rents and one-period user cost of owner-occupied housing challenges that assumption. In this paper, we derive price indexes for shelter allowing for heterogeneous preferences and transaction costs, which can rationalize that divergence. Our preferred index first calculates the shift in the value function a",
+      "source_url": "https://www.nber.org/papers/w36145#fromrss",
+      "doi": "10.3386/w36145",
+      "aliases": [
+        "doi:10.3386/w36145",
+        "nber:w36145"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36145#fromrss"
+        }
+      ],
+      "id": "p_de5a75c7d4c1ef",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence -- by Christopher Campos, Eric Chyn, Ryan Lee, John Singleton",
+      "authors": [],
+      "abstract": "Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects on student learning remain uncertain. We provide the first nationwide evidence on the effects of school district adoption of teacher-facing AI platforms on student achievement. Using newly collected procurement records linked to school-level achievement, we estimate impacts relying on variation in adoption timing in a staggered difference-indifferences framework. We find that district adoption increases achievement in both mathematics and English language arts, with gains reaching 0.066 ",
+      "source_url": "https://www.nber.org/papers/w36146#fromrss",
+      "doi": "10.3386/w36146",
+      "aliases": [
+        "doi:10.3386/w36146",
+        "nber:w36146"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36146#fromrss"
+        }
+      ],
+      "id": "p_91146ea61a66e7",
+      "discovered_at": "2026-12-17",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-17",
+          "source_id": "nber"
+        }
+      ]
+    },
     {
       "title": "DP22295 Immigrant care workers and women's response to an increase in retirement age",
       "authors": [
