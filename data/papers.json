@@ -1,8 +1,357 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-17T07:22:53+00:00",
+  "updated_at": "2026-12-18T06:42:15+00:00",
   "papers": [
+    {
+      "title": "Majority voting in sovereign restructurings: The aggregation dilemma",
+      "authors": [
+        "Carlo Galli",
+        "Stéphane Guibaud"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jfineco.2026.104425",
+      "doi": "10.1016/j.jfineco.2026.104425",
+      "aliases": [
+        "doi:10.1016/j.jfineco.2026.104425"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jfe",
+          "name": "Journal of Financial Economics",
+          "url": "https://doi.org/10.1016/j.jfineco.2026.104425"
+        }
+      ],
+      "id": "p_58c55be4ae2469",
+      "discovered_at": "2026-12-18",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-18",
+          "source_id": "jfe"
+        }
+      ]
+    },
+    {
+      "title": "From profits to paperwork: Multinationals and the cost of transfer pricing regulation",
+      "authors": [
+        "Julie Brun Bjørkheim",
+        "Johannes Scheuerer"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jpubeco.2026.105846",
+      "doi": "10.1016/j.jpubeco.2026.105846",
+      "aliases": [
+        "doi:10.1016/j.jpubeco.2026.105846"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "jpub",
+          "name": "Journal of Public Economics",
+          "url": "https://doi.org/10.1016/j.jpubeco.2026.105846"
+        }
+      ],
+      "id": "p_97a6dc4e28be82",
+      "discovered_at": "2026-12-18",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-18",
+          "source_id": "jpub"
+        }
+      ]
+    },
+    {
+      "title": "Tip of the iceberg: How much do tips bunch at reporting thresholds?",
+      "authors": [
+        "Emek Basker",
+        "Lucia Foster",
+        "Martha H. Stinson"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jpubeco.2026.105832",
+      "doi": "10.1016/j.jpubeco.2026.105832",
+      "aliases": [
+        "doi:10.1016/j.jpubeco.2026.105832"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jpub",
+          "name": "Journal of Public Economics",
+          "url": "https://doi.org/10.1016/j.jpubeco.2026.105832"
+        }
+      ],
+      "id": "p_85a839b2d6f293",
+      "discovered_at": "2026-12-18",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-18",
+          "source_id": "jpub"
+        }
+      ]
+    },
+    {
+      "title": "Harnessing the wind: The impact of wind farm development on municipal finances",
+      "authors": [
+        "Claudia Serra-Sala"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jpubeco.2026.105837",
+      "doi": "10.1016/j.jpubeco.2026.105837",
+      "aliases": [
+        "doi:10.1016/j.jpubeco.2026.105837"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jpub",
+          "name": "Journal of Public Economics",
+          "url": "https://doi.org/10.1016/j.jpubeco.2026.105837"
+        }
+      ],
+      "id": "p_4c72f9d06e471a",
+      "discovered_at": "2026-12-18",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-18",
+          "source_id": "jpub"
+        }
+      ]
+    },
+    {
+      "title": "DP22297 Hysterectomies and Labor Institutions in Rural India",
+      "authors": [
+        "Aditi Bhowmick, Lucia Corno, Alexia Delfino, Eliana La Ferrara"
+      ],
+      "abstract": "We study the reproductive health costs of coercive labor institutions in India’s sugarcane industry, where married couples are recruited jointly and tied to employers through debt. A one standard deviation increase in sugarcane cultivation increases women’s likelihood of hysterectomy by 26 percent. Instrumental variable estimates exploiting historical irrigation canals and agroecological suitability corroborate this finding. We document two mechanisms. First, couple-based recruitment incentivizes early marriage and childbearing, increasing gynecological morbidity, and pushes both spouses to re",
+      "source_url": "https://cepr.org/publications/dp22297",
+      "doi": "",
+      "aliases": [
+        "cepr:22297"
+      ],
+      "first_public_date": "2026-12-17",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22297"
+        }
+      ],
+      "id": "p_917b5c25f65651",
+      "discovered_at": "2026-12-18",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-18",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22298 Misaligned by Acquisition: Product-Domain Alignment and Employee Exit after Acquisitions",
+      "authors": [
+        "Johannes Loh, Pooyan Khashabi, Tobias Kretschmer"
+      ],
+      "abstract": "In knowledge-intensive industries, acquisition targets are often selected for their employees’ human capital and the expertise in specific product domains. Yet acquisitions can also trigger employee departure, reducing the very asset the acquirer sought to obtain. We argue that acquisitions may alter the product-domain environment in which target employees apply their expertise, in some cases weakening the alignment between target employees’ prior experience and their new employer’s product-domain portfolio. In these cases, the employer’s resources may become less useful for target employees, ",
+      "source_url": "https://cepr.org/publications/dp22298",
+      "doi": "",
+      "aliases": [
+        "cepr:22298"
+      ],
+      "first_public_date": "2026-12-17",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22298"
+        }
+      ],
+      "id": "p_1008d31207f311",
+      "discovered_at": "2026-12-18",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-18",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Forecasting Realized Volatility from Option Prices: A Structural Approach",
+      "authors": [
+        "Kenichiro Shiraya",
+        "Tomohisa Yamakami",
+        "Akira Yamazaki"
+      ],
+      "abstract": "Abstract We incorporate structural risk preferences into option-implied volatility forecasts to predict S&P 500 realized volatility, demonstrating that constant relative risk preference models consistently outperform the risk-neutral benchmark (VIX). Despite a parsimonious single-parameter specification, these models exhibit predictive power comparable to, and occasionally stronger than, conventional time-series models. Furthermore, they pass the expectation hypothesis test at all but shorter horizons. Cumulant decompositions reveal that this robust performance stems from dynamically correctin",
+      "source_url": "https://doi.org/10.1093/rof/rfag061",
+      "doi": "10.1093/rof/rfag061",
+      "aliases": [
+        "doi:10.1093/rof/rfag061"
+      ],
+      "first_public_date": "2026-12-17",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "rof",
+          "name": "Review of Finance",
+          "url": "https://doi.org/10.1093/rof/rfag061"
+        }
+      ],
+      "id": "p_979fb25d8e2e88",
+      "discovered_at": "2026-12-18",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-18",
+          "source_id": "rof"
+        }
+      ]
+    },
+    {
+      "title": "Jumping to Conclusions: The Myopic Feedback Effect of Credit Score Reminders",
+      "authors": [
+        "Anat Bracha"
+      ],
+      "abstract": "This study experimentally examines the effect of text message reminders on credit scores of low-to-moderate-income individuals in the United States. The results are heterogeneous: Reminders significantly increase credit scores for initially low-score individuals—mainly through reduction of debt—but decrease credit scores for high-score individuals because of more accounts in collection. We explain this result by proposing that reminders create a “myopic feedback” effect; that is, individuals jump to conclusions, interpreting reminders as feedback when there is none. This leads low-score indivi",
+      "source_url": "https://doi.org/10.1287/mnsc.2022.02063",
+      "doi": "10.1287/mnsc.2022.02063",
+      "aliases": [
+        "doi:10.1287/mnsc.2022.02063"
+      ],
+      "first_public_date": "2026-12-17",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2022.02063"
+        }
+      ],
+      "id": "p_a71eb056b2c591",
+      "discovered_at": "2026-12-18",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-18",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Dynamic Resource Allocation with Recovering Rewards Under Nonstationary Arrivals",
+      "authors": [
+        "Mika Sumida"
+      ],
+      "abstract": "In many resource allocation settings, the value derived from resources depends on their usage history, with resources that have sufficient recovery or idle periods between allocations often providing greater utility or reward. This paper studies a resource allocation problem in which resource rewards recover over time following each use. Motivated by settings such as content recommendation, service platforms, and renewable energy management, we consider a dynamic matching problem with nonstationary arrivals, where customer types and matching preferences vary over time. Each arriving customer m",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.08865",
+      "doi": "10.1287/mnsc.2024.08865",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.08865"
+      ],
+      "first_public_date": "2026-12-17",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.08865"
+        }
+      ],
+      "id": "p_544938f6a90024",
+      "discovered_at": "2026-12-18",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-18",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "The hidden costs of tax incentives: compliance frictions and imperfect take-up among small firms",
+      "authors": [
+        "Zhiqi Zhao",
+        "Xinyue Li",
+        "Xiaoyong Dai"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jcorpfin.2026.103130",
+      "doi": "10.1016/j.jcorpfin.2026.103130",
+      "aliases": [
+        "doi:10.1016/j.jcorpfin.2026.103130"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "jcf",
+          "name": "Journal of Corporate Finance",
+          "url": "https://doi.org/10.1016/j.jcorpfin.2026.103130"
+        }
+      ],
+      "id": "p_5a6298122ea908",
+      "discovered_at": "2026-12-18",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-18",
+          "source_id": "jcf"
+        }
+      ]
+    },
+    {
+      "title": "Contract labour and the pass-through of firm productivity shocks to wages: Evidence from India",
+      "authors": [
+        "Lalit Contractor"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103981",
+      "doi": "10.1016/j.jdeveco.2026.103981",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103981"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103981"
+        }
+      ],
+      "id": "p_3220ab787a0ae4",
+      "discovered_at": "2026-12-18",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-18",
+          "source_id": "jde"
+        }
+      ]
+    },
     {
       "title": "What Do Questions Reveal? The Detection, Recognition, and Implications of Topic-Specific Expertise in Capital Markets",
       "authors": [
