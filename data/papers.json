@@ -1,8 +1,234 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-18T06:42:15+00:00",
+  "updated_at": "2026-12-19T06:20:19+00:00",
   "papers": [
+    {
+      "title": "Lost in information: National implementation of global tax agreements",
+      "authors": [
+        "Annette Alstadsæter",
+        "Elisa Casi",
+        "Jakob Miethe",
+        "Barbara Stage"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jpubeco.2026.105845",
+      "doi": "10.1016/j.jpubeco.2026.105845",
+      "aliases": [
+        "doi:10.1016/j.jpubeco.2026.105845"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "jpub",
+          "name": "Journal of Public Economics",
+          "url": "https://doi.org/10.1016/j.jpubeco.2026.105845"
+        }
+      ],
+      "id": "p_e3060d354e98ae",
+      "discovered_at": "2026-12-19",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-19",
+          "source_id": "jpub"
+        }
+      ]
+    },
+    {
+      "title": "DP22302 Search Advertising and the Cold-Start Problem",
+      "authors": [
+        "Maarten Janssen, Thomas Jungbauer, Cole Williams"
+      ],
+      "abstract": "New firms struggle to gain consumer exposure because intermediaries lack information about their products and may favor established alternatives. This paper shows how search advertising addresses this cold-start problem in the digital age. Selling prominent positions through auctions lets entrants signal private information, while online platforms’ vast consumer data allows them to sell prominence for particular audiences. Promising new products gain sales, facilitating the commercialization of innovation, while weak products lose exposure. Relative to optimal experimentation, search advertisi",
+      "source_url": "https://cepr.org/publications/dp22302",
+      "doi": "",
+      "aliases": [
+        "cepr:22302"
+      ],
+      "first_public_date": "2026-12-18",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22302"
+        }
+      ],
+      "id": "p_6a8eae953217b0",
+      "discovered_at": "2026-12-19",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-19",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22299 Unlocking central banks’ vaults: Dollar dominance and the reserves of nations",
+      "authors": [
+        "Serkan Arslanalp, Hiro Ito, Alexandre Lauwers, Arnaud Mehl"
+      ],
+      "abstract": "We revisit the evidence on US dollar dominance in global foreign exchange reserves, drawing on the most comprehensive, up-to-date, and harmonized dataset, covering up to 168 economies and 31 currencies over 2000–25. Our disaggregated data reveal that the aggregate decline in dollar dominance had three distinct phases. Among central banks that diversified, a net majority shifted away from the dollar during the 2000s, then toward the dollar at the expense of the euro during the 2010s, followed by a partial reversal in the 2020s. We introduce a new decomposition that separates diversification pat",
+      "source_url": "https://cepr.org/publications/dp22299",
+      "doi": "",
+      "aliases": [
+        "cepr:22299"
+      ],
+      "first_public_date": "2026-12-18",
+      "stage": "working-paper",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22299"
+        }
+      ],
+      "id": "p_0255352e2a371b",
+      "discovered_at": "2026-12-19",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-19",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22301 Don’t Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium",
+      "authors": [
+        "Mahdi Ebrahimi Kahou, Lilia Maliar"
+      ],
+      "abstract": "The optimal growth model with quasi-geometric discounting, as a dynamic game, has resisted reliable computation for a quarter century. We solve it with two ingredients, the best-response gradient and the spectral bias of neural networks. The equilibrium condition, a generalized Euler equation, contains the future self’s marginal propensity to invest, the term that reflects the game between the selves. In minimizing the residual of this equation, the best-response gradient takes this term as given, as the current self does. It recovers the closed-form solution where one exists. Ordinary and Che",
+      "source_url": "https://cepr.org/publications/dp22301",
+      "doi": "",
+      "aliases": [
+        "cepr:22301"
+      ],
+      "first_public_date": "2026-12-18",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22301"
+        }
+      ],
+      "id": "p_ac16e10aa5a187",
+      "discovered_at": "2026-12-19",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-19",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22300 Generative AI and Unemployment",
+      "authors": [
+        "David Dorn, Giulian Etingin-Frati, Jeremias Klaeui, Andreas I. Mueller, Michael Siegenthaler"
+      ],
+      "abstract": "This paper studies the effect of GenAI on unemployment in Switzerland, where workplace AI use is among the highest in Europe and employment protection is weak. Using unemployment insurance records on unemployment stocks and flows by detailed occupation and industry, we compare occupations with different GenAI exposure within the same industry in an event-study design. Between ChatGPT's release in November 2022 and October 2026, unemployment in occupations at the 90th percentile of exposure rose 44 percent more than in those at the 10th percentile. The effects appear broadly across age and expe",
+      "source_url": "https://cepr.org/publications/dp22300",
+      "doi": "",
+      "aliases": [
+        "cepr:22300"
+      ],
+      "first_public_date": "2026-12-18",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22300"
+        }
+      ],
+      "id": "p_cec8d601a6d270",
+      "discovered_at": "2026-12-19",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-19",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Individuals’ Equity Investment and Birth Order",
+      "authors": [
+        "Ranadeb Chaudhuri",
+        "Zoran Ivković",
+        "Andrei Simonov"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1017/s0022109026103640",
+      "doi": "10.1017/s0022109026103640",
+      "aliases": [
+        "doi:10.1017/s0022109026103640"
+      ],
+      "first_public_date": "2026-12-18",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "jfqa",
+          "name": "Journal of Financial and Quantitative Analysis",
+          "url": "https://doi.org/10.1017/s0022109026103640"
+        }
+      ],
+      "id": "p_5b717bc7d20379",
+      "discovered_at": "2026-12-19",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-19",
+          "source_id": "jfqa"
+        }
+      ]
+    },
+    {
+      "title": "Economic inclusion, gender gaps, and intra-household outcomes: Experimental evidence from Afghanistan",
+      "authors": [
+        "Guadalupe Bedoya",
+        "Aidan Coville",
+        "Johannes Haushofer",
+        "Mohammad Isaqzadeh",
+        "Jeremy Shapiro"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103988",
+      "doi": "10.1016/j.jdeveco.2026.103988",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103988"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103988"
+        }
+      ],
+      "id": "p_d4f67b174b07e3",
+      "discovered_at": "2026-12-19",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-19",
+          "source_id": "jde"
+        }
+      ]
+    },
     {
       "title": "Majority voting in sovereign restructurings: The aggregation dilemma",
       "authors": [
