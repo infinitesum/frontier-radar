@@ -1,8 +1,168 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-19T06:20:19+00:00",
+  "updated_at": "2026-12-20T06:29:24+00:00",
   "papers": [
+    {
+      "title": "DP22303 Measuring Biodiversity Loss Like a Trade Economist: Zeros, Index Numbers, Substitution and the Living Planet Index",
+      "authors": [
+        "Céline Azémar, Rodolphe Desbordes, Markus Eberhardt"
+      ],
+      "abstract": "According to the Living Planet Index (LPI), widely used to quantify biodiversity loss and inform economic valuation, monitored vertebrate populations have on average declined by 73% since 1970. The LPI multiplies annual mean changes, arbitrarily records vanished populations, and leaves unstated how far gains offset losses. We construct an index with tools from international economics: Poisson pseudo-maximum likelihood, multilateral index numbers, and constant-elasticity-of-substitution aggregation. On public data, the LPI falls by 74% and our index by 44% if gains fully offset losses (around 5",
+      "source_url": "https://cepr.org/publications/dp22303",
+      "doi": "",
+      "aliases": [
+        "cepr:22303"
+      ],
+      "first_public_date": "2026-12-19",
+      "stage": "working-paper",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22303"
+        }
+      ],
+      "id": "p_9e7b4890d5d3bb",
+      "discovered_at": "2026-12-20",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-20",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22304 The College Wage Premium in the Generative AI Era",
+      "authors": [
+        "José Azar, Mireia Giné, Javier Sanz Espín"
+      ],
+      "abstract": "After four decades of expansion and a decade of stability, the U.S. college wage premium has contracted since 2022. Using the March Current Population Survey, we show that the composition-adjusted premium fell by 3.5 log points between 2022 and 2025 and returned to its level of 2004. In a canonical supply-and-demand framework, the decline reflects a break in the growth of relative demand for college labor, which slowed from 2.2 log points per year in 1999-2022 to 0.5 log points per year in 2022-2025. The variance of log wages declined over this period, almost entirely because of the narrowing ",
+      "source_url": "https://cepr.org/publications/dp22304",
+      "doi": "",
+      "aliases": [
+        "cepr:22304"
+      ],
+      "first_public_date": "2026-12-19",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22304"
+        }
+      ],
+      "id": "p_268fea786cef83",
+      "discovered_at": "2026-12-20",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-20",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Gender tenure gap and equity prices",
+      "authors": [
+        "Jaewan Bae",
+        "Jeewon Jang",
+        "Jangkoo Kang"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jcorpfin.2026.103131",
+      "doi": "10.1016/j.jcorpfin.2026.103131",
+      "aliases": [
+        "doi:10.1016/j.jcorpfin.2026.103131"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "jcf",
+          "name": "Journal of Corporate Finance",
+          "url": "https://doi.org/10.1016/j.jcorpfin.2026.103131"
+        }
+      ],
+      "id": "p_7a36d196f2e7f4",
+      "discovered_at": "2026-12-20",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-20",
+          "source_id": "jcf"
+        }
+      ]
+    },
+    {
+      "title": "Multidimensional poverty: Why not make up the missing joint distribution data?",
+      "authors": [
+        "Benoit Decerf",
+        "Mery Ferrando",
+        "Balint Menyhert"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103989",
+      "doi": "10.1016/j.jdeveco.2026.103989",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103989"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103989"
+        }
+      ],
+      "id": "p_384942cbdd863f",
+      "discovered_at": "2026-12-20",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-20",
+          "source_id": "jde"
+        }
+      ]
+    },
+    {
+      "title": "Bargaining power and joint decision-making in human capital investment",
+      "authors": [
+        "Yonas Alem",
+        "Simon Schürz"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103986",
+      "doi": "10.1016/j.jdeveco.2026.103986",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103986"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103986"
+        }
+      ],
+      "id": "p_1fd0046c4dec02",
+      "discovered_at": "2026-12-20",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-20",
+          "source_id": "jde"
+        }
+      ]
+    },
     {
       "title": "Lost in information: National implementation of global tax agreements",
       "authors": [
