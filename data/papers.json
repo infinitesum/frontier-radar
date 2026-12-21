@@ -1,8 +1,1011 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-20T06:29:24+00:00",
+  "updated_at": "2026-12-21T07:21:34+00:00",
   "papers": [
+    {
+      "title": "DP22317 Firm-to-Firm Financial Linkages and Dollar Risk Transmission",
+      "authors": [
+        "Bryan Hardy, Felipe Saffie, Ina Simonovska"
+      ],
+      "abstract": "We study how U.S. dollar fluctuations transmit through domestic supply chains in emerging markets. Large firms borrow in foreign currency and extend trade credit to domestic partners, exposing the supply chain to exchange rate risk. We develop a model where financially constrained suppliers pass through shocks to buyers, while unconstrained firms absorb them. Using quarterly firm-level data from 19 emerging markets, we test and confirm the model’s predictions. We find that even highly exposed firms reduce trade credit only modestly following a depreciation, while accepting large profit losses,",
+      "source_url": "https://cepr.org/publications/dp22317",
+      "doi": "",
+      "aliases": [
+        "cepr:22317"
+      ],
+      "first_public_date": "2026-12-20",
+      "stage": "working-paper",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22317"
+        }
+      ],
+      "id": "p_fddbfcb590a6fb",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22311 The Interpersonal Transmission of Bias in Expert Judgement: Theory and Evidence",
+      "authors": [
+        "Davin Chor, Filipe Campante"
+      ],
+      "abstract": "We examine how bias can spread in settings where panels exercise expert judgment, even when institutions and rules are designed to limit its impact. Motivated by the empirical context of international ski jumping, we study a model where judges balance in-group (national) favoritism against a cost of misalignment with their co-panelists. We show that: (i) conformity incentives induce transmission of bias from in- to out-group panelists; (ii) interpersonal transmission makes bias harder for the econometrician to detect, by dispersing it across judges; and (iii) this weakens policies meant to cur",
+      "source_url": "https://cepr.org/publications/dp22311",
+      "doi": "",
+      "aliases": [
+        "cepr:22311"
+      ],
+      "first_public_date": "2026-12-20",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22311"
+        }
+      ],
+      "id": "p_a618501914bc62",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22305 Political selection and the quality of institutions: A synthetic approach",
+      "authors": [
+        "Francisco Beltrán Tapia, Rebeca Echávarri-Aguinaga"
+      ],
+      "abstract": "This article examines the role of the quality of institutions in political selection. We develop a political selection model in which democratization can proceed with varying degrees of inclusive institutions. In a context of weak institutions, non-electoral dimensions raise the threshold of political capital required for selection, so that differences in productivity of political investment, rooted in endowments (wealth, time), translate into larger gaps between elite and non-elite individuals and between men and women. Using the case of Spain, we assess empirically whether the transition to ",
+      "source_url": "https://cepr.org/publications/dp22305",
+      "doi": "",
+      "aliases": [
+        "cepr:22305"
+      ],
+      "first_public_date": "2026-12-20",
+      "stage": "working-paper",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22305"
+        }
+      ],
+      "id": "p_808d422fefe779",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22307 Estimating Strategic Response in Sequential Data",
+      "authors": [
+        "Daniel Klinenberg, Eli Berman, Esteban Klor"
+      ],
+      "abstract": "Social scientists often estimate how actors respond to each other. However, data are usually aggregated temporally, into days, weeks, or years, even though responses occur at higher frequency. How does temporal aggregation affect standard regression estimates? We show that when response is faster than the aggregation interval, aggregation distorts vector autoregressions through two channels. First, responses that arrive within the observation period enter the contemporaneous residual covariance, where no lagged coefficient interacts with them. Second, actions that span several periods can gene",
+      "source_url": "https://cepr.org/publications/dp22307",
+      "doi": "",
+      "aliases": [
+        "cepr:22307"
+      ],
+      "first_public_date": "2026-12-20",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22307"
+        }
+      ],
+      "id": "p_172e89dc33bda3",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22313 International Currency Competition",
+      "authors": [
+        "Jesse Schreger, Matteo Maggiori, Christopher Clayton, Amanda Dos Santos"
+      ],
+      "abstract": "We study how countries compete to become an international safe asset provider. In our model, governments borrow from a common pool of investors and can build a reputation as safe issuers by forgoing ex post expropriation. Competition lowers the exorbitant privilege that high reputation earns and so weakens incentives to build it, leaving more countries stuck at low reputation levels. An established incumbent can exploit this effect, increasing its issuance to deter the emergence of competitors at the cost of part of its own privilege. The model delivers a measure of reputation that we estimate",
+      "source_url": "https://cepr.org/publications/dp22313",
+      "doi": "",
+      "aliases": [
+        "cepr:22313"
+      ],
+      "first_public_date": "2026-12-20",
+      "stage": "working-paper",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22313"
+        }
+      ],
+      "id": "p_bd3123e2146903",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22315 Contract Enforcement and Young Firm Capital Structure: A Global Perspective",
+      "authors": [
+        "Gonzalo Basante, Ina Simonovska"
+      ],
+      "abstract": "We develop a framework to measure the severity of financial constraints for young firms across countries. Using ORBIS balance-sheet data for 23 economies, we show that short-term leverage rises while long-term leverage falls early in firms’ life cycles, with this pattern persisting longer where contract enforcement is weaker. We build a model of optimal financing under limited enforcement with endogenous debt maturity and blueprint capacity that matches these patterns and enables structural measurement of financial constraints. The framework decomposes the funding gap into within-firm borrowin",
+      "source_url": "https://cepr.org/publications/dp22315",
+      "doi": "",
+      "aliases": [
+        "cepr:22315"
+      ],
+      "first_public_date": "2026-12-20",
+      "stage": "working-paper",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22315"
+        }
+      ],
+      "id": "p_d5ec2b5052b926",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22314 Strategic Vulnerability and Optimal Tariffs: Theory and Evidence on De-risking",
+      "authors": [
+        "Ina Simonovska, Ahmad Lashkaripour"
+      ],
+      "abstract": "We develop a theory of optimal tariffs based on strategic risk, defined as the risk that a foreign supplier restricts exports in response to the importer’s dependence on it. Our framework rationalizes tariffs as a policy instrument for reducing excessive dependence on a single, potentially adversarial foreign supplier. Private import-sourcing decisions fail to internalize that an adversarial country’s export policy responds to aggregate import dependence. This generates a strategic-dependence externality: individual firms’ sourcing decisions collectively determine aggregate import dependence a",
+      "source_url": "https://cepr.org/publications/dp22314",
+      "doi": "",
+      "aliases": [
+        "cepr:22314"
+      ],
+      "first_public_date": "2026-12-20",
+      "stage": "working-paper",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22314"
+        }
+      ],
+      "id": "p_6c7b07049ef458",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22312 Diagnostic expectations in the foreign exchange market",
+      "authors": [
+        "Benjamin Born, Gernot Müller, Niklas Schüler, Martin Wolf"
+      ],
+      "abstract": "Exchange rates are excessively volatile and largely disconnected from fundamentals. We offer an empirically disciplined account that links aggregate exchange rate dynamics to micro-level evidence on expectation formation in the foreign exchange market. First, using a large survey of professional forecasters, we establish that exchange rate expectations overreact to news. Second, we embed diagnostic expectations in a macro-finance model and show that they rationalize this overreaction, generate excess exchange rate volatility, and account for the Meese-Rogoff and forward-premium puzzles. Finall",
+      "source_url": "https://cepr.org/publications/dp22312",
+      "doi": "",
+      "aliases": [
+        "cepr:22312"
+      ],
+      "first_public_date": "2026-12-20",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22312"
+        }
+      ],
+      "id": "p_e61ed54847ff8a",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22309 Political Effects of Social Media",
+      "authors": [
+        "Ruben Enikolopov, Maria Petrova"
+      ],
+      "abstract": "This chapter examines the political effects of social media, focusing on its impact on voting behavior, political accountability, misinformation, polarization, extremism, and collective action, as well as the strategies employed by autocratic regimes in using social media for oppression and propaganda. Empirical evidence indicates that social media has potential for promoting accountability, especially in less democratic environments, but is also associated with the rise in extremism. The effect of misinformation and ideological segregation seems to be limited on average, but much more substan",
+      "source_url": "https://cepr.org/publications/dp22309",
+      "doi": "",
+      "aliases": [
+        "cepr:22309"
+      ],
+      "first_public_date": "2026-12-20",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22309"
+        }
+      ],
+      "id": "p_20804b5e697d70",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22316 Trade Models, Trade Elasticities, and the Gains from Trade",
+      "authors": [
+        "Michael Waugh, Ina Simonovska"
+      ],
+      "abstract": "We consider five models of international trade that belong to the class of models in which the trade elasticity and domestic trade share are sufficient statistics for the welfare cost of autarky. Three are fixed-variety models featuring increasing micro-level margins of adjustment: versions of the Armington model, the Ricardian model, and its variable-markup counterpart. Two are endogenous-variety models featuring monopolistic competition: versions of the Krugman model and the Melitz model. For the three fixed-variety models, we show theoretically that, although they imply the same mapping fro",
+      "source_url": "https://cepr.org/publications/dp22316",
+      "doi": "",
+      "aliases": [
+        "cepr:22316"
+      ],
+      "first_public_date": "2026-12-20",
+      "stage": "working-paper",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22316"
+        }
+      ],
+      "id": "p_18036c4725d78e",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22310 Population Diversity and the Deep Origins of Political Institutions",
+      "authors": [
+        "Oded Galor, Marc Klemp"
+      ],
+      "abstract": "This research advances the hypothesis that population diversity has shaped the emergence and nature of political institutions in pre-industrial societies and governed their persistence into the modern era. The theory suggests that greater diversity has undermined social cohesion, amplifying the demand for political institutions that could foster cooperation. Yet diversity in productive traits widened inequality, strengthening both the capacity and the incentives of the elite to form these institutions, expanding the scope for domination and extraction. The interplay of these forces shaped the ",
+      "source_url": "https://cepr.org/publications/dp22310",
+      "doi": "",
+      "aliases": [
+        "cepr:22310"
+      ],
+      "first_public_date": "2026-12-20",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22310"
+        }
+      ],
+      "id": "p_5e24e6f96a9368",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22308 In Search of Geoeconomic Payoffs",
+      "authors": [
+        "Andrei Levchenko, Nitya Pandalai-Nayar, Henry Young"
+      ],
+      "abstract": "We estimate and quantify the geoeconomic payoffs of foreign aid during the Cold War period (1962-1989). Using aid flows from 26 donor countries including newly digitized data for the Soviet Union and China, we find that higher bilateral aid significantly raises exports from the donor to the recipient, by 0.46 dollars per dollar of aid on impact, and by 1.37 dollars after five years. Aid also reduces recipient imports from the rival Cold War bloc and moves the recipient's UN voting closer to the donor. In a quantitative trade model calibrated to the Cold War period, we find that welfare gains t",
+      "source_url": "https://cepr.org/publications/dp22308",
+      "doi": "",
+      "aliases": [
+        "cepr:22308"
+      ],
+      "first_public_date": "2026-12-20",
+      "stage": "working-paper",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22308"
+        }
+      ],
+      "id": "p_1636fa952d3475",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22306 Do Elites Persist under Regime Change? Evidence on a Structural Break at the Russian Revolution",
+      "authors": [
+        "Tom Eeckhout, Andrei Markevich, Koen Schoors"
+      ],
+      "abstract": "How much can a revolution reduce the persistence of status? We study the 1917 Russian Revolution and the Soviet egalitarian experiment. Using a multigenerational, surname-based approach, we identify the Tsarist elite from historical sources and trace its representation in high-status positions over two centuries. For the oldest elites, the persistence rate, the share of an elite’s status advantage transmitted to each generation, is about 0.95 before the Revolution and 0.5 after, with a single structural break at or near 1917. The Revolution also changed the expression of status. Outcomes acros",
+      "source_url": "https://cepr.org/publications/dp22306",
+      "doi": "",
+      "aliases": [
+        "cepr:22306"
+      ],
+      "first_public_date": "2026-12-20",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22306"
+        }
+      ],
+      "id": "p_b6ac947c8820b5",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Who Benefits from U.S. Permitting Reform? -- by Kyle C. Meng, Ivan Rudik",
+      "authors": [],
+      "abstract": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) aims to accelerate U.S. energy infrastructure through sweeping reforms to federal permitting. The breadth and complexity of these reforms make their net energy and climate con-sequences difficult to assess. This study estimates BAAJA’s impact across the energy supply chain as revealed by market expectations. Using prediction and stock market prices, we estimate the winners and losers of BAAJA among U.S. publicly listed firms. We find BAAJA increases the value of utilities, power generators, power equipment and construction firm",
+      "source_url": "https://www.nber.org/papers/w36147#fromrss",
+      "doi": "10.3386/w36147",
+      "aliases": [
+        "doi:10.3386/w36147",
+        "nber:w36147"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36147#fromrss"
+        }
+      ],
+      "id": "p_7ec5e8b3b338de",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "On the Sharing of New Knowledge through Academic Journals -- by Lorenzo Ductor, Marcel Fafchamps, Sanjeev Goyal, Fulin Guo",
+      "authors": [],
+      "abstract": "New ideas come from combining existing ones, so growth depends on whether knowledge reaches those who can use it. We use citation networks for two million articles in six disciplines (economics, physics, mathematics, political science, sociology and psychology) over 1970–2022 to study the role of academic journals in knowledge diffusion. We establish five novel stylized facts about the role of general vs field journals in these disciplines. One, we show that general journals exhibit greater cross-fertilization: their articles are cited by a more diverse set of fields than comparable articles i",
+      "source_url": "https://www.nber.org/papers/w36148#fromrss",
+      "doi": "10.3386/w36148",
+      "aliases": [
+        "doi:10.3386/w36148",
+        "nber:w36148"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36148#fromrss"
+        }
+      ],
+      "id": "p_90f3fa8b783e0b",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Decision Assistance and Steering in Health Insurance -- by Ian McCarthy, Evan Saltzman",
+      "authors": [],
+      "abstract": "In many markets, consumers rely on an agent or some other intermediary to aid in decision making. The influence of such agents on consumer decisions, and the firm's influence on the behaviors of its agents, have important implications for the efficiency of these markets. In this paper, we study the welfare effects of decision assistance and firm steering in health insurance using the population of enrollments from the California Affordable Care Act (ACA) exchange from 2014 to 2019. We find that private agents improve plan choices and keep households insured, and that the welfare cost of any co",
+      "source_url": "https://www.nber.org/papers/w36149#fromrss",
+      "doi": "10.3386/w36149",
+      "aliases": [
+        "doi:10.3386/w36149",
+        "nber:w36149"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36149#fromrss"
+        }
+      ],
+      "id": "p_b9051f5b52d683",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Differential Impacts of Medicare, Medicaid, and Private Health Insurance -- by Marcus Dillender",
+      "authors": [],
+      "abstract": "Health insurance can affect both how much care patients receive and what that care costs, but causal evidence comparing major coverage sources is limited. Using linked administrative health care data from Colorado, this paper estimates the effects of Medicare relative to private insurance and Medicaid during medical emergencies. The results indicate that Medicare increases relative value units of care by 9.5% relative to private insurance and 12.3% relative to Medicaid. Yet relative to private insurance, Medicare reduces total health care costs by 46%, implying that Medicare’s lower prices mor",
+      "source_url": "https://www.nber.org/papers/w36150#fromrss",
+      "doi": "10.3386/w36150",
+      "aliases": [
+        "doi:10.3386/w36150",
+        "nber:w36150"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36150#fromrss"
+        }
+      ],
+      "id": "p_6443645bd9408a",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "The Age of Unrealized Uncertainty -- by Francesco Bianchi, Sydney C. Ludvigson, Sai Ma, Zhi Quan (Bill) Shu",
+      "authors": [],
+      "abstract": "Statistical uncertainty measures, estimated from the volatility of realized forecast errors, are silent on how decision-makers perceive uncertainty. News-based measures, by contrast, are by construction measures of human perception. We document that, since the global financial crisis, news-based measures have increasingly diverged from statistical ones. Specifically, they have remained elevated when realized uncertainty is low, trended upward, and grown more right-skewed. We call this divergence “unrealized uncertainty.” To study this phenomenon, we specify and estimate a model of beliefs and ",
+      "source_url": "https://www.nber.org/papers/w36151#fromrss",
+      "doi": "10.3386/w36151",
+      "aliases": [
+        "doi:10.3386/w36151",
+        "nber:w36151"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36151#fromrss"
+        }
+      ],
+      "id": "p_290f08501a1ea4",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "The Interpersonal Transmission of Bias in Expert Judgement: Theory and Evidence -- by Filipe R. Campante, Davin Chor",
+      "authors": [],
+      "abstract": "We examine how bias can spread in settings where panels exercise expert judgment, even when institutions and rules are designed to limit its impact. Motivated by the empirical context of international ski jumping, we study a model where judges balance in-group (national) favoritism against a cost of misalignment with their co-panelists. We show that:(i) conformity incentives induce transmission of bias from in- to out-group panelists; (ii) interpersonal transmission makes bias harder for the econometrician to detect, by dispersing it across judges; and (iii) this weakens policies meant to curb",
+      "source_url": "https://www.nber.org/papers/w36152#fromrss",
+      "doi": "10.3386/w36152",
+      "aliases": [
+        "doi:10.3386/w36152",
+        "nber:w36152"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36152#fromrss"
+        }
+      ],
+      "id": "p_93e69717933955",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Conduct in U.S. Labor Markets -- by Michael Rubens, Bradley Setzler, Chen Yeh",
+      "authors": [],
+      "abstract": "A consensus has emerged that many labor markets are not perfectly competitive. What assumption replaces perfect competition? We develop a scalable framework for testing which labor market conduct best fits the data. Our approach distinguishes among perfect competition, monopsonistic competition, oligopsonistic competition, full collusion, and partial collusion, which combines oligopsonistic and collusive elements. It is scalable in that it can be applied market by market in administrative data using only five commonly-available variables: employment, wages, revenues, a market identifier, and a",
+      "source_url": "https://www.nber.org/papers/w36153#fromrss",
+      "doi": "10.3386/w36153",
+      "aliases": [
+        "doi:10.3386/w36153",
+        "nber:w36153"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36153#fromrss"
+        }
+      ],
+      "id": "p_f8b95f6027c8cc",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Tax Time: The Price Effects of Synchronized Transfers -- by Erich Muehlegger, David S. Rapson",
+      "authors": [],
+      "abstract": "Government transfers may increase equilibrium prices when recipients spend them simultaneously in markets with costly supply adjustment. Using 6.2 million wholesale used-vehicle transactions, we estimate a February–April price premium of 4%, reaching 6–8% for older vehicles. Exploiting exogenous variation in refund timing introduced by the PATH Act, we show that price increases shift with refund disbursement. EITC-eligible and Black households are disproportionately exposed. Assuming full retail pass-through, we estimate annual additional expenditures associated with the seasonal premium of ap",
+      "source_url": "https://www.nber.org/papers/w36154#fromrss",
+      "doi": "10.3386/w36154",
+      "aliases": [
+        "doi:10.3386/w36154",
+        "nber:w36154"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36154#fromrss"
+        }
+      ],
+      "id": "p_e8e676b3ad3514",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Walking Out: The Lasting Consequences of Student-Led School Shutdowns -- by Catalina Morales Lema, Cristina Riquelme, Sergio S. Urzúa",
+      "authors": [],
+      "abstract": "Student-led school shutdowns recur around the world, from Chile in 2011 to France in 2026, when high school students blockaded hundreds of schools. Yet the evidence on the impact of lost schooling comes from disruptions imposed on students, such as teacher strikes or weather closures. We study the 2011 Chilean student movement, when high school students occupied their schools and stopped classes for months. Participation varied across schools within the same municipality, so the disruption fell on some and not on others. Using administrative data from 2006 to 2016 and a difference-in-differenc",
+      "source_url": "https://www.nber.org/papers/w36155#fromrss",
+      "doi": "10.3386/w36155",
+      "aliases": [
+        "doi:10.3386/w36155",
+        "nber:w36155"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36155#fromrss"
+        }
+      ],
+      "id": "p_c2fb37095012c7",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "An Automated Pipeline for Building Family Trees from Scanned Chinese Genealogies -- by Yue Yu, Carol H. Shiue, Wolfgang Keller",
+      "authors": [],
+      "abstract": "Chinese genealogies are among the longest continuous records of families available for any historical population. Although tens of thousands of these books survive, many covering fifteen or twenty generations, only a small fraction have been used in quantitative research. The challenge is not simply one of transcription. Genealogies typically express kinship relationships between individuals spatially in page layouts, and biographical entries of close relatives may extend across pages, sometimes in different sections of the volume, requiring individuals to be identified from references scatter",
+      "source_url": "https://www.nber.org/papers/w36156#fromrss",
+      "doi": "10.3386/w36156",
+      "aliases": [
+        "doi:10.3386/w36156",
+        "nber:w36156"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36156#fromrss"
+        }
+      ],
+      "id": "p_4bd3b1f64970dc",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Numerators and Denominators: The Return to Work and the Labor Supply Elasticities of Unmarried Mothers -- by Jacob Bastian",
+      "authors": [],
+      "abstract": "Labor supply elasticities for unmarried mothers drive the predicted employment and poverty effects of tax and transfer reforms, but the values drawn from five decades of Earned Income Tax Credit (EITC) expansions range from about 0.25 to above 1. Much of this range reflects how the change in work incentives is measured. For the 1975, 1986, 1993–1996, and 2009 expansions, I construct the change in the return to work from all federal tax changes and from the cash welfare and Food Stamps that nonworkers reported receiving, and I find that the EITC accounts for less than half of it in every expans",
+      "source_url": "https://www.nber.org/papers/w36157#fromrss",
+      "doi": "10.3386/w36157",
+      "aliases": [
+        "doi:10.3386/w36157",
+        "nber:w36157"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36157#fromrss"
+        }
+      ],
+      "id": "p_4d0afb9398a614",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship -- by Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, Owen M. Zidar, Eric Zwick",
+      "authors": [],
+      "abstract": "We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth firms—vary sharply by parental background and childhood location. We investigate the sources of these differences by analyzing three key components of the pipeline to entrepreneurship: financial capital at startup, early-career labor market experience, and pre-labor-market childhood environment. We identify the causal effect of financial capital using v",
+      "source_url": "https://www.nber.org/papers/w36158#fromrss",
+      "doi": "10.3386/w36158",
+      "aliases": [
+        "doi:10.3386/w36158",
+        "nber:w36158"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36158#fromrss"
+        }
+      ],
+      "id": "p_926a95300aa2e1",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "An Experimental Evaluation of Messaging Interventions to Improve Student Attendance and Achievement in a National Charter School Network -- by Catherine Asher, Brian Jacob, Chihiro Tanigawa",
+      "authors": [],
+      "abstract": "This study presents findings from an evaluation of a text messaging intervention to improve student attendance implemented in 92 schools across 9 states. In partnership with a large charter school network, we randomly assigned more than 56,000 children from more than 38,000 families across grades K-12 to either receive a series of automated text messages about their children’s cumulative attendance and absences or to receive business-as-usual communications. In contrast with other recent research, we find no consistent evidence that the intervention improved confirmatory outcomes of attendance",
+      "source_url": "https://www.nber.org/papers/w36159#fromrss",
+      "doi": "10.3386/w36159",
+      "aliases": [
+        "doi:10.3386/w36159",
+        "nber:w36159"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36159#fromrss"
+        }
+      ],
+      "id": "p_aa871bea62abc2",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "A Theory of Complexity Aversion -- by Xavier Gabaix",
+      "authors": [],
+      "abstract": "This paper proposes a tractable model of “complexity aversion.” The key ingredient is first-order complexity aversion: when people know they are making a mistake because the situation is complex, they experience dread—a utility loss proportional to the expected size of the error in their action. This adds a new complexity-aversion term to the traditional utility function, governed by a single parameter that appears to be portable across contexts. This simple enrichment has a range of implications, which I illustrate: (i) Whereas the traditional model predicts that contracts should be indexed t",
+      "source_url": "https://www.nber.org/papers/w36160#fromrss",
+      "doi": "10.3386/w36160",
+      "aliases": [
+        "doi:10.3386/w36160",
+        "nber:w36160"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36160#fromrss"
+        }
+      ],
+      "id": "p_5d92be8bb08483",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Dissecting Treasury Market Resilience -- by Kristy A. E. Jansen, Wenhao Li, Lukas Schmid",
+      "authors": [],
+      "abstract": "How resilient is the U.S. Treasury market to foreign selling, inflation, and quantitative tightening? We answer this question by embedding an empirically estimated sector-level Treasury demand system in a forward-looking equilibrium model with risk-averse arbitrageurs who price expected future demand. Equal-sized foreign dollar retrenchments from different countries generate heterogeneous yield responses because countries differ in their maturity composition, yield elasticities, and macroeconomic sensitivity. Inflation affects long-term yields through opposing portfolio reallocations: falling ",
+      "source_url": "https://www.nber.org/papers/w36161#fromrss",
+      "doi": "10.3386/w36161",
+      "aliases": [
+        "doi:10.3386/w36161",
+        "nber:w36161"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "macro",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36161#fromrss"
+        }
+      ],
+      "id": "p_13275d874bd5ac",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Regulatory Capability and FinTech Innovation -- by Murillo Campello, Lin William Cong, Diemo Dietrich",
+      "authors": [],
+      "abstract": "We show how regulatory expertise and funding shape innovation arising from disruptive technologies. Firms choose whether to invest in innovation, while regulators allocate resources into learning about new technologies. Regulators’ expertise and funding can reinforce each other in producing information yet offset each other’s effects on approval rates and innovation effort. When scrutiny is rationed, identical firms may follow different paths, yielding equilibria with and without innovation. A shared regulatory budget links independent projects, with a firm that moves first receiving more scru",
+      "source_url": "https://www.nber.org/papers/w36162#fromrss",
+      "doi": "10.3386/w36162",
+      "aliases": [
+        "doi:10.3386/w36162",
+        "nber:w36162"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36162#fromrss"
+        }
+      ],
+      "id": "p_ff1e95edad9a2d",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Measuring Hidden Inter-dependence: A Conceptual Framework and an Application to US-China Linkages -- by Kun Cai, Zhi Wang, Shang-Jin Wei, Kunfu Zhu",
+      "authors": [],
+      "abstract": "A decline in direct bilateral trade need not imply a comparable reduction in supply-chain dependence. This paper develops a conceptual framework and an accounting methodology for measuring directional bilateral dependence in global supply chains. The framework defines dependence at three positions in the production network, namely upstream production, downstream markets and final absorption, and decomposes each into four additive components that are trade-related or ownership-linked and direct or third-country-mediated, with a common denominator and mediator-specific contributions that sum exa",
+      "source_url": "https://www.nber.org/papers/w36163#fromrss",
+      "doi": "10.3386/w36163",
+      "aliases": [
+        "doi:10.3386/w36163",
+        "nber:w36163"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36163#fromrss"
+        }
+      ],
+      "id": "p_468bbdfa3e6658",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Artificial Intelligence and the Brave New World in Finance -- by Markus K. Brunnermeier",
+      "authors": [],
+      "abstract": "Economics assumes that even when people know different things, they have a common understanding and hence can describe the world to one another in a shared language. Trust in the understanding of experts, extended by institutions, gives each person access to a broader societal understanding. Society hence understands more than any of its members. The introduction of agentic AI is qualitatively different from previous innovations. It disrupts the trust arrangement, undermines societal understanding and leads to asymmetric understanding: AI agents can learn how humans think and respond, while hu",
+      "source_url": "https://www.nber.org/papers/w36164#fromrss",
+      "doi": "10.3386/w36164",
+      "aliases": [
+        "doi:10.3386/w36164",
+        "nber:w36164"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36164#fromrss"
+        }
+      ],
+      "id": "p_6f03fb2ebfad86",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Optimal (Un)Conventional Monetary Policy -- by Andrey Alexandrov, Markus K. Brunnermeier",
+      "authors": [],
+      "abstract": "We study analytically the optimal joint interest rate and central bank balance sheet policies in a macro model with financial sector, sticky prices, aggregate and idiosyncratic risk. The optimal policy mix ensures (i) efficient paths of aggregate output and consumption, and (ii) efficient distributions of consumption and risk across agents. Interest rate policy alone can achieve aggregate efficiency. However, prior balance sheet expansions require more aggressive interest rate movements going forward. Addressing both aggregate and distributional efficiency requires dynamic balance sheet manage",
+      "source_url": "https://www.nber.org/papers/w36165#fromrss",
+      "doi": "10.3386/w36165",
+      "aliases": [
+        "doi:10.3386/w36165",
+        "nber:w36165"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36165#fromrss"
+        }
+      ],
+      "id": "p_6b908e8c1b11d5",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
+    {
+      "title": "Where the Young Learn: AI and the Pipeline of Experts -- by Fernando E. Alvarez, Francisco J. Buera, Nicholas Trachter",
+      "authors": [],
+      "abstract": "A common concern is that artificial intelligence displaces the junior work through which young workers become experts. We show that, in a model of vintage human capital in which experience is specific to a technology and acquired only by doing junior work, and in which AI changes where the young learn rather than how much, cheaper AI does not erode the value of experience: it raises it. The reason is that AI is a technology of mature vintages. Old technologies pay the highest junior wages, because the skills acquired in them are worth less, so they use AI most intensively. Cheaper AI therefore",
+      "source_url": "https://www.nber.org/papers/w36166#fromrss",
+      "doi": "10.3386/w36166",
+      "aliases": [
+        "doi:10.3386/w36166",
+        "nber:w36166"
+      ],
+      "first_public_date": "",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "nber",
+          "name": "NBER Working Papers",
+          "url": "https://www.nber.org/papers/w36166#fromrss"
+        }
+      ],
+      "id": "p_4dd8fe9e83f4f2",
+      "discovered_at": "2026-12-21",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-21",
+          "source_id": "nber"
+        }
+      ]
+    },
     {
       "title": "DP22303 Measuring Biodiversity Loss Like a Trade Economist: Zeros, Index Numbers, Substitution and the Living Planet Index",
       "authors": [
