@@ -1,8 +1,1105 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-21T07:21:34+00:00",
+  "updated_at": "2026-12-22T07:41:47+00:00",
   "papers": [
+    {
+      "title": "Investor activism and the green transition",
+      "authors": [
+        "Sebastian Gryglewicz",
+        "Simon Mayer",
+        "Erwan Morellec"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jfineco.2026.104427",
+      "doi": "10.1016/j.jfineco.2026.104427",
+      "aliases": [
+        "doi:10.1016/j.jfineco.2026.104427"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jfe",
+          "name": "Journal of Financial Economics",
+          "url": "https://doi.org/10.1016/j.jfineco.2026.104427"
+        }
+      ],
+      "id": "p_13bbd61b5e304b",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "jfe"
+        }
+      ]
+    },
+    {
+      "title": "Public long-term care insurance and female labor force participation: evidence from China’s pilot program",
+      "authors": [
+        "Hexuan Li"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jpubeco.2026.105844",
+      "doi": "10.1016/j.jpubeco.2026.105844",
+      "aliases": [
+        "doi:10.1016/j.jpubeco.2026.105844"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "jpub",
+          "name": "Journal of Public Economics",
+          "url": "https://doi.org/10.1016/j.jpubeco.2026.105844"
+        }
+      ],
+      "id": "p_8e543492d6ba62",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "jpub"
+        }
+      ]
+    },
+    {
+      "title": "DP22342 The Price of Luck: Cultural Superstitions and Price Setting",
+      "authors": [
+        "Yuriy Gorodnichenko, Oleksandr Talavera, Zhuangchen Wu"
+      ],
+      "abstract": "Using data from online shopping platforms in China, the United States, and the United Kingdom, we explore how price digits affect price-setting behavior. The estimates for the Chinese sample reveal novel evidence of superstitious price-setting. Chinese sellers frequently use the lucky number 8 in price endings. This pricing point introduces various frictions. Prices with the lucky 8 digits are about 1–4 percentage points less likely to be adjusted. The size of negative price changes to lucky prices is larger and adjustments are more likely to include 8, indicating lucky prices are used to gain",
+      "source_url": "https://cepr.org/publications/dp22342",
+      "doi": "",
+      "aliases": [
+        "cepr:22342"
+      ],
+      "first_public_date": "2026-12-22",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22342"
+        }
+      ],
+      "id": "p_8da28d44559046",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22343 Inflation at Work: Greasing the Wheels or Throwing Sand in the Gears?",
+      "authors": [
+        "Jafet Baca, Isaac Baley, Andres Blanco, Andres Drenik"
+      ],
+      "abstract": "When does inflation grease the wheels of the labor market? We develop a search model in which changing pay on an existing job requires mutual agreement and unemployed workers seek starting wages based on imperfect information. An inflation surprise can avert layoffs before workers and firms agree on a wage cut. It can also encourage hiring by lowering real starting wages. We calibrate the model to wage changes within and across jobs in Argentine administrative data. It accounts for much of the rise and fall in unemployment around the 2002 inflation surge. The deeper the recession, the more job",
+      "source_url": "https://cepr.org/publications/dp22343",
+      "doi": "",
+      "aliases": [
+        "cepr:22343"
+      ],
+      "first_public_date": "2026-12-22",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22343"
+        }
+      ],
+      "id": "p_4bd96e9cc707b3",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22344 The Innovation Engel Curve",
+      "authors": [
+        "Vasco Carvalho, Nir Jaimovich, Sergio Rebelo"
+      ],
+      "abstract": "Linking U.S. household purchases to firms’ sales and patent records, we find that firms deriving a disproportionate share of their revenue from affluent households are less innovation-intensive than firms serving broader markets. We incorporate this pattern into a general equilibrium model to quantify how income concentration affects growth and welfare. When artificial intelligence raises research productivity but concentrates income gains at the top, weaker demand for mass-market products can offset or reverse the growth gains from higher research productivity. Even when g",
+      "source_url": "https://cepr.org/publications/dp22344",
+      "doi": "",
+      "aliases": [
+        "cepr:22344"
+      ],
+      "first_public_date": "2026-12-22",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22344"
+        }
+      ],
+      "id": "p_9d8c79a9ac63b4",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22326 Talking the ESG Tightrope: Between Greenwashing and Greenhushing",
+      "authors": [
+        "Robin Döttling, Sehoon Kim, Magdalena Rola-Janicka"
+      ],
+      "abstract": "Using a large language model (LLM), we characterize key stylized facts about the context and depth of corporate communication on climate and DEI related issues in quarterly earnings calls for firms across Europe and North America. Both climate and DEI discourse rise strongly until 2021 and decline thereafter. In general, communications on climate change issues are conducted substantively and in terms of its financial impact by firms with worse emissions profiles, and are followed by subsequent emission reductions. In contrast, DEI discussions are made tangentially and in terms of their societa",
+      "source_url": "https://cepr.org/publications/dp22326",
+      "doi": "",
+      "aliases": [
+        "cepr:22326"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22326"
+        }
+      ],
+      "id": "p_ca3e9a918e8b0d",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22319 Systemic Risk in Financial Networks Revisited: Debt Dilution as a Backdoor Bail-in",
+      "authors": [
+        "Giorgia Piacentino, Jason Donaldson, Xiaobo Yu"
+      ],
+      "abstract": "We develop a model of interbank networks with random liquidity shocks. Networks of dilutable debt—e.g., long-term, unsecured—facilitate efficient liquidity transfers: Shocked banks pledge interbank claims as collateral for new senior debt, diluting existing debt. Unlike with non-dilutable debt, indebtedness and connectedness are sources of stability, not fragility. Dilution is thus a “backdoor bail-in” that reallocates losses absent a resolution authority, trigger security, or ex post renegotiation. We uncover a class of networks, “exponential networks,” that implement optimal contingent trans",
+      "source_url": "https://cepr.org/publications/dp22319",
+      "doi": "",
+      "aliases": [
+        "cepr:22319"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22319"
+        }
+      ],
+      "id": "p_71df537878f7b8",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22335 The Iron Rations of the Banking System: Liquid Asset Requirements, Buffers, and Usability",
+      "authors": [
+        "Mark Carlson, Kilian Rieder"
+      ],
+      "abstract": "We study how banks manage their liquid reserves in normal times and amid shocks using novel bank-level data for New York Clearing House (NYCH) members from 1883 to 1912. Banks typically adjusted reserves to deposit flows and to meet minimum liquidity requirements. This behavior did not change during anticipated liquidity squeezes associated with the agricultural season. In major panics, banks below the requirement rebuilt reserves faster, whereas banks above it ran them down faster. The issuance of emergency liquidity by the NYCH appears to have supported reserve deployment in these stress epi",
+      "source_url": "https://cepr.org/publications/dp22335",
+      "doi": "",
+      "aliases": [
+        "cepr:22335"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22335"
+        }
+      ],
+      "id": "p_2a90afcfa301b9",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22334 Corporate Organizational Structure and Decarbonization",
+      "authors": [
+        "Lukas Roth, Henri Servaes, Ane Tamayo"
+      ],
+      "abstract": "We examine how organizational structure affects carbon emissions. Using the introduction of the Market Stability Reserve (MSR) in the EU Emissions Trading System (EU ETS), we show that more centralized firms reduce emissions more when increases in carbon prices make capital-intensive abatement economically viable. In particular, the decline in emissions is larger for installations linked to legal entities with larger portfolios of regulated installations and lower when the regulated installations are dispersed across more legal entities under the same ultimate owner. The results are stronger a",
+      "source_url": "https://cepr.org/publications/dp22334",
+      "doi": "",
+      "aliases": [
+        "cepr:22334"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22334"
+        }
+      ],
+      "id": "p_deb15c0bc62f1b",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22324 Finance and the Politics of Corporate Externalities",
+      "authors": [
+        "Nadya Malenko"
+      ],
+      "abstract": "Can financial markets help address corporate externalities when the rules under which firms operate are themselves shaped by politics? Much of the finance literature studies how investors influence corporate externalities through capital allocation and corporate governance, taking these rules as given. However, regulation itself can respond to investors’ actions and citizens’ financial holdings. Differences in whose preferences are represented in corporate and political decision-making can provoke political opposition to investor action, while the global reach of finance can create tensions wi",
+      "source_url": "https://cepr.org/publications/dp22324",
+      "doi": "",
+      "aliases": [
+        "cepr:22324"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22324"
+        }
+      ],
+      "id": "p_b0516becec1be4",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22322 Trade Credit: From Bilateral Contracts to Production Networks",
+      "authors": [
+        "Mariassunta Giannetti"
+      ],
+      "abstract": "Trade credit, the deferral of payment that suppliers grant their customers, is the largest source of short-term financing for nonfinancial firms and the financial infrastructure of production networks. This review takes stock of three decades of research on why suppliers lend to their customers and on how trade credit shapes industrial structure and shock transmission. I first summarize what the literature has established about why non-financial firms act as financial intermediaries: suppliers hold informational and enforcement advantages over financial intermediaries, and trade credit transfe",
+      "source_url": "https://cepr.org/publications/dp22322",
+      "doi": "",
+      "aliases": [
+        "cepr:22322"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22322"
+        }
+      ],
+      "id": "p_c42291896a88a7",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22337 Predistribute Education or Redistribute Income: What do More Than 100 Studies on Optimal Income Taxation and Education Subsidies Tell Us?",
+      "authors": [
+        "Ravi Kanbur, Jukka Pirttilä, Terhi Ravaska, Matti Tuomala"
+      ],
+      "abstract": "There appears to be growing support in the policy discourse for a move away from progressive income taxation and towards equalization of educational provision including through educational subsidies. Does economic analysis support such a shift? The central question is whether education policy, as a form of predistribution, should substitute for or complement fiscal redistribution. This paper reviews 115 studies on the optimal design of educational subsidies and progressive taxation, identified through a systematic literature search. The literature generally supports subsidizing education, ofte",
+      "source_url": "https://cepr.org/publications/dp22337",
+      "doi": "",
+      "aliases": [
+        "cepr:22337"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22337"
+        }
+      ],
+      "id": "p_d2d64c2308642a",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22327 THE VALUE GAP: EUROPE CANNOT SCALE",
+      "authors": [
+        "Bo Becker, Efraim Benmelech, Joao Monteiro"
+      ],
+      "abstract": "In 2008, the aggregate market value of U.S.-listed firms was roughly one-third higher than that of European-listed firms. By 2023, it was more than 200% higher, a difference of $34 trillion. The valuation gap is broad-based, rather than concentrated among a few superstar firms, and is driven by differences in firm values, not in the number of listed firms. Across sectors, the gap is larger in R&D-intensive industries and in industries with high returns to scale. European firms’ sales move closely with home-country GDP, whereas U.S. firms’ sales are unrelated to home-state GDP. Smaller European",
+      "source_url": "https://cepr.org/publications/dp22327",
+      "doi": "",
+      "aliases": [
+        "cepr:22327"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22327"
+        }
+      ],
+      "id": "p_51c057909b4979",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22318 Sovereign Bond Restructuring: Commitment vs Flexibility",
+      "authors": [
+        "Giorgia Piacentino, Jason Donaldson, Lukas Kremens"
+      ],
+      "abstract": "Policies facilitating sovereign bond restructuring are said to help countries emerge from distress and even reduce negative spillovers across classes of bonds. We use natural experiments to assess such policies. Our findings suggest they can backfire: Committing not to restructure one class of bonds is valuable not only for that class, but for others too. We develop a model to rationalize these positive spillovers. It points to a system of cross-bond equations that, we show, can be exploited to estimate unobservable elasticities in terms of a few sufficient statistics. We use this method to qu",
+      "source_url": "https://cepr.org/publications/dp22318",
+      "doi": "",
+      "aliases": [
+        "cepr:22318"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22318"
+        }
+      ],
+      "id": "p_51280fde78d43e",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22332 Ethics and Trust in the Market for Financial Advisors",
+      "authors": [
+        "John Thanassoulis"
+      ],
+      "abstract": "We construct an overlapping generations model of financial advisors, who have ethics, are hired competitively, interact with strategic investment funds, and are regulated. Misconduct is the outcome of the tension between the endogenous career concerns created by a competitive labor market rewarding good advisor behavior and, the strategic investment fund which can frustrate clients' inference by paying commissions to alter advisor incentives. We study regulatory skill, advisor ethics and business cycles, and we characterize conditions leading to high misconduct. We offer a prediction as to the",
+      "source_url": "https://cepr.org/publications/dp22332",
+      "doi": "",
+      "aliases": [
+        "cepr:22332"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22332"
+        }
+      ],
+      "id": "p_d8f1ebbf24f025",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22328 The Political Consequences of Stakeholder Governance",
+      "authors": [
+        "Doron Levit, Paul Voss"
+      ],
+      "abstract": "We study the political economy of stakeholder governance and corporate lobbying. Lobbying shifts policy toward outcomes that increase the firm's profitability, but it also provokes a backlash from advocacy groups, which push policy back toward the median citizen's preferred outcome. When lobbying is opaque, this backlash generates a ratchet effect: lobbying and backlash escalate, fueling political polarization and instability with little or no policy gain for the firm. To buy quiet, firms adopt stakeholder governance, delegating lobbying to a manager who places less weight on profits and more ",
+      "source_url": "https://cepr.org/publications/dp22328",
+      "doi": "",
+      "aliases": [
+        "cepr:22328"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22328"
+        }
+      ],
+      "id": "p_77029215da1f13",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22331 The Impact of Financial Education: Evidence from a Randomized Trial Linked to Administrative Data",
+      "authors": [
+        "Miguel Ferreira, Diogo Mendes, Andre F. Silva"
+      ],
+      "abstract": "We study adult financial education using a randomized trial with over 10,000 participants in Portugal, linked to administrative data. Six months after a ten-hour personal finance course, treated individuals have greater financial knowledge, report better attitudes and behaviors, and participate more in capital markets without holding more speculative assets. Credit register data show effects on the intensive margin: treated borrowers reduce revolving credit card balances while preserving credit limits, downsize credit lines, prepay high-cost auto loans, refinance mortgages at lower spreads, an",
+      "source_url": "https://cepr.org/publications/dp22331",
+      "doi": "",
+      "aliases": [
+        "cepr:22331"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22331"
+        }
+      ],
+      "id": "p_77eac03434b47a",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22330 Investor heterogeneity in corporate governance",
+      "authors": [
+        "Doron Levit, Nadya Malenko"
+      ],
+      "abstract": "Growing evidence shows that shareholders have different objectives for the firms they own. This raises a central governance question: whose preferences do corporate decisions reflect? This survey reviews the literature on corporate governance with heterogeneous investor preferences. We examine how differences in shareholder objectives affect voting, delegation, and incentives to build stakes and monitor firms, and how recent developments in asset management and stewardship change the way preferences are aggregated. These differences also shape how boards and the market for corporate control al",
+      "source_url": "https://cepr.org/publications/dp22330",
+      "doi": "",
+      "aliases": [
+        "cepr:22330"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22330"
+        }
+      ],
+      "id": "p_e3d1056f1fa458",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22341 Peace Rules! The impact of a rules-based international order on peace",
+      "authors": [
+        "Francisco Eslava, Rui Esteves, Dominic Rohner"
+      ],
+      "abstract": "Rules-based multilateral governance is currently under severe pressure, which some see as reason for alarm and others as ground for rejoicing. To investigate conflicting claims on the causal impact of the rules-based multilateral architecture on peace, we assemble a novel global dataset of international treaties covering the years 1805-2014. We draw on exogenous variation from the heterogeneous impact of global shifts in the frequency of international treaties and in regional networks. We find that exogenous surges in multilateralism foster peace in asymmetric dyads, protecting small countries",
+      "source_url": "https://cepr.org/publications/dp22341",
+      "doi": "",
+      "aliases": [
+        "cepr:22341"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22341"
+        }
+      ],
+      "id": "p_0d143618b0584b",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22323 Hedging Risk May Not Hedge Uncertainty: The Case of Venture Capital",
+      "authors": [
+        "Paolo Fulghieri, David Dicks"
+      ],
+      "abstract": "Investors selecting the composition of their portfolios face both risk and (\"Knightian\") uncertainty. In this paper we study the effect of risk and uncertainty on venture capital investment. While risk concerns penalize intra-industry concentration due to correlated shocks, we argue that the structural constraints governing uncertainty can make focused portfolios the superior hedge against uncertainty. We show that focusing investment allows the VCs to hedge industry-specific uncertainty, even though investment within industry has inferior risk diversification. In addition, in industries with ",
+      "source_url": "https://cepr.org/publications/dp22323",
+      "doi": "",
+      "aliases": [
+        "cepr:22323"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22323"
+        }
+      ],
+      "id": "p_e6ef07078d684a",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22329 Beyond the Mandate: Personal Risk Preferences and Fund Risk-Taking",
+      "authors": [
+        "Gianpaolo Parise, Kim Peijnenburg"
+      ],
+      "abstract": "We examine whether fund managers’ personal risk preferences are reflected in the portfolios they hold, even when mandates and benchmarks are designed to constrain managerial discretion. We proxy for risk tolerance by tracing U.S.-born managers’ ancestry through historical records and linking it to experimentally validated preference measures. Exploiting within-fund manager turnover, we find that more risk-tolerant managers hold riskier portfolios. Yet they earn lower risk-adjusted returns. The effect is larger for managers personally exposed to risk through large stakes in their own fund or fu",
+      "source_url": "https://cepr.org/publications/dp22329",
+      "doi": "",
+      "aliases": [
+        "cepr:22329"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22329"
+        }
+      ],
+      "id": "p_88ceba6ffa3f90",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22320 The Deposit Demand Channel of Quantitative Easing",
+      "authors": [
+        "Ragnar Juelsrud, Kjetil Stiansen, Plamen Nenov, Olav Syrstad"
+      ],
+      "abstract": "We study how quantitative easing (QE) affects bank lending through a deposit demand channel. When the central bank buys Treasuries from a non-bank seller, the seller’s bank receives central bank reserves and credits the seller with a new deposit, so both sides of its balance sheet expand. Banks differ in how much of this settlement activity they intermediate, and therefore in how much of the new deposits they receive. We exploit this heterogeneity in a shift-share design that combines pre-period income from securities brokerage services, as the cross-sectional exposure, with residualized chang",
+      "source_url": "https://cepr.org/publications/dp22320",
+      "doi": "",
+      "aliases": [
+        "cepr:22320"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22320"
+        }
+      ],
+      "id": "p_cf30b361920e39",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22325 The Inefficient Markets Hypothesis: A Theory of Casino Capitalism",
+      "authors": [
+        "Christian Hellwig"
+      ],
+      "abstract": "I develop a general equilibrium model of investment and equity markets in which departures from the Efficient Markets Hypothesis generate “Casino Capitalism”: time-inconsistent, short-termist firm decisions, firm-level over-investment coupled with inefficient liquidation of positive-NPV projects, and aggregate under-investment with depressed stock prices and distorted savings. These distortions arise even if all investors are fully rational and forward-looking. At the firm level, the wedge between market-implied and fundamental returns causes an endogenous preference reversal that renders the ",
+      "source_url": "https://cepr.org/publications/dp22325",
+      "doi": "",
+      "aliases": [
+        "cepr:22325"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22325"
+        }
+      ],
+      "id": "p_0e408e99c1a6ae",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22340 The Equilibrium Effects of Automatic Enrollment in Health Insurance",
+      "authors": [
+        "Giancarlo Buitrago, Paul Rodríguez-Lesmes, Natalia Serna, Marcos Vera-Hernández"
+      ],
+      "abstract": "This paper shows that automatic enrollment rules shape insurer competition and long-run equilibrium outcomes in health insurance markets. We evaluate several enrollment rules following the termination of Colombia's largest insurer, using an equilibrium model in which insurers compete on provider networks and consumers exhibit inertia and adverse selection. Reassigning consumers randomly to incumbent insurers in equal proportions raises social surplus and broadens both hospital and non-hospital networks while modestly increasing spending, because it induces healthy consumers to switch actively ",
+      "source_url": "https://cepr.org/publications/dp22340",
+      "doi": "",
+      "aliases": [
+        "cepr:22340"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22340"
+        }
+      ],
+      "id": "p_4fa8829103d8cf",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22339 Fertility and Growth: Past, Present, and Future",
+      "authors": [
+        "Michèle Tertilt, Minki Kim, Tom Vogl"
+      ],
+      "abstract": "Why did economists once see high birth rates as an obstacle to development and now worry that low birth rates threaten prosperity? The reversal tracks three themes that research on fertility and economic growth has emphasized over time. Early work focused on the demographic transition, in which fewer children mean more human capital and higher income per person. Attention then turned to women, as scholars and policymakers stressed their role in development and fertility decline. Most recently, the view that people produce ideas has turned population decline into a threat to growth, suggesting ",
+      "source_url": "https://cepr.org/publications/dp22339",
+      "doi": "",
+      "aliases": [
+        "cepr:22339"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22339"
+        }
+      ],
+      "id": "p_4198066d09970d",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22321 How Large Is Private Debt in Europe? Narrow and Broad Definitions and the Reporting Gap",
+      "authors": [
+        "Sascha Steffen"
+      ],
+      "abstract": "Public estimates of the size of private debt in Europe range from about €100 billion to more than $650 billion. I show that the dispersion follows from three choices that each figure makes: whose ``Europe'' it measures (the manager's, the fund's domicile, the investor's or the borrower's), which lending it counts, and which measure it uses. For one stated case, corporate direct lending to European borrowers including the UK, I estimate about €300--400 billion of deployed loans at the end of 2025 and about €400--500 billion of lending capacity including dry powder. Global figures of $30--40 tri",
+      "source_url": "https://cepr.org/publications/dp22321",
+      "doi": "",
+      "aliases": [
+        "cepr:22321"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22321"
+        }
+      ],
+      "id": "p_3a9e1862f8ba58",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22336 How Capital Can Increase the Efficiency of Production",
+      "authors": [
+        "Kate Orkin, Paul Brimble, Rob Garlick"
+      ],
+      "abstract": "We experimentally study the interaction between two canonical barriers to economic development: limited capital and market frictions. In rural Kenya, market frictions distort households’ production and consumption decisions. Large unconditional cash transfers allow households to alleviate these distortions, raise capital use and capital intensity, raise labour productivity and labour supply, and ultimately increase the efficiency of their production. These specific patterns are more consistent with frictional capital and labour markets than alternative explanations. Capital injections for hous",
+      "source_url": "https://cepr.org/publications/dp22336",
+      "doi": "",
+      "aliases": [
+        "cepr:22336"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22336"
+        }
+      ],
+      "id": "p_ea21690a5f4e77",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22333 Cross-asset Risk Allocation of Dealer Banks",
+      "authors": [
+        "Wenxin Du, Falk Bräuning, Hillary Stein"
+      ],
+      "abstract": "We study the interrelation between trading desk risk limits and asset market dynam- ics across multiple asset classes. We first show that desk limits respond endogenously to risk-adjusted intermediation income. We then document significant spillovers between the limits of different asset classes, using a causal identification scheme that hinges on exogenous desk closures and associated loss in intermediation capacity. In response to idiosyncratic desk closures, remaining desks in a given asset market experience higher trading margins, and banks increase trading limits in these assets, but the ",
+      "source_url": "https://cepr.org/publications/dp22333",
+      "doi": "",
+      "aliases": [
+        "cepr:22333"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22333"
+        }
+      ],
+      "id": "p_cf46003a377508",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22338 Is Altruism Futile? Altruistic Career Choices in General Equilibrium",
+      "authors": [
+        "Martin Mattsson"
+      ],
+      "abstract": "When choosing a career, many people care not only about income but also about contributing to a better world. This paper studies such altruistic preferences in general equilibrium. Firms differ in the negative externalities they generate, and some altruistic workers internalize these externalities when choosing where to work. First, a futility result emerges: when labor is homogeneous and altruists are few, avoidance of high-externality firms has no effect on outcomes, because every altruist who leaves such a firm is replaced by a non-altruistic worker. This futility breaks as the model is ext",
+      "source_url": "https://cepr.org/publications/dp22338",
+      "doi": "",
+      "aliases": [
+        "cepr:22338"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22338"
+        }
+      ],
+      "id": "p_89e4763db3fa07",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Lending by Servicing: Monetary Policy Transmission through Shadow Banks",
+      "authors": [
+        "Isha Agarwal",
+        "Malin Hu",
+        "Raluca A Roman",
+        "Keling Zheng"
+      ],
+      "abstract": "Abstract We propose a new conceptual framework for monetary policy transmission through shadow banks that highlights the role of mortgage servicing. Mortgage servicing acts as a natural hedge against interest rate shocks: higher rates reduce prepayments, increasing the collateral value of servicing assets and servicing cash flow. Shadow banks with greater servicing exposure can therefore obtain more funding and sustain lending following monetary tightening. This channel is weaker for traditional banks due to their reliance on deposit funding and the capital charge on servicing assets. Our esti",
+      "source_url": "https://doi.org/10.1093/rfs/hhag111",
+      "doi": "10.1093/rfs/hhag111",
+      "aliases": [
+        "doi:10.1093/rfs/hhag111"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "rfs",
+          "name": "The Review of Financial Studies",
+          "url": "https://doi.org/10.1093/rfs/hhag111"
+        }
+      ],
+      "id": "p_e7c8e21a276666",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "rfs"
+        }
+      ]
+    },
+    {
+      "title": "Investigating Instruments with Meta-Regressions",
+      "authors": [
+        "N. Aaron Pancost",
+        "Garrett Schaller"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1017/s0022109026103652",
+      "doi": "10.1017/s0022109026103652",
+      "aliases": [
+        "doi:10.1017/s0022109026103652"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jfqa",
+          "name": "Journal of Financial and Quantitative Analysis",
+          "url": "https://doi.org/10.1017/s0022109026103652"
+        }
+      ],
+      "id": "p_113c027454cf97",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "jfqa"
+        }
+      ]
+    },
+    {
+      "title": "Switchback Experiments Under Geometric Mixing",
+      "authors": [
+        "Yuchen Hu",
+        "Stefan Wager"
+      ],
+      "abstract": "The switchback is an experimental design that measures treatment effects by repeatedly turning an intervention on and off for a whole system. Switchback experiments are a robust way to overcome cross-unit spillover effects; however, they are vulnerable to bias from temporal carryovers. In this paper, we consider properties of switchback experiments in Markovian systems that mix at a geometric rate. We find that, in this setting, standard switchback designs suffer considerably from carryover bias: their estimation error decays as [Formula: see text] in terms of the experiment horizon T, whereas",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.05538",
+      "doi": "10.1287/mnsc.2024.05538",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.05538"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "journal",
+      "discipline": "methods",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.05538"
+        }
+      ],
+      "id": "p_e01886bd6919e8",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Revisiting the Cause of Algorithm Aversion: Algorithm Feedback Asymmetry in the Field and Lab",
+      "authors": [
+        "Wilson Lin",
+        "Song-Hee Kim",
+        "Jordan Tong"
+      ],
+      "abstract": "Algorithm aversion captures the idea that people may avoid algorithms even when the algorithm generally performs better than oneself. Other authors have theorized and presented experimental evidence that a cause of algorithm aversion is algorithm feedback asymmetry: People lose confidence in algorithms more quickly than in themselves after seeing them make the same mistake. We interpret and test this hypothesis using field data from more than 221,000 insulin-dosing decisions and fail to find support for it, with suggestive evidence instead in the opposite direction: Patients decrease algorithm",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.01338",
+      "doi": "10.1287/mnsc.2025.01338",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.01338"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.01338"
+        }
+      ],
+      "id": "p_e1bf97c27d0a22",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Does Knowledge Protection Spur Common Ownership?",
+      "authors": [
+        "Jiaying Li",
+        "Jiajun Tao"
+      ],
+      "abstract": "This paper examines whether the quest for information sharing drives the rise in common ownership. Our empirical setting exploits a state-level trade secret protection law that creates information frictions by restricting the mobility of knowledgeable workers across firms. Using a difference-in-differences framework, we find that these information frictions significantly increase common ownership, particularly in industries with greater human capital dependence, employee mobility, and technology spillover potential. The effect is driven predominantly by long-term and active investors, who have",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.00184",
+      "doi": "10.1287/mnsc.2025.00184",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.00184"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.00184"
+        }
+      ],
+      "id": "p_0f54ef638869fd",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Innovating like China: A Historical Perspective on National Development and the Dynamics of Technical Talent",
+      "authors": [
+        "Ling Huang",
+        "Dongmin Kong",
+        "Zhiyang Lin"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103996",
+      "doi": "10.1016/j.jdeveco.2026.103996",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103996"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103996"
+        }
+      ],
+      "id": "p_e15de1829b1d24",
+      "discovered_at": "2026-12-22",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-22",
+          "source_id": "jde"
+        }
+      ]
+    },
     {
       "title": "DP22317 Firm-to-Firm Financial Linkages and Dollar Risk Transmission",
       "authors": [
