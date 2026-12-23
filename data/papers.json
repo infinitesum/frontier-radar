@@ -1,8 +1,199 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-22T07:41:47+00:00",
+  "updated_at": "2026-12-23T07:27:09+00:00",
   "papers": [
+    {
+      "title": "DP22345 Skill Scarcity and the Price of Artificial Intelligence",
+      "authors": [
+        "Francesco Amodio"
+      ],
+      "abstract": "Can generative AI alleviate skill shortages in developing countries? Suppose AI allows less-skilled workers to perform tasks otherwise assigned to college graduates. At a given less-skilled wage, a higher college wage premium raises firms’ willingness to pay for AI. Yet in poorer countries, skilled labor is expensive in relative terms but cheap in absolute terms. Across 164 countries, subscription prices vary little in dollars but substantially in purchasing power and hours of skilled labor. Holding less-skilled hours fixed, the productivity gain required to cover the fee is nearly twelve time",
+      "source_url": "https://cepr.org/publications/dp22345",
+      "doi": "",
+      "aliases": [
+        "cepr:22345"
+      ],
+      "first_public_date": "2026-12-22",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22345"
+        }
+      ],
+      "id": "p_1297f3e26f16cb",
+      "discovered_at": "2026-12-23",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-23",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22346 Mainstreaming Tokenized Finance: How Money Market Funds are Going Digital",
+      "authors": [
+        "Matteo Aquilina, Alfred Lehar, Federico Ravenna, lorenzo Schönleber"
+      ],
+      "abstract": "Tokenized money market funds (TMMFs) are blockchain-native claims on conventional funds, combining on-chain settlement with off-chain short-term safe assets. We study their role in digital finance using wallet-level data on the TMMF and stablecoin holdings of about 2,100 wallets. Following identified negative shocks to cryptocurrency markets, TMMF holdings rise within wallets, while stablecoin balances show no persistent response. Stablecoin positions are held for much shorter periods than TMMF positions and turn over faster after shocks, consistent with their role as a medium of exchange. TMM",
+      "source_url": "https://cepr.org/publications/dp22346",
+      "doi": "",
+      "aliases": [
+        "cepr:22346"
+      ],
+      "first_public_date": "2026-12-22",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22346"
+        }
+      ],
+      "id": "p_3c2d3d914e9ea3",
+      "discovered_at": "2026-12-23",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-23",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Employee Health and Firm Performance",
+      "authors": [
+        "Daniel A. Rettl",
+        "Alexander Schandlbauer",
+        "Mircea Trandafir"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1017/s0022109026103639",
+      "doi": "10.1017/s0022109026103639",
+      "aliases": [
+        "doi:10.1017/s0022109026103639"
+      ],
+      "first_public_date": "2026-12-22",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jfqa",
+          "name": "Journal of Financial and Quantitative Analysis",
+          "url": "https://doi.org/10.1017/s0022109026103639"
+        }
+      ],
+      "id": "p_2d16d65b749ff7",
+      "discovered_at": "2026-12-23",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-23",
+          "source_id": "jfqa"
+        }
+      ]
+    },
+    {
+      "title": "Precautionary Mismatch",
+      "authors": [
+        "Jincheng (Eric) Huang",
+        "Xincheng Qiu"
+      ],
+      "abstract": "Abstract We document that poorer workers are more mismatched with their jobs. We develop a model with two-sided heterogeneity, search frictions, and incomplete markets, in which precautionary motives lead poor workers to exit unemployment faster by accepting a wider range of jobs—precautionary mismatch. Calibrating the model to the US economy, we find that mismatch lowers aggregate labor productivity by about 3%, of which precautionary mismatch accounts for roughly one-fifth.",
+      "source_url": "https://doi.org/10.1093/restud/rdag143",
+      "doi": "10.1093/restud/rdag143",
+      "aliases": [
+        "doi:10.1093/restud/rdag143"
+      ],
+      "first_public_date": "2026-12-22",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "restud",
+          "name": "The Review of Economic Studies",
+          "url": "https://doi.org/10.1093/restud/rdag143"
+        }
+      ],
+      "id": "p_3dd1bbd61f0c4f",
+      "discovered_at": "2026-12-23",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-23",
+          "source_id": "restud"
+        }
+      ]
+    },
+    {
+      "title": "Bad News Bankers: Evidence from Pre‐1914 Sovereign Debt Markets on Monitor Reputation and Contagion",
+      "authors": [
+        "SASHA INDARTE"
+      ],
+      "abstract": "ABSTRACT Financial institutions facilitate access to financing not only by providing funding, but also by acting as monitors of securities issuers. When an issuer's default damages the reputation of its monitor, contagion may spread to other securities sharing the same monitor. This paper empirically documents that shared monitors can be an important source of contagion. Exploiting features of early sovereign bond markets (where underwriters acted as monitors of sovereigns) and new bond‐level data on defaults and prices, I find significant contagion: There is an additional 43% pass‐through of ",
+      "source_url": "https://doi.org/10.1111/jofi.70111",
+      "doi": "10.1111/jofi.70111",
+      "aliases": [
+        "doi:10.1111/jofi.70111"
+      ],
+      "first_public_date": "2026-12-21",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "jf",
+          "name": "The Journal of Finance",
+          "url": "https://doi.org/10.1111/jofi.70111"
+        }
+      ],
+      "id": "p_7f205089d1a7ed",
+      "discovered_at": "2026-12-23",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-23",
+          "source_id": "jf"
+        }
+      ]
+    },
+    {
+      "title": "Adoption of Credence Technologies: Experimental Evidence from Kenya",
+      "authors": [
+        "Nina Jovanovic",
+        "Jacob Ricker-Gilbert",
+        "Jonathan Bauchet"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103991",
+      "doi": "10.1016/j.jdeveco.2026.103991",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103991"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103991"
+        }
+      ],
+      "id": "p_a50f738648d42a",
+      "discovered_at": "2026-12-23",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-23",
+          "source_id": "jde"
+        }
+      ]
+    },
     {
       "title": "Investor activism and the green transition",
       "authors": [
