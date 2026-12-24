@@ -1,8 +1,850 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-23T07:27:09+00:00",
+  "updated_at": "2026-12-24T07:36:36+00:00",
   "papers": [
+    {
+      "title": "Forward-Looking Labor Supply Responses to Changes in Pension Wealth: Evidence from Germany",
+      "authors": [
+        "Elisabeth Artmann",
+        "Nicola Fuchs-Schündeln",
+        "Giulia Giupponi"
+      ],
+      "abstract": "We provide new evidence of forward-looking labor supply responses to changes in pension wealth. We exploit a 2014 German reform that increased pension wealth for mothers by an average of 4.4 percent per child born before January 1, 1992. Using administrative data on the universe of working histories, we implement a difference-in-differences design comparing women who had their first child before versus after January 1, 1992. We document significant reductions in labor earnings, driven by intensive margin responses. Our estimates imply that, on average, an extra euro of pension wealth reduces u",
+      "source_url": "https://doi.org/10.1257/app.20240822",
+      "doi": "10.1257/app.20240822",
+      "aliases": [
+        "doi:10.1257/app.20240822"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "aej-applied",
+          "name": "American Economic Journal: Applied Economics",
+          "url": "https://doi.org/10.1257/app.20240822"
+        }
+      ],
+      "id": "p_cd18957a147dff",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "aej-applied"
+        }
+      ]
+    },
+    {
+      "title": "Quantifying the Role of Firms in Intergenerational Mobility",
+      "authors": [
+        "Caue Dobbin",
+        "Tom Zohar"
+      ],
+      "abstract": "We quantify the role of firms in intergenerational mobility using administrative data from Israel. We decompose the IGE into an individual IGE and a firm IGE using an AKM framework. The firm IGE — reflecting the sorting of children from higher-income families into better-paying firms — accounts for 23 percent of the IGE. We then explore underlying mechanisms. While skill transmission explains part of the firm IGE, roughly half cannot be accounted for by skill differences. Moreover, sector-level sorting explains a large share of the firm IGE, indicating that structural barriers across sectors —",
+      "source_url": "https://doi.org/10.1257/app.20240450",
+      "doi": "10.1257/app.20240450",
+      "aliases": [
+        "doi:10.1257/app.20240450"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aej-applied",
+          "name": "American Economic Journal: Applied Economics",
+          "url": "https://doi.org/10.1257/app.20240450"
+        }
+      ],
+      "id": "p_85d8b93c2b1b3e",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "aej-applied"
+        }
+      ]
+    },
+    {
+      "title": "Who Knows? Information Access and Endogenous Network Formation",
+      "authors": [
+        "Laura Derksen",
+        "Pedro C. L. Souza"
+      ],
+      "abstract": "Networks play a key role in information diffusion, yet the impact of information on network formation is not well understood. We conducted a randomized experiment in Malawian boarding secondary schools, providing one-fifth of students with exclusive access to an online information source. Using a complete panel of detailed network data, we show that changes in information access affect network structure, as students form and maintain strategic links. At the endline, treated students are more well-connected than control students. We calibrate and simulate a model of strategic network formation ",
+      "source_url": "https://doi.org/10.1257/app.20230126",
+      "doi": "10.1257/app.20230126",
+      "aliases": [
+        "doi:10.1257/app.20230126"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "methods",
+      "sources": [
+        {
+          "id": "aej-applied",
+          "name": "American Economic Journal: Applied Economics",
+          "url": "https://doi.org/10.1257/app.20230126"
+        }
+      ],
+      "id": "p_4648d9a32bdf97",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "aej-applied"
+        }
+      ]
+    },
+    {
+      "title": "Scars of War: The Legacy of WWI Deaths on Civic Capital and Combat Motivation",
+      "authors": [
+        "Felipe Carozzi",
+        "Edward Pinchbeck",
+        "Luca Repetto"
+      ],
+      "abstract": "We study how the legacy of WWI deaths affected British communities and the next generation of soldiers. Our IV estimates show that servicemen from localities that suffered heavier losses in WWI were considerably more likely to die or win gallantry medals in WW II. To contextualize these findings, we show that the mortality shock increased communities’ interwar civic capital, as demonstrated by the creation of war memorials, veterans’ associations, and charities, and by increases in prosocial participation. Our results highlight the importance of past conflicts in fostering prosocial behaviors ",
+      "source_url": "https://doi.org/10.1257/app.20250070",
+      "doi": "10.1257/app.20250070",
+      "aliases": [
+        "doi:10.1257/app.20250070"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aej-applied",
+          "name": "American Economic Journal: Applied Economics",
+          "url": "https://doi.org/10.1257/app.20250070"
+        }
+      ],
+      "id": "p_56e2a78f109fbf",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "aej-applied"
+        }
+      ]
+    },
+    {
+      "title": "The Geography of Child Penalties and Gender Norms: A Pseudo-Event Study Approach",
+      "authors": [
+        "Henrik Kleven"
+      ],
+      "abstract": "This paper develops a pseudo-event study approach for estimating child penalties using cross-sectional data. The approach produces estimates that align closely with those obtained from true event studies using panel data and is statistically more precise. This allows for providing more granular evidence and for studying mechanisms. The paper presents a detailed investigation of the variation in child penalties across time, geography, and demographic/cultural groups in the United States. There is large variation in these dimensions. Using a variety of approaches—including epidemiological studie",
+      "source_url": "https://doi.org/10.1257/app.20240026",
+      "doi": "10.1257/app.20240026",
+      "aliases": [
+        "doi:10.1257/app.20240026"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aej-applied",
+          "name": "American Economic Journal: Applied Economics",
+          "url": "https://doi.org/10.1257/app.20240026"
+        }
+      ],
+      "id": "p_1d802152d33ee7",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "aej-applied"
+        }
+      ]
+    },
+    {
+      "title": "Time Is Not Money: An Experiment with Community Contribution Requirements in Cash and Labor",
+      "authors": [
+        "Serena Cocciolo",
+        "Selene Ghisolfi",
+        "Md. Ahasan Habib",
+        "Anna Tompsett"
+      ],
+      "abstract": "Community contribution requirements are a ubiquitous but understudied feature of projects to provide local public goods in developing countries. A randomized experiment in rural Bangladesh shows that cash contribution requirements strongly reduce the take-up and impact of safe drinking water infrastructure projects, compared to a contribution waiver. Labor contribution requirements do not, despite having similar value when priced at the market wage, because most households value their time below the market wage and labor contributions appear less costly to coordinate. Neither contribution requ",
+      "source_url": "https://doi.org/10.1257/app.20240041",
+      "doi": "10.1257/app.20240041",
+      "aliases": [
+        "doi:10.1257/app.20240041"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "aej-applied",
+          "name": "American Economic Journal: Applied Economics",
+          "url": "https://doi.org/10.1257/app.20240041"
+        }
+      ],
+      "id": "p_1da3593ff357ac",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "aej-applied"
+        }
+      ]
+    },
+    {
+      "title": "Class Disparities and Discrimination in Traffic Stops and Searches",
+      "authors": [
+        "Benjamin Feigenberg",
+        "Conrad Miller"
+      ],
+      "abstract": "We examine class disparities in Texas Highway Patrol traffic stops and searches. Low-income motorists are searched more often, found with contraband less often when searched, and stopped more often for infractions associated with pretext stops. We measure class discrimination in searches per potential stop, using motorists stopped in multiple vehicles conveying different class signals. In low-status vehicles, the same motorists are searched more often, and evidence suggests they are also stopped more often. Contraband yield from marginal searches induced by low-status vehicles is higher for hi",
+      "source_url": "https://doi.org/10.1257/app.20250397",
+      "doi": "10.1257/app.20250397",
+      "aliases": [
+        "doi:10.1257/app.20250397"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aej-applied",
+          "name": "American Economic Journal: Applied Economics",
+          "url": "https://doi.org/10.1257/app.20250397"
+        }
+      ],
+      "id": "p_840974fce4f468",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "aej-applied"
+        }
+      ]
+    },
+    {
+      "title": "Development Effects of Electrification: Evidence from the Topographic Placement of Hydropower Plants in Brazil: Reply",
+      "authors": [
+        "Molly Lipscomb",
+        "Ahmed Mushfiq Mobarak",
+        "Tania Barham",
+        "Dimitri Szerman"
+      ],
+      "abstract": "We update the results of Lipscomb, Mobarak, and Barham (2013) to improve the stability of the instrument, to reconcile differences in definitions of the Amazon used in controls, and to update the standard errors based on the Lee, McCrary, Moreira, and Porter (2022) procedure. We show that the instrument remains strong in the revised specification. The impact of electricity access is positive and important in magnitude though smaller and less precisely estimated than originally estimated in Lipscomb, Mobarak, and Barham (2013). (JEL H54, L94, O11, O13, Q41, Q43).",
+      "source_url": "https://doi.org/10.1257/app.20240791",
+      "doi": "10.1257/app.20240791",
+      "aliases": [
+        "doi:10.1257/app.20240791"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aej-applied",
+          "name": "American Economic Journal: Applied Economics",
+          "url": "https://doi.org/10.1257/app.20240791"
+        }
+      ],
+      "id": "p_5caefd1317368c",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "aej-applied"
+        }
+      ]
+    },
+    {
+      "title": "Willingness to Pay for Workplace Amenities",
+      "authors": [
+        "Massimo Anelli",
+        "Felix Koenig"
+      ],
+      "abstract": "We develop a revealed preference approach to measure the value of workplace amenities by analyzing how variation in nonwage job attributes affects excess mass in the earnings distribution at budget discontinuities. The approach formalizes the idea that workers respond less to monetary incentives when amenities constitute a larger share of total compensation. Applying this method to workplace safety during COVID-19 waves, we find that workers are willing to sacrifice 9 percent of their earnings to reduce weekly fatality risks by 1 in 100,000. The findings suggest that conventional hedonic regre",
+      "source_url": "https://doi.org/10.1257/app.20250146",
+      "doi": "10.1257/app.20250146",
+      "aliases": [
+        "doi:10.1257/app.20250146"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "aej-applied",
+          "name": "American Economic Journal: Applied Economics",
+          "url": "https://doi.org/10.1257/app.20250146"
+        }
+      ],
+      "id": "p_fae11fda81fca2",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "aej-applied"
+        }
+      ]
+    },
+    {
+      "title": "There Goes the Neighborhood? The Local Impacts of State Policies That Override Municipal Zoning",
+      "authors": [
+        "Hector Blanco",
+        "Noémie Sportiche"
+      ],
+      "abstract": "Zoning regulations drive rising regional housing costs and residential segregation in the United States. In response, governments are passing laws to override local regulations that limit housing density, despite entrenched opposition from incumbent residents. We study how residents living near housing permitted under one such law, Massachusetts’s Chapter 40B, are affected by and respond to this new, denser housing. Exploiting hyperlocal variation in proximity to 40B developments, we find that the average development does not affect these residents’ property values (95 percent CI: [−0.4%, 2.4%",
+      "source_url": "https://doi.org/10.1257/app.20250044",
+      "doi": "10.1257/app.20250044",
+      "aliases": [
+        "doi:10.1257/app.20250044"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "aej-applied",
+          "name": "American Economic Journal: Applied Economics",
+          "url": "https://doi.org/10.1257/app.20250044"
+        }
+      ],
+      "id": "p_d8bf5ab88daabf",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "aej-applied"
+        }
+      ]
+    },
+    {
+      "title": "Development Effects of Electrification: Evidence from the Topographic Placement of Hydropower Plants in Brazil: Comment",
+      "authors": [
+        "Jörg Ankel-Peters",
+        "Gunther Bensch",
+        "Colin Vance"
+      ],
+      "abstract": "Lipscomb, Mobarak, and Barham (2013) document large positive effects of electrification in Brazil due to broad-based improvements in labor productivity. They instrument electrification by simulating a hypothetical power grid rollout driven solely by geographic factors. Their estimates are not robust to repeated runs of the simulation, which in most cases lead to weak instruments. Furthermore, removing coding errors turns the main outcomes and most originally identified mechanisms statistically insignificant in most of the repeated runs, even when using a specification proposed in a corrigendum",
+      "source_url": "https://doi.org/10.1257/app.20230048",
+      "doi": "10.1257/app.20230048",
+      "aliases": [
+        "doi:10.1257/app.20230048"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "aej-applied",
+          "name": "American Economic Journal: Applied Economics",
+          "url": "https://doi.org/10.1257/app.20230048"
+        }
+      ],
+      "id": "p_08daf59aafd523",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "aej-applied"
+        }
+      ]
+    },
+    {
+      "title": "Luck of the Draw: The Causal Effect of Physicians on Birth Outcomes",
+      "authors": [
+        "Christian Posso",
+        "Jorge Tamayo",
+        "Arlen Guarin",
+        "Estefanía Saravia"
+      ],
+      "abstract": "This paper studies whether more-skilled physicians improve birth outcomes. We exploit a natural experiment in Colombia where newly graduated physicians were randomly assigned to Local Health Centers (LHCs), to estimate the causal effect of being treated by a more-skilled physician — measured using medical graduation exam scores—on newborn health. We find that mothers treated at LHCs assigned physicians with exam scores one standard deviation higher were 9.14 percent less likely to give birth to an unhealthy newborn. Suggestive evidence indicates that more-skilled physicians achieve these resul",
+      "source_url": "https://doi.org/10.1257/app.20240092",
+      "doi": "10.1257/app.20240092",
+      "aliases": [
+        "doi:10.1257/app.20240092"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aej-applied",
+          "name": "American Economic Journal: Applied Economics",
+          "url": "https://doi.org/10.1257/app.20240092"
+        }
+      ],
+      "id": "p_0451ee51bbd1a2",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "aej-applied"
+        }
+      ]
+    },
+    {
+      "title": "Landing on Water: Air Interdiction, Drug-Trafficking Displacement, and Violence in the Brazilian Amazon",
+      "authors": [
+        "Leila Pereira",
+        "Rafael Pucci",
+        "Rodrigo R. Soares"
+      ],
+      "abstract": "We study a force-down/shoot-down intervention in Brazil that led cocaine traffickers to shift from air to river routes. Using data on cocaine production, homicides, and the network of rivers in the Amazon, we provide evidence that violence increased in municipalities along river routes originating from Andean producing countries after the policy. We also show that, during the same period, violence in these municipalities became more responsive to cocaine production in origin countries. We document an instance of crime displacement over the three-dimensional space, involving sophisticated adapt",
+      "source_url": "https://doi.org/10.1257/app.20240737",
+      "doi": "10.1257/app.20240737",
+      "aliases": [
+        "doi:10.1257/app.20240737"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aej-applied",
+          "name": "American Economic Journal: Applied Economics",
+          "url": "https://doi.org/10.1257/app.20240737"
+        }
+      ],
+      "id": "p_6ef5811cabf004",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "aej-applied"
+        }
+      ]
+    },
+    {
+      "title": "Incentives, targeting and the demand for prevention: Experimental evidence in El Salvador",
+      "authors": [
+        "Mylène Lagarde",
+        "Carlos Riumallo-Herl"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jpubeco.2026.105851",
+      "doi": "10.1016/j.jpubeco.2026.105851",
+      "aliases": [
+        "doi:10.1016/j.jpubeco.2026.105851"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jpub",
+          "name": "Journal of Public Economics",
+          "url": "https://doi.org/10.1016/j.jpubeco.2026.105851"
+        }
+      ],
+      "id": "p_b9fa4c777f89a6",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "jpub"
+        }
+      ]
+    },
+    {
+      "title": "Migration and tax policy: Evidence across population groups",
+      "authors": [
+        "Salla Kalin",
+        "Ilpo Kauppinen",
+        "Kaisa Kotakorpi",
+        "Jukka Pirttilä"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jpubeco.2026.105849",
+      "doi": "10.1016/j.jpubeco.2026.105849",
+      "aliases": [
+        "doi:10.1016/j.jpubeco.2026.105849"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "jpub",
+          "name": "Journal of Public Economics",
+          "url": "https://doi.org/10.1016/j.jpubeco.2026.105849"
+        }
+      ],
+      "id": "p_9e7273719b55f2",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "jpub"
+        }
+      ]
+    },
+    {
+      "title": "Programmatic demobilization: Evidence from a field experiment in a referendum campaign",
+      "authors": [
+        "Vincenzo Galasso",
+        "Massimo Morelli",
+        "Tommaso Nannicini",
+        "Piero Stanig"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jpubeco.2026.105847",
+      "doi": "10.1016/j.jpubeco.2026.105847",
+      "aliases": [
+        "doi:10.1016/j.jpubeco.2026.105847"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jpub",
+          "name": "Journal of Public Economics",
+          "url": "https://doi.org/10.1016/j.jpubeco.2026.105847"
+        }
+      ],
+      "id": "p_1f987d474b06cb",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "jpub"
+        }
+      ]
+    },
+    {
+      "title": "DP22349 War Accounting",
+      "authors": [
+        "Gernot Müller, Willi Mutschler"
+      ],
+      "abstract": "Wars are economic disasters and their adverse effects spill over to non-belligerent countries. We perform a \"war accounting\" exercise in an international business cycle model in which war manifests itself through several wedges. We quantify their role by matching the evidence for the war site documented by Federle et al. (2026a) and validate the model against evidence on spillovers. In the war site, declining productivity drives the initial contraction, while lower labor supply, capital destruction, and trade disruptions contribute to its persistence. In non-belligerent countries, by contrast,",
+      "source_url": "https://cepr.org/publications/dp22349",
+      "doi": "",
+      "aliases": [
+        "cepr:22349"
+      ],
+      "first_public_date": "2026-12-23",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22349"
+        }
+      ],
+      "id": "p_ea9b6a05d620f6",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22348 Scoring Auctions with Price Exposure",
+      "authors": [
+        "Natalia Fabra, Gerard Llobet"
+      ],
+      "abstract": "We study the design of procurement auctions when firms differ both in their cost and in the value they can generate, and this value is realized through market prices only after the contract is signed. The principal can offer a menu of contracts, each specifying a technology, a score and a degree of price exposure, i.e., the share of realized market revenue passed on to the winning firm. Exposure improves selection, because it allows high-value firms to bid more aggressively, but it is costly when price risk cannot be hedged. Without exposure, a scoring auction implements the efficient technolo",
+      "source_url": "https://cepr.org/publications/dp22348",
+      "doi": "",
+      "aliases": [
+        "cepr:22348"
+      ],
+      "first_public_date": "2026-12-23",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22348"
+        }
+      ],
+      "id": "p_452411a4ee5b4d",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22350 Overlapping Geopolitical Shocks:  Monetary Policy in the Fog of War",
+      "authors": [
+        "Simone Ferretti, Vivien Lewis, Yves Schüler"
+      ],
+      "abstract": "Geopolitical shocks are disinflationary when they act as demand shocks and inflationary when they act as supply shocks. Using a large language model, we construct news-based demand and supply geopolitical risk (GPR) indices for the euro area. We show that geopolitical events often generate overlapping demand- and supply-side pressures with offsetting effects on inflation, so even large GPR shocks may generate only moderate interest rate responses. We also find an asymmetry: supply shocks are consistently followed by rising demand-side pressures, but not vice versa. Overall, this complicates th",
+      "source_url": "https://cepr.org/publications/dp22350",
+      "doi": "",
+      "aliases": [
+        "cepr:22350"
+      ],
+      "first_public_date": "2026-12-23",
+      "stage": "working-paper",
+      "discipline": "macro",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22350"
+        }
+      ],
+      "id": "p_10457592b382c7",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22347 The Anatomy of Anticompetitive Agreements",
+      "authors": [
+        "Guillem Gordo i Bach, Flavio Toxvaerd, Haokai Zhang"
+      ],
+      "abstract": "How are anticompetitive agreements actually organised?Authorities and courts describe how cartels worked, yet little of this evidence exists as structured data. We use large language models to extract 26,799 statements about 205 arrangements from 135 European Commission cartel decisions adopted between 1996 and 2025. We release the dataset and passage references for other researchers. Separating what firms agreed from what they did lets us redefine measures without rereading documents. Some interesting findings emerge from the exercise and the data. Where firms coordinated prices and divided c",
+      "source_url": "https://cepr.org/publications/dp22347",
+      "doi": "",
+      "aliases": [
+        "cepr:22347"
+      ],
+      "first_public_date": "2026-12-23",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22347"
+        }
+      ],
+      "id": "p_dd6a51d1f41e2c",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "How Tariffs Affect Trade Deficits",
+      "authors": [
+        "Iván Werning",
+        "Arnaud Costinot"
+      ],
+      "abstract": "Abstract We study the positive (not normative) effect of a permanent import tariff on trade deficits. We consider a two-period trade model with general preferences and technology. We first develop an aggregation result showing one can work with induced preferences over aggregate imports and exports. Our main results provide conditions under which tariffs are neutral as well as conditions under which they reduce deficits. A central theme is that the slope of the static Engel path for aggregate imports and exports is a key determinant of this dynamic question.",
+      "source_url": "https://doi.org/10.1093/qje/qjag065",
+      "doi": "10.1093/qje/qjag065",
+      "aliases": [
+        "doi:10.1093/qje/qjag065"
+      ],
+      "first_public_date": "2026-12-23",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "qje",
+          "name": "The Quarterly Journal of Economics",
+          "url": "https://doi.org/10.1093/qje/qjag065"
+        }
+      ],
+      "id": "p_5a1c4d84d2973a",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "qje"
+        }
+      ]
+    },
+    {
+      "title": "Why Are We Conscious? A Social Scientific Explanation",
+      "authors": [
+        "Chris Bidner",
+        "Patrick Francois"
+      ],
+      "abstract": "Abstract Despite much scholarly attention, we still have no satisfactory account of the function of consciousness, let alone an account of the specific conditions under which it will emerge via natural selection. Our theory provides such an account by turning away from the study of the neuroanatomy of individuals and toward the study of equilibrium incentives governing the interaction of individuals. We formalize the notion of consciousness and show how it can emerge under specific conditions, despite having no effect on production, because of its social role in the process of securing desirab",
+      "source_url": "https://doi.org/10.1093/qje/qjag066",
+      "doi": "10.1093/qje/qjag066",
+      "aliases": [
+        "doi:10.1093/qje/qjag066"
+      ],
+      "first_public_date": "2026-12-23",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "qje",
+          "name": "The Quarterly Journal of Economics",
+          "url": "https://doi.org/10.1093/qje/qjag066"
+        }
+      ],
+      "id": "p_5186b65b693294",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "qje"
+        }
+      ]
+    },
+    {
+      "title": "Inflation and Real Activity over the Business Cycle",
+      "authors": [
+        "Francesco Bianchi",
+        "Giovanni Nicoló",
+        "Dongho Song"
+      ],
+      "abstract": "Abstract We study the relation between inflation and real activity over the business cycle. We employ a Trend-Cycle VAR to control for low-frequency movements in inflation, unemployment, and growth that are pervasive in the post-WWII period. We show that cyclical fluctuations of inflation are related to cyclical movements in real activity and unemployment, in line with what is implied by the New Keynesian framework. We then discuss the reasons for which our results relying on a Trend-Cycle VAR differ from the findings of previous studies based on VAR analysis. We explain empirically and theore",
+      "source_url": "https://doi.org/10.1093/restud/rdag140",
+      "doi": "10.1093/restud/rdag140",
+      "aliases": [
+        "doi:10.1093/restud/rdag140"
+      ],
+      "first_public_date": "2026-12-23",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "restud",
+          "name": "The Review of Economic Studies",
+          "url": "https://doi.org/10.1093/restud/rdag140"
+        }
+      ],
+      "id": "p_163ff1d8d1ac7e",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "restud"
+        }
+      ]
+    },
+    {
+      "title": "Mistaking Progress for Understanding: Exogenous Trends and the Illusion of Learning",
+      "authors": [
+        "Quentin André",
+        "Bart De Langhe"
+      ],
+      "abstract": "To make effective choices, decision makers must learn from experience which cues predict desirable outcomes. This task becomes especially difficult when outcomes change over time for reasons unrelated to their choices. We show that positive exogenous trends can do more than impede learning: they can create an illusion of learning—unwarranted confidence that one understands which cues predict better outcomes. This illusion can arise when decision makers preferentially select options they expect to perform well—a positive test strategy—and observe outcomes only for the options they select. A spu",
+      "source_url": "https://doi.org/10.1287/mnsc.2023.03419",
+      "doi": "10.1287/mnsc.2023.03419",
+      "aliases": [
+        "doi:10.1287/mnsc.2023.03419"
+      ],
+      "first_public_date": "2026-12-23",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2023.03419"
+        }
+      ],
+      "id": "p_347f27776d55c9",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Religious competition and educational inequality in post-colonial D.R. Congo",
+      "authors": [
+        "Pablo Álvarez-Aragón",
+        "Catherine Guirkinger",
+        "Paola Villar"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103985",
+      "doi": "10.1016/j.jdeveco.2026.103985",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103985"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103985"
+        }
+      ],
+      "id": "p_4a0c05943b459d",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "jde"
+        }
+      ]
+    },
+    {
+      "title": "Pacifying the public: Local politicians and social unrest in South Africa",
+      "authors": [
+        "Sebastian Jävervall"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103992",
+      "doi": "10.1016/j.jdeveco.2026.103992",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103992"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103992"
+        }
+      ],
+      "id": "p_1299f10581b5f8",
+      "discovered_at": "2026-12-24",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-24",
+          "source_id": "jde"
+        }
+      ]
+    },
     {
       "title": "DP22345 Skill Scarcity and the Price of Artificial Intelligence",
       "authors": [
