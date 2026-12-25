@@ -1,8 +1,302 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-24T07:36:36+00:00",
+  "updated_at": "2026-12-25T07:51:39+00:00",
   "papers": [
+    {
+      "title": "The future of work: Remote opportunities and female labor force participation",
+      "authors": [
+        "Meng Song"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jpubeco.2026.105850",
+      "doi": "10.1016/j.jpubeco.2026.105850",
+      "aliases": [
+        "doi:10.1016/j.jpubeco.2026.105850"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "jpub",
+          "name": "Journal of Public Economics",
+          "url": "https://doi.org/10.1016/j.jpubeco.2026.105850"
+        }
+      ],
+      "id": "p_8e09ea4d9747a2",
+      "discovered_at": "2026-12-25",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-25",
+          "source_id": "jpub"
+        }
+      ]
+    },
+    {
+      "title": "DP22351 Higher-Order Perturbation in Sequence Space: the Certainty Correspondence",
+      "authors": [
+        "Adrien Auclert, Rodolfo Rigato, Matthew Rognlie, Ludwig Straub"
+      ],
+      "abstract": "We show that higher-order perturbation solutions to rational expectations models can be obtained from the derivatives of the model's perfect foresight solution. This certainty correspondence result extends certainty equivalence beyond the first order. Our method delivers the same solution as pruned state-space perturbation, but for models with large idiosyncratic state spaces it is significantly faster and more practical. We apply it to solve a HANK model and a menu cost model to third order in aggregate risk, finding significant time variation in the fiscal multiplier and the responsiveness o",
+      "source_url": "https://cepr.org/publications/dp22351",
+      "doi": "",
+      "aliases": [
+        "cepr:22351"
+      ],
+      "first_public_date": "2026-12-24",
+      "stage": "working-paper",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22351"
+        }
+      ],
+      "id": "p_ff879139024a47",
+      "discovered_at": "2026-12-25",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-25",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "The Impact of a Climate Shock on Credit Markets: El Niño and U.S. Banks",
+      "authors": [
+        "Filippo De Marco",
+        "Nicola Limodio"
+      ],
+      "abstract": "Abstract We study how non-destructive climate shocks affect local economic activity and credit markets. Our empirical setting exploits El Niño, a recurrent and imperfectly predictable shock to temperature and precipitation across U.S. counties. El Niño reduces crop yields, house prices, and mortgage lending in counties exposed to hotter and drier conditions, reducing economic activity in agricultural counties. Banks more exposed to hotter and drier counties contract assets and lending. A post-LASSO analysis identifies operating leverage as a key margin of climate resilience: banks with lower f",
+      "source_url": "https://doi.org/10.1093/rof/rfag065",
+      "doi": "10.1093/rof/rfag065",
+      "aliases": [
+        "doi:10.1093/rof/rfag065"
+      ],
+      "first_public_date": "2026-12-24",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "rof",
+          "name": "Review of Finance",
+          "url": "https://doi.org/10.1093/rof/rfag065"
+        }
+      ],
+      "id": "p_e83a820def9a4b",
+      "discovered_at": "2026-12-25",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-25",
+          "source_id": "rof"
+        }
+      ]
+    },
+    {
+      "title": "Dancing to the Same Tune: Commonality in Securities Lending Fees",
+      "authors": [
+        "Spencer Andrews",
+        "Christian Lundblad",
+        "Adam Reed"
+      ],
+      "abstract": "We document the existence of commonality in equity lending fees and show that it represents an important limit to arbitrage. The common component of loan fees explains a large share of variation in borrowing costs, and high loan fees are especially sensitive to this common component. Loan fee commonality is associated with several asset pricing and macroeconomic variables, suggesting that it reflects economically meaningful states of the world. We further document a strong relationship between systematic loan fee volatility and both low future returns and reduced price efficiency. Decomposing ",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.07802",
+      "doi": "10.1287/mnsc.2024.07802",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.07802"
+      ],
+      "first_public_date": "2026-12-24",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.07802"
+        }
+      ],
+      "id": "p_330dc19493ea0c",
+      "discovered_at": "2026-12-25",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-25",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "The Aggregated Equity Risk Premium",
+      "authors": [
+        "Vitor Azevedo",
+        "Christoph Riedersberger",
+        "Mihail Velikov"
+      ],
+      "abstract": "This paper introduces a bottom-up approach to predicting the equity risk premium that first estimates expected returns on individual stocks before aggregating them to the market level. Traditional approaches aggregate firm-level predictors before forecasting, discarding the conditional variation that makes firm-level prediction powerful. Our deep-learning combination forecast (DLCF) avoids this information loss by averaging stock-level return predictions from neural networks of varying complexity, trained on a comprehensive two-dimensional feature set of postpublication firm-level characterist",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.01613",
+      "doi": "10.1287/mnsc.2025.01613",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.01613"
+      ],
+      "first_public_date": "2026-12-24",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.01613"
+        }
+      ],
+      "id": "p_33027ce5d01723",
+      "discovered_at": "2026-12-25",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-25",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Designing Consent: Choice Architecture and Consumer Welfare in Data Sharing",
+      "authors": [
+        "Chiara Farronato",
+        "Andrey Fradkin",
+        "Tesary Lin"
+      ],
+      "abstract": "We study how cookie-consent design affects consumer welfare using a framed field experiment that randomizes consent banners. We examine three margins: visual nudges, defaults when users dismiss banners, and whether consent is set at the website or browser level. Visual changes have little effect, but deliberate obstruction such as hiding “reject all” substantially shifts choices. Because many users close banners, welfare depends on both the website default and users’ beliefs about defaults. We estimate a model of consumer choice. The model estimates show that, when consent is requested on a si",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.05405",
+      "doi": "10.1287/mnsc.2025.05405",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.05405"
+      ],
+      "first_public_date": "2026-12-24",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.05405"
+        }
+      ],
+      "id": "p_d6ac0c01b35713",
+      "discovered_at": "2026-12-25",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-25",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Taking It Easy: Choosing Practice of Suboptimal Difficulty",
+      "authors": [
+        "Samantha Horn",
+        "Angela L. Duckworth",
+        "Zhaoying Victoria Liu",
+        "George Loewenstein"
+      ],
+      "abstract": "New technologies increase opportunities and pressures to learn new skills. Research on “desirable difficulties” has shown, however, that learners are often poor judges of the efficacy of alternative strategies for learning—for example, they fail to appreciate that spacing experiences with a task out over time will enhance learning. Focusing specifically on task difficulty, we examine whether learners choose tasks of appropriate difficulty to maximize learning, and if not—as we find—why they fail to do so. Study 1 (n = 1,810) shows that easy practice is the most common choice in a mirror-tracin",
+      "source_url": "https://doi.org/10.1287/mnsc.2022.04076",
+      "doi": "10.1287/mnsc.2022.04076",
+      "aliases": [
+        "doi:10.1287/mnsc.2022.04076"
+      ],
+      "first_public_date": "2026-12-24",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2022.04076"
+        }
+      ],
+      "id": "p_0c864006d6b087",
+      "discovered_at": "2026-12-25",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-25",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "0DTE Option Pricing",
+      "authors": [
+        "FEDERICO M. BANDI",
+        "NICOLA FUSARI",
+        "ROBERTO RENÒ"
+      ],
+      "abstract": "ABSTRACT We provide a local‐in‐time pricing approach, relying on Edgeworth‐like expansions of the return characteristic function, explicitly suited to value ultra‐short‐tenor options. The expansions yield skewness and kurtosis adjustments that depend on the underlying nonaffine return characteristics in closed form. We document significant improvements in the pricing and hedging of zero‐days‐to‐expiry (0DTE) options as compared to state‐of‐the‐art models. By estimating structurally 0DTE‐based return and variance risk premia, we also offer suggestive evidence of nearly instantaneous predictabil",
+      "source_url": "https://doi.org/10.1111/jofi.70112",
+      "doi": "10.1111/jofi.70112",
+      "aliases": [
+        "doi:10.1111/jofi.70112"
+      ],
+      "first_public_date": "2026-12-23",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jf",
+          "name": "The Journal of Finance",
+          "url": "https://doi.org/10.1111/jofi.70112"
+        }
+      ],
+      "id": "p_9c220c4ce374ac",
+      "discovered_at": "2026-12-25",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-25",
+          "source_id": "jf"
+        }
+      ]
+    },
+    {
+      "title": "Women leaders in community-driven development: Experimental evidence from Pakistan",
+      "authors": [
+        "Andreas Landmann",
+        "Muhammad Karim",
+        "Waqar Wadho",
+        "Fazal Ali Khan"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103995",
+      "doi": "10.1016/j.jdeveco.2026.103995",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103995"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103995"
+        }
+      ],
+      "id": "p_4e126bab9d16a6",
+      "discovered_at": "2026-12-25",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-25",
+          "source_id": "jde"
+        }
+      ]
+    },
     {
       "title": "Forward-Looking Labor Supply Responses to Changes in Pension Wealth: Evidence from Germany",
       "authors": [
