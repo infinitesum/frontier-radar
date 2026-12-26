@@ -1,8 +1,39 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-25T07:51:39+00:00",
+  "updated_at": "2026-12-26T07:24:07+00:00",
   "papers": [
+    {
+      "title": "DP22352 Mind the Break-Up: When Policy Disrupts Firms’ Supply Chains",
+      "authors": [
+        "Holger Breinlich, Elsa Leromain, Martina Magli"
+      ],
+      "abstract": "As trade integration reverses, firms face barriers to foreign sourcing. Exploiting the 2021 UK-EU Trade and Cooperation Agreement (TCA), we combine uniquely rich data to trace a supply-chain disruption through to firms and workers. Firms sourcing EU goods inputs cut imports and experience declines in employment, wage bills, and sales. By contrast, firms sourcing EU services experienced similar declines in performance but did not reduce imports. Firms jointly sourcing goods and services reduce EU goods imports by less than goods-only firms, yet experience larger employment losses. Worker-level ",
+      "source_url": "https://cepr.org/publications/dp22352",
+      "doi": "",
+      "aliases": [
+        "cepr:22352"
+      ],
+      "first_public_date": "2026-12-25",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22352"
+        }
+      ],
+      "id": "p_dacbca4d191673",
+      "discovered_at": "2026-12-26",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-26",
+          "source_id": "cepr"
+        }
+      ]
+    },
     {
       "title": "The future of work: Remote opportunities and female labor force participation",
       "authors": [
