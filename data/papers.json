@@ -1,8 +1,266 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-26T07:24:07+00:00",
+  "updated_at": "2026-12-27T07:22:19+00:00",
   "papers": [
+    {
+      "title": "DP22355 Hard Facts or Cheap Talk? Strategic Communication and Policy Change in Regulatory Rulemaking",
+      "authors": [
+        "Bradley Hackinen, Giuseppe Carenini, Jean Tirole, Francesco Trebbi"
+      ],
+      "abstract": "This paper presents a theory and an empirical investigation of strategic communication between stakeholders and policymakers in rulemaking, the process through which government agencies make regulations. It highlights the different empirical implications of hard (verifiable) and soft (cheap talk) information in shaping agency policy. Using thousands of rules and millions of pages of public comments directed at US federal regulatory agencies, we show that theories based on purely hard or purely soft information fail to match key moments in the data. Hybrid theories, based on combinations of har",
+      "source_url": "https://cepr.org/publications/dp22355",
+      "doi": "",
+      "aliases": [
+        "cepr:22355"
+      ],
+      "first_public_date": "2026-12-26",
+      "stage": "working-paper",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22355"
+        }
+      ],
+      "id": "p_33970dcbba225d",
+      "discovered_at": "2026-12-27",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-27",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22356 AI Personalization and Belief Confirmation",
+      "authors": [
+        "Michael Thaler, Ze Wang"
+      ],
+      "abstract": "Information sources are increasingly personalized to consumers. We study the effects of personalization on beliefs in the context of AI-generated information. We run an experiment in which 1,000 US participants forecast Donald Trump's approval ratings with no AI, with an AI that has memory of a previous conversation with them, or with an AI without this memory. Memory causes the AI to provide predictions slanted toward users' priors, but it has a null effect on users' posterior beliefs. This null masks two countervailing effects: On the one hand, users who acquire information neglect the corre",
+      "source_url": "https://cepr.org/publications/dp22356",
+      "doi": "",
+      "aliases": [
+        "cepr:22356"
+      ],
+      "first_public_date": "2026-12-26",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22356"
+        }
+      ],
+      "id": "p_0da67ad91e6be2",
+      "discovered_at": "2026-12-27",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-27",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22354 Defense Dynamics: A Quantitative Model of War",
+      "authors": [
+        "Galo Nuño, Philipp Renner, Dominic Rohner, Simon Scheidegger"
+      ],
+      "abstract": "It is hard to think of shocks more consequential in the long run than major interstate wars. Yet, while past research has documented reduced-form effects of war exposure on a series of specific dimensions, we lack an overall understanding of how all bits and pieces fit together. For gaining this big-picture understanding of the short- and long-run macroeconomic effects of interstate war, we build the first computational general-equilibrium framework of defensive war, allowing us to track and quantify the joint evolution of key macroeconomic and military variables during and after conflict. We ",
+      "source_url": "https://cepr.org/publications/dp22354",
+      "doi": "",
+      "aliases": [
+        "cepr:22354"
+      ],
+      "first_public_date": "2026-12-26",
+      "stage": "working-paper",
+      "discipline": "macro",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22354"
+        }
+      ],
+      "id": "p_ca6779e74911f5",
+      "discovered_at": "2026-12-27",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-27",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22353 Which Errors to Commit? Approval Regulation with Self-Selection",
+      "authors": [
+        "Nenad Kos, Marco Ottaviani"
+      ],
+      "abstract": "A proposer privately observes a signal of project quality before deciding whether to incur the evaluation cost. Participation gives the evaluator a second signal, the assessment. Without commitment, a higher anticipated approval cutoff improves the pool and lowers the evaluator's preferred cutoff. An error is a decision the evaluator would reverse if free to choose given the assessment and the induced pool. Any rule combining approval and rejection errors is strictly suboptimal. With excessive participation, raising the cutoff suffices. With insufficient participation, promising approval after",
+      "source_url": "https://cepr.org/publications/dp22353",
+      "doi": "",
+      "aliases": [
+        "cepr:22353"
+      ],
+      "first_public_date": "2026-12-26",
+      "stage": "working-paper",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22353"
+        }
+      ],
+      "id": "p_84bbc68febbbfb",
+      "discovered_at": "2026-12-27",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-27",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "The Hedging Cost Channel of Monetary Policy Transmission: Evidence from Cross-Border Bond Flows",
+      "authors": [
+        "Ahmed Ahmed",
+        "Boris Hofmann",
+        "Martin Schmitz"
+      ],
+      "abstract": "Abstract This paper uses security-level data from euro area investment funds to analyze how foreign investors adjust their bond portfolios in response to US monetary policy. When US policy tightens, FX hedging mandates dampen funds’ allocation to US dollar bonds and tilt their remaining dollar holdings toward higher-yielding, lower-rated investment-grade securities. This reversal of the classical risk-taking channel, in which tightening dampens reach for yield, is our main contribution. This pattern is consistent with a hedging-cost channel. Because funds roll short-term currency hedges, tight",
+      "source_url": "https://doi.org/10.1093/rof/rfag062",
+      "doi": "10.1093/rof/rfag062",
+      "aliases": [
+        "doi:10.1093/rof/rfag062"
+      ],
+      "first_public_date": "2026-12-26",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "rof",
+          "name": "Review of Finance",
+          "url": "https://doi.org/10.1093/rof/rfag062"
+        }
+      ],
+      "id": "p_61ff01bfec0e11",
+      "discovered_at": "2026-12-27",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-27",
+          "source_id": "rof"
+        }
+      ]
+    },
+    {
+      "title": "Employee flight risk and capital structure decisions",
+      "authors": [
+        "Maryam Fathollahi",
+        "Sandy Klasa",
+        "Hernán Ortiz-Molina"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jcorpfin.2026.103134",
+      "doi": "10.1016/j.jcorpfin.2026.103134",
+      "aliases": [
+        "doi:10.1016/j.jcorpfin.2026.103134"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "jcf",
+          "name": "Journal of Corporate Finance",
+          "url": "https://doi.org/10.1016/j.jcorpfin.2026.103134"
+        }
+      ],
+      "id": "p_e86883851a6374",
+      "discovered_at": "2026-12-27",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-27",
+          "source_id": "jcf"
+        }
+      ]
+    },
+    {
+      "title": "Short-term cash, long-term gains: Evidence from the Venezuelan migration crisis in Colombia",
+      "authors": [
+        "Pablo A. Celhay",
+        "Sebastian Martinez",
+        "Natalia Agudelo",
+        "Pedro Held"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103993",
+      "doi": "10.1016/j.jdeveco.2026.103993",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103993"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103993"
+        }
+      ],
+      "id": "p_1c77c3061e58d9",
+      "discovered_at": "2026-12-27",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-27",
+          "source_id": "jde"
+        }
+      ]
+    },
+    {
+      "title": "Scaling up financial education: A saturation experiment with micro-entrepreneurs",
+      "authors": [
+        "Jana S. Hamdan",
+        "Tim Kaiser",
+        "Lukas Menkhoff",
+        "Yuanwei Xu"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103998",
+      "doi": "10.1016/j.jdeveco.2026.103998",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103998"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103998"
+        }
+      ],
+      "id": "p_a9c28585ca686e",
+      "discovered_at": "2026-12-27",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-27",
+          "source_id": "jde"
+        }
+      ]
+    },
     {
       "title": "DP22352 Mind the Break-Up: When Policy Disrupts Firms’ Supply Chains",
       "authors": [
