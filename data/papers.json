@@ -1,8 +1,301 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-28T08:23:51+00:00",
+  "updated_at": "2026-12-29T08:33:55+00:00",
   "papers": [
+    {
+      "title": "DP22357 Immigration, Labor Markets, and the Scale of Economic Activity: Evidence from the Spanish Soccer League",
+      "authors": [
+        "Joan Monras"
+      ],
+      "abstract": "This chapter provides a framework and empirical evidence to study the effects of immigration on labor markets. It develops a two-type labor-demand model in which immigration increases output but redistributes income among native workers. Under CES production and perfect substitution between natives and immigrants within each type, immigration in one type lowers that type’s wage and raises the wage of the complementary type. The model characterizes the associated output and native-income changes, the allocation of immigrants when admissions are capped, and extensions with productivity externali",
+      "source_url": "https://cepr.org/publications/dp22357",
+      "doi": "",
+      "aliases": [
+        "cepr:22357"
+      ],
+      "first_public_date": "2026-12-28",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22357"
+        }
+      ],
+      "id": "p_3291933253f63e",
+      "discovered_at": "2026-12-29",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-29",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Mortgage Regulation in Segmented Housing Markets with Search Frictions",
+      "authors": [
+        "Yushi Peng"
+      ],
+      "abstract": "This paper investigates how mortgage regulation affects demand, house prices, and liquidity in segmented housing markets with search frictions. Using unique transaction data from China, I estimate a structural model of home listing, selling, and purchasing for heterogeneous housing products that captures the housing market microstructure. Through counterfactual experiments, I quantify the impact of changes in mortgage credit conditions on house prices and market liquidity. The results show that mortgage credit tightening has asymmetric effects across housing segments: demand shifts away from l",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.02851",
+      "doi": "10.1287/mnsc.2025.02851",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.02851"
+      ],
+      "first_public_date": "2026-12-28",
+      "stage": "journal",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.02851"
+        }
+      ],
+      "id": "p_dcb51e3642db0b",
+      "discovered_at": "2026-12-29",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-29",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Gender Differences in Labor Outcomes: Evidence from Executives at Publicly Traded Companies",
+      "authors": [
+        "Grace E. Arnold",
+        "Meredith E. Rhodes"
+      ],
+      "abstract": "We examine gender differences in labor market outcomes for chief executive officers and chief financial officers (CFOs) following financial restatements at publicly traded U.S. companies from 2004 to 2022. Although fiduciary duties, public disclosure, and regulatory accountability should minimize gender-based disparities, we find that female executives experience more adverse outcomes. Female executives are 15 percentage points more likely to experience turnover around restatement announcements, with the effect concentrated among CFOs. Among the executives who remain, the noncash share of comp",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.08118",
+      "doi": "10.1287/mnsc.2024.08118",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.08118"
+      ],
+      "first_public_date": "2026-12-28",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.08118"
+        }
+      ],
+      "id": "p_c5161ea1f9cce9",
+      "discovered_at": "2026-12-29",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-29",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Detecting Corporate Fraud with Noisy Labels",
+      "authors": [
+        "Min Zhu",
+        "Liu Yang",
+        "Daniel Ahfock",
+        "You-Gan Wang",
+        "Geoffrey McLachlan"
+      ],
+      "abstract": "Detecting accounting fraud in real time is challenging because regulatory enforcement actions are disclosed only after lengthy and variable delays, leaving many fraudulent financial statements temporarily unlabeled. We develop a two-process positive–unlabeled learning framework for Accounting and Auditing Enforcement Releases–based fraud detection that models fraud commission and regulatory detection separately, together with a direct marginal-likelihood estimator for joint estimation. Using U.S. public firms from 1990 to 2019, we show that the framework consistently outperforms conventional s",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.05806",
+      "doi": "10.1287/mnsc.2024.05806",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.05806"
+      ],
+      "first_public_date": "2026-12-28",
+      "stage": "journal",
+      "discipline": "methods",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.05806"
+        }
+      ],
+      "id": "p_d8f0cb02890cd6",
+      "discovered_at": "2026-12-29",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-29",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "GSE Restrictions, Credit Supply, and Rental Market Spillovers",
+      "authors": [
+        "Natee Amornsiripanitch",
+        "Philip Strahan",
+        "Song Zhang",
+        "Xiang Zheng"
+      ],
+      "abstract": "In 2021, the U.S. Treasury capped the amount of second home and investment property mortgages that Fannie Mae and Freddie Mac can buy. The policy lowered credit supply of affected mortgages. Bank and nonbank lenders display a similar supply response, suggesting that deposits offer no advantage in mortgage lending. Lenders adjust credit supply at both the portfolio and market levels, suggesting that lenders manage credit provision market by market. Rental housing supply declines and rents increase, consistent with higher financing costs in supplying rental units. This paper was accepted by Toma",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.01867",
+      "doi": "10.1287/mnsc.2025.01867",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.01867"
+      ],
+      "first_public_date": "2026-12-28",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.01867"
+        }
+      ],
+      "id": "p_b1f5b598c96e18",
+      "discovered_at": "2026-12-29",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-29",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "The Dissemination of Short-Sellers’ Information",
+      "authors": [
+        "Paolo Colla",
+        "Paolo Vitale"
+      ],
+      "abstract": "Why would a savvy investor give away her edge? This paper examines the paradox of informed traders who publicly disclose superior information about firms. We develop a dynamic model in which a short-sighted, risk-averse and atomistic raider strategically decides whether to reveal her private information about a firm’s fundamentals. Under these conditions, we show that disclosure is optimal when the information is either positive or sufficiently negative, as doing so allows the raider to steer prices in her favor. Our analysis further highlights the central role of trading constraints in shapin",
+      "source_url": "https://doi.org/10.1287/mnsc.2026.00195",
+      "doi": "10.1287/mnsc.2026.00195",
+      "aliases": [
+        "doi:10.1287/mnsc.2026.00195"
+      ],
+      "first_public_date": "2026-12-28",
+      "stage": "journal",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2026.00195"
+        }
+      ],
+      "id": "p_8ea62a7565660e",
+      "discovered_at": "2026-12-29",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-29",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Goodbye My Friends and Goodbye My Career: Evidence from the Movie Industry",
+      "authors": [
+        "Xinlong Li",
+        "Andrew T. Ching"
+      ],
+      "abstract": "This study analyzes the causal impact of professional network connections on individual career trajectories in project-based labor markets. Using comprehensive filmography and performance data from the U.S. movie industry (1995–2014), we exploit the exogenous timing of director and producer deaths as a network-disrupting shock. This identification strategy isolates variation in network size that is independent of an actor’s intrinsic ability. We find that losing such a connection leads to a 38% decline in subsequent annual movie output per actor. Given their pre-shock mean output of 0.21 movie",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.01358",
+      "doi": "10.1287/mnsc.2025.01358",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.01358"
+      ],
+      "first_public_date": "2026-12-28",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.01358"
+        }
+      ],
+      "id": "p_0f6b2b7933d45c",
+      "discovered_at": "2026-12-29",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-29",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Designing Human-Automation Redundancy: Information, Incentives, and the Operator’s Dilemma",
+      "authors": [
+        "Doron Cohen",
+        "Yefim Roth",
+        "Jörg Rieskamp",
+        "Markus Schöbel"
+      ],
+      "abstract": "Operational control is increasingly shared between humans and redundant automated agents in domains such as process industries, trading, healthcare, and defense. Yet principles for designing and managing redundancy systems remain underdeveloped, and their impact on operator behavior remains poorly understood. In some cases, these systems can encourage automation shirking: suboptimal nonchecking under perceived automated redundancy that can increase accident risk. To study this phenomenon, we introduce the Operator’s Dilemma, a paradigm in which a human operator decides whether to perform or sk",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.00881",
+      "doi": "10.1287/mnsc.2025.00881",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.00881"
+      ],
+      "first_public_date": "2026-12-28",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.00881"
+        }
+      ],
+      "id": "p_f01fe062c6e859",
+      "discovered_at": "2026-12-29",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-29",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Homomorphic Encrypted Revenue Management",
+      "authors": [
+        "Mojtaba Abdolmaleki",
+        "Ruslan Momot"
+      ],
+      "abstract": "We develop a novel homomorphic-encryption approach to dynamic personalized pricing for Generalized Linear Demand Models. In each period, the firm learns demand from past interactions and computes a price for the incoming customer. Our fully encrypted algorithm computes the incoming customer’s price from encrypted features, so the firm need not receive those features in plaintext. This differs from statistics-based methods in the literature, which protect historical customers by perturbing their reports, learned statistics, or subsequent prices but ordinarily computes the incoming customer’s pr",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.03443",
+      "doi": "10.1287/mnsc.2025.03443",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.03443"
+      ],
+      "first_public_date": "2026-12-28",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.03443"
+        }
+      ],
+      "id": "p_aa6f6057490415",
+      "discovered_at": "2026-12-29",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-29",
+          "source_id": "ms"
+        }
+      ]
+    },
     {
       "title": "The Macroeconomic Effects of a Crypto Winter -- by Francesco Bianchi, Guillermo Ordoñez, David E. Rappoport",
       "authors": [],
