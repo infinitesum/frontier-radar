@@ -1,8 +1,870 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-29T08:33:55+00:00",
+  "updated_at": "2026-12-30T08:06:20+00:00",
   "papers": [
+    {
+      "title": "Front Matter",
+      "authors": [],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1257/mac.19.1.i",
+      "doi": "10.1257/mac.19.1.i",
+      "aliases": [
+        "doi:10.1257/mac.19.1.i"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aej-macro",
+          "name": "American Economic Journal: Macroeconomics",
+          "url": "https://doi.org/10.1257/mac.19.1.i"
+        }
+      ],
+      "id": "p_4a121e3b6a44cd",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "aej-macro"
+        }
+      ]
+    },
+    {
+      "title": "Serial Entrepreneurship in China",
+      "authors": [
+        "Loren Brandt",
+        "Ruochen Dai",
+        "Gueorgui Kambourov",
+        "Kjetil Storesletten",
+        "Xiaobo Zhang"
+      ],
+      "abstract": "This paper studies entrepreneurship and firm creation through the lens of serial entrepreneurs—entrepreneurs who establish more than one firm. Using data covering the universe of Chinese firms, we document key facts about serial and non-serial entrepreneurs and develop a theory rationalizing how their behavior is shaped by ability, endowments, and capital market frictions. Serial entrepreneurs have higher average productivity and lower return on capital than non-serial entrepreneurs. However, this premium conceals significant heterogeneity, with a majority of serial entrepreneurs underperformi",
+      "source_url": "https://doi.org/10.1257/mac.20240030",
+      "doi": "10.1257/mac.20240030",
+      "aliases": [
+        "doi:10.1257/mac.20240030"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aej-macro",
+          "name": "American Economic Journal: Macroeconomics",
+          "url": "https://doi.org/10.1257/mac.20240030"
+        }
+      ],
+      "id": "p_702e6efd14f3e7",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "aej-macro"
+        }
+      ]
+    },
+    {
+      "title": "Diversion Risk, Markups, and the Financing Cost Advantage of Trade Credit",
+      "authors": [
+        "Alvaro Garcia-Marin",
+        "Santiago Justel",
+        "Tim Schmidt-Eisenlohr"
+      ],
+      "abstract": "Trade credit is a key source of short-term finance. This paper develops a model where trade credit reduces borrowing from banks, giving rise to a financing cost advantage of trade credit that increases in the product of markups and borrowing costs. Chilean export data confirm this prediction. A one standard deviation rise in upstream markups increases trade credit by nine days. The intensive margin is responsible for about 60 percent of this effect, which strengthens with destination-country borrowing costs. We estimate that trade credit allows US firms to reduce formal borrowing by $1.4 trill",
+      "source_url": "https://doi.org/10.1257/mac.20230055",
+      "doi": "10.1257/mac.20230055",
+      "aliases": [
+        "doi:10.1257/mac.20230055"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "aej-macro",
+          "name": "American Economic Journal: Macroeconomics",
+          "url": "https://doi.org/10.1257/mac.20230055"
+        }
+      ],
+      "id": "p_3476fb2369ea98",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "aej-macro"
+        }
+      ]
+    },
+    {
+      "title": "The Long-Term Earnings’ Effects of a Credit Market Disruption",
+      "authors": [
+        "Effrosyni Adamopoulou",
+        "Marta De Philippis",
+        "Enrico Sette",
+        "Eliana Viviano"
+      ],
+      "abstract": "Using a unique matched bank-employer-employee administrative dataset for Italy, we construct an exogenous firm-level measure of exposure to the credit shock during the Global Financial Crisis, based on precrisis firm-bank relationships. We track outcomes for firms and workers up to 11 years after the shock. More exposed firms experience persistently lower growth in bank credit, which in turn leads to weaker investment and employment dynamics due to capital-labor complementarity. More capital-intensive firms and their workers suffer the most. Displaced workers reallocate primarily to less capit",
+      "source_url": "https://doi.org/10.1257/mac.20230301",
+      "doi": "10.1257/mac.20230301",
+      "aliases": [
+        "doi:10.1257/mac.20230301"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "aej-macro",
+          "name": "American Economic Journal: Macroeconomics",
+          "url": "https://doi.org/10.1257/mac.20230301"
+        }
+      ],
+      "id": "p_a336b2e9c7703a",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "aej-macro"
+        }
+      ]
+    },
+    {
+      "title": "Identifying Monetary Policy Shocks: A Natural Language Approach",
+      "authors": [
+        "S. Borağan Aruoba",
+        "Thomas Drechsel"
+      ],
+      "abstract": "We develop a novel method for the identification of monetary policy shocks. By applying natural language processing techniques to documents that Federal Reserve staff prepare in advance of policy decisions, we capture the Fed’s information set. Using machine learning techniques, we then predict changes in the target interest rate conditional on this information set and obtain a measure of monetary policy shocks as the residual. We show that the documents’ text contains essential information about the economy which is not captured by numerical forecasts. The dynamic responses of macro variables",
+      "source_url": "https://doi.org/10.1257/mac.20240184",
+      "doi": "10.1257/mac.20240184",
+      "aliases": [
+        "doi:10.1257/mac.20240184"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "aej-macro",
+          "name": "American Economic Journal: Macroeconomics",
+          "url": "https://doi.org/10.1257/mac.20240184"
+        }
+      ],
+      "id": "p_73b8325c9ca115",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "aej-macro"
+        }
+      ]
+    },
+    {
+      "title": "Increasing Inventories: The Role of Delivery Times",
+      "authors": [
+        "Maria-Jose Carreras-Valle"
+      ],
+      "abstract": "Inventories mitigate the risk of global sourcing. I present new evidence of the rise in US manufacturing inventories after 2005, reversing a declining trend that lasted decades. I examine this trend in a model of delivery times and inventories. The rise in global sourcing leads to longer and more volatile delivery times, which increase a firm’s exposure to risk. Thus, firms hold more inventories. I find the rise in global sourcing accounts for 86 percent of the rise in inventories. Further, a globalized economy that uses more foreign inputs trades off the increase in output at the cost of incr",
+      "source_url": "https://doi.org/10.1257/mac.20240223",
+      "doi": "10.1257/mac.20240223",
+      "aliases": [
+        "doi:10.1257/mac.20240223"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "aej-macro",
+          "name": "American Economic Journal: Macroeconomics",
+          "url": "https://doi.org/10.1257/mac.20240223"
+        }
+      ],
+      "id": "p_a669701dc739d4",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "aej-macro"
+        }
+      ]
+    },
+    {
+      "title": "Entrepreneurial Investment Dynamics and the Wealth Distribution",
+      "authors": [
+        "Eugene Tan"
+      ],
+      "abstract": "Capital resale frictions, by increasing liquidity risk and decreasing collateral values, can depress investment and amplify capital misallocation in the entrepreneur sector. I provide qualitative evidence using investment data from startups, and quantify these channels using a calibrated entrepreneurial choice model with production risk, financial frictions, and capital resale frictions. I decompose the effects coming from production risk, financial frictions, and resale frictions. I find that resale frictions increase average excess returns by 2.13 percentage points and reduce aggregate produ",
+      "source_url": "https://doi.org/10.1257/mac.20220139",
+      "doi": "10.1257/mac.20220139",
+      "aliases": [
+        "doi:10.1257/mac.20220139"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "aej-macro",
+          "name": "American Economic Journal: Macroeconomics",
+          "url": "https://doi.org/10.1257/mac.20220139"
+        }
+      ],
+      "id": "p_edfa7afafe5aa2",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "aej-macro"
+        }
+      ]
+    },
+    {
+      "title": "Taxation and Entrepreneurship in the United States",
+      "authors": [
+        "Hans A. Holter",
+        "Serhiy Stepanchuk",
+        "Yicheng Wang"
+      ],
+      "abstract": "This paper studies the effects of income taxation on entrepreneurship, empirically and in a structural macro model with entrepreneurial choice. Combining state-level tax data with household and firm data, we document that higher and more progressive taxation has a strong negative impact on entrepreneurial activity across time and space. To explain this relationship and to evaluate the impact of taxation on output and welfare, we develop a life-cycle, incomplete markets model of the labor market with entrepreneurial choice. The model generates elasticities of entrepreneurship to taxation that a",
+      "source_url": "https://doi.org/10.1257/mac.20240171",
+      "doi": "10.1257/mac.20240171",
+      "aliases": [
+        "doi:10.1257/mac.20240171"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "aej-macro",
+          "name": "American Economic Journal: Macroeconomics",
+          "url": "https://doi.org/10.1257/mac.20240171"
+        }
+      ],
+      "id": "p_19cebf8f2685df",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "aej-macro"
+        }
+      ]
+    },
+    {
+      "title": "General Equilibrium Effects in Space: Theory and Measurement",
+      "authors": [
+        "Rodrigo Adão",
+        "Costas Arkolakis",
+        "Federico Esposito"
+      ],
+      "abstract": "We study the general equilibrium impact of the China shock on US regions. Extending Autor, Dorn, and Hanson (2013), we show that spatial linkages amplify the shock’s negative effects on employment and wages, implying differential effects substantially larger than those predicted by existing quantitative models. We develop a shift-share strategy based on the reduced-form representation of spatial models. Regional responses depend on both direct local exposure and indirect exposure through nearby regions. We find that employment losses from the China shock were amplified by strong agglomeration ",
+      "source_url": "https://doi.org/10.1257/mac.20230031",
+      "doi": "10.1257/mac.20230031",
+      "aliases": [
+        "doi:10.1257/mac.20230031"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "aej-macro",
+          "name": "American Economic Journal: Macroeconomics",
+          "url": "https://doi.org/10.1257/mac.20230031"
+        }
+      ],
+      "id": "p_25e1bef31db1b0",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "aej-macro"
+        }
+      ]
+    },
+    {
+      "title": "The Transmission of Monetary Policy to Corporate Investment: The Role of Loan Renegotiation",
+      "authors": [
+        "Eunkyung Lee"
+      ],
+      "abstract": "I construct a novel dataset comprising over 100,000 loan observations from US firms and estimate that renegotiating existing loans — rather than originating new loans — significantly contributes to the corporate investment response to monetary policy shocks, accounting for half of the aggregate effect. Expansionary monetary policy shocks increase bank credit predominantly through renegotiations, and in turn, firms that renegotiate boost investment the most. In contrast, originating new loans is driven by a firm’s investment growth prior to the shocks, consequently contributing to only a tenth ",
+      "source_url": "https://doi.org/10.1257/mac.20240321",
+      "doi": "10.1257/mac.20240321",
+      "aliases": [
+        "doi:10.1257/mac.20240321"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "aej-macro",
+          "name": "American Economic Journal: Macroeconomics",
+          "url": "https://doi.org/10.1257/mac.20240321"
+        }
+      ],
+      "id": "p_5607fd0f8dc548",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "aej-macro"
+        }
+      ]
+    },
+    {
+      "title": "The Lost Marie Curies and Forgone Economic Growth",
+      "authors": [
+        "Jean-Félix Brouillette"
+      ],
+      "abstract": "Women made up 15 percent of US inventors in 2024. Assuming no intrinsic gender differences in inventive potential, the scarcity of women in research reveals the United States is missing out on some of its brightest minds. How costly is this talent misallocation for aggregate productivity? I develop a model of semi-endogenous growth in which individuals with heterogeneous talent choose between research and production careers. However, several barriers deter women from pursuing their comparative advantage. Lifting those barriers would increase US income per person by 14.1 percent in the long run",
+      "source_url": "https://doi.org/10.1257/mac.20240341",
+      "doi": "10.1257/mac.20240341",
+      "aliases": [
+        "doi:10.1257/mac.20240341"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aej-macro",
+          "name": "American Economic Journal: Macroeconomics",
+          "url": "https://doi.org/10.1257/mac.20240341"
+        }
+      ],
+      "id": "p_9088f2d6bcdc31",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "aej-macro"
+        }
+      ]
+    },
+    {
+      "title": "Capital Flows and the Global Collateral Cycle",
+      "authors": [
+        "Ana Fostel",
+        "John Geanakoplos",
+        "Gregory Phelan"
+      ],
+      "abstract": "Cross-country disparities in collateral technologies alone can account for large capital flows among mature economies and allow the most advanced country to run a permanent trade deficit. When the collateral technology advantage is in creating negative beta (super-safe) financial assets backed by positive beta assets, a Global Collateral Cycle emerges, with procyclical gross and net flows and increased global asset price volatility. The supply of super-safe assets is necessarily curtailed in downturns, providing a complementary (supply) channel to the flight to safety (demand) channel for expl",
+      "source_url": "https://doi.org/10.1257/mac.20230323",
+      "doi": "10.1257/mac.20230323",
+      "aliases": [
+        "doi:10.1257/mac.20230323"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "aej-macro",
+          "name": "American Economic Journal: Macroeconomics",
+          "url": "https://doi.org/10.1257/mac.20230323"
+        }
+      ],
+      "id": "p_8ea8cab8db46d6",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "aej-macro"
+        }
+      ]
+    },
+    {
+      "title": "Interbank Rate Uncertainty and Bank Lending",
+      "authors": [
+        "Carlo Altavilla",
+        "Giacomo Carboni",
+        "Michele Lenza",
+        "Harald Uhlig"
+      ],
+      "abstract": "We propose a new measure of interbank rate uncertainty, defined as the cross-sectional dispersion in interbank market rates for overnight unsecured loans. We show that higher interbank rate uncertainty increases lending rates for firm loans, with larger impacts during financial stress episodes, like the global financial crisis and the European debt crisis. These effects are mitigated for banks with lower credit risk, stronger capital buffers, and greater access to central bank funding. We interpret these findings through a model of bank networks, where interbank rate uncertainty rises with the",
+      "source_url": "https://doi.org/10.1257/mac.20240137",
+      "doi": "10.1257/mac.20240137",
+      "aliases": [
+        "doi:10.1257/mac.20240137"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "aej-macro",
+          "name": "American Economic Journal: Macroeconomics",
+          "url": "https://doi.org/10.1257/mac.20240137"
+        }
+      ],
+      "id": "p_124e4af4e45e9e",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "aej-macro"
+        }
+      ]
+    },
+    {
+      "title": "Nontariff Barriers in the US–China Trade War",
+      "authors": [
+        "Tuo Chen",
+        "Chang-Tai Hsieh",
+        "Zheng (Michael) Song"
+      ],
+      "abstract": "Unofficial nontariff barriers were responsible for 50 percent of the reduction in China’s US imports during the 2018–2019 trade war. We infer NTBs from the change in imports of US products relative to imports from other countries of the same HS6 product, after controlling for the change in the relative price of US imports. NTBs were imposed on a small number of agricultural products, not applicable to state-owned importers, and larger for products with a high share of state importers. NTBs are more costly compared to tariffs because they only apply to some importers and do not generate revenue",
+      "source_url": "https://doi.org/10.1257/mac.20240255",
+      "doi": "10.1257/mac.20240255",
+      "aliases": [
+        "doi:10.1257/mac.20240255"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "aej-macro",
+          "name": "American Economic Journal: Macroeconomics",
+          "url": "https://doi.org/10.1257/mac.20240255"
+        }
+      ],
+      "id": "p_d85bd9292ec7a4",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "aej-macro"
+        }
+      ]
+    },
+    {
+      "title": "A Learning Model of Financial Instability",
+      "authors": [
+        "Noah Williams"
+      ],
+      "abstract": "I develop an adaptive learning model where periods of stability lead to periods of instability, similar to Minsky’s financial instability hypothesis. In tranquil times, investors increase their subjective risk-return assessments. They buy more stocks, driving up prices and reinforcing the change in beliefs. Crashes arise endogenously as rapid booms increase perceptions of risk and returns. The model can help explain observed asset pricing phenomena. I also establish new results on instability and cycles in adaptive learning models. As long as agents put sufficient weight on new information, le",
+      "source_url": "https://doi.org/10.1257/mac.20240047",
+      "doi": "10.1257/mac.20240047",
+      "aliases": [
+        "doi:10.1257/mac.20240047"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "aej-macro",
+          "name": "American Economic Journal: Macroeconomics",
+          "url": "https://doi.org/10.1257/mac.20240047"
+        }
+      ],
+      "id": "p_8933875befa4a1",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "aej-macro"
+        }
+      ]
+    },
+    {
+      "title": "Shared culture and technological innovation: Evidence from corporate R&D teams",
+      "authors": [
+        "Tristan Fitzgerald",
+        "Xiaoding Liu"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jfineco.2026.104426",
+      "doi": "10.1016/j.jfineco.2026.104426",
+      "aliases": [
+        "doi:10.1016/j.jfineco.2026.104426"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "jfe",
+          "name": "Journal of Financial Economics",
+          "url": "https://doi.org/10.1016/j.jfineco.2026.104426"
+        }
+      ],
+      "id": "p_ce62bb4822f56e",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "jfe"
+        }
+      ]
+    },
+    {
+      "title": "DP22359 Residual Underreaction: Analyst Revisions Beyond the Factor Zoo",
+      "authors": [
+        "Luiz Bissoto, Semyon Malamud, Matias Palmunen"
+      ],
+      "abstract": "Stock prices underreact to analysts' forecast revisions, and known return predictors hide most of this underreaction. For nearly every fundamental analysts forecast, from earnings and sales to investment and long-term growth, the consensus adjusts gradually. Prices inherit this delay only for the part of each revision that firm characteristics leave unexplained, a pattern we call residual underreaction. Among the largest U.S. stocks, combining 1,702 consensus revisions yields an out-of-sample Sharpe ratio of 0.44. Netting out each revision's exposure to 143 firm characteristics raises it to 1.",
+      "source_url": "https://cepr.org/publications/dp22359",
+      "doi": "",
+      "aliases": [
+        "cepr:22359"
+      ],
+      "first_public_date": "2026-12-29",
+      "stage": "working-paper",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22359"
+        }
+      ],
+      "id": "p_c36d4341fcb07f",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22360 Forward Guidance with Noisy Financial Conditions",
+      "authors": [
+        "Ricardo Caballero, Alp Simsek"
+      ],
+      "abstract": "Forward guidance reduces the impact of financial noise on aggregate demand, but more communication is not always better for stabilization. By reducing uncertainty about future policy, guidance encourages arbitrageurs to absorb noisy flows and dampens their effects on financial conditions. Announcements about future policy also change current asset prices, even when the financial conditions appropriate for current stabilization have not changed. Optimal guidance balances improved noise absorption against this announcement cost. Greater financial noise and policy uncertainty increase the optimal",
+      "source_url": "https://cepr.org/publications/dp22360",
+      "doi": "",
+      "aliases": [
+        "cepr:22360"
+      ],
+      "first_public_date": "2026-12-29",
+      "stage": "working-paper",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22360"
+        }
+      ],
+      "id": "p_2289b096bb7271",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22358 The Macroeconomics of Complex SDFs",
+      "authors": [
+        "Bryan Kelly, Semyon Malamud, Yutong Yan, Yuan Zhang"
+      ],
+      "abstract": "Machine-learning stochastic discount factors (SDFs) from characteristic-managed portfolios carry a macroeconomic component: growth and volatility of 22 nonfinancial series over the next two to five years explain a substantial part of their out-of-sample returns. This component earns a large share of the premium, with a statistically significant price several times that of the remainder, even for held-out characteristics. For most of these SDFs, the projection on growth three to five years ahead is separately priced, as long-run risk models predict. Factor-model SDFs contain far less macroecono",
+      "source_url": "https://cepr.org/publications/dp22358",
+      "doi": "",
+      "aliases": [
+        "cepr:22358"
+      ],
+      "first_public_date": "2026-12-29",
+      "stage": "working-paper",
+      "discipline": "macro",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22358"
+        }
+      ],
+      "id": "p_0b3fb2f77973c2",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22361 Fueling Inflation Risks: An Oil Shortage Scenario",
+      "authors": [
+        "Christiane Baumeister, Todd Clark, Florian Huber"
+      ],
+      "abstract": "Central banks routinely use alternative scenarios to assess risks to the economic outlook, but these are usually generated from linear models that are unable to speak to the likelihood of extreme outcomes. We develop a nonlinear modeling framework that turns a narrative oil market scenario into a fully probabilistic assessment of the dynamics of oil and gasoline prices, aggregate inflation, and household inflation expectations. It combines an expert-based path for a tail event, a nonparametric model of the global oil market, and nonlinear Phillips curves for the energy, food, and core componen",
+      "source_url": "https://cepr.org/publications/dp22361",
+      "doi": "",
+      "aliases": [
+        "cepr:22361"
+      ],
+      "first_public_date": "2026-12-29",
+      "stage": "working-paper",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22361"
+        }
+      ],
+      "id": "p_f9eceb4cbde8f2",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22362 Public Debt under Aggregate Risk:A Global Finite State-Space Method",
+      "authors": [
+        "Xavier Ragot, François Le Grand"
+      ],
+      "abstract": "We present a new global solution method for heterogeneous-agent models with aggregate shocks. We use arithmetic coding, a powerful tool from information theory, to construct limited-information equilibria based on a consistent partitioning of the space of aggregate histories. Under our regularity conditions, when the equilibria of the resulting limited-information economies converge, we prove that their limit is a rational expectations equilibrium with complete aggregate histories. We first apply our method to the Krusell–Smith economy and compare our results with those of the original algorit",
+      "source_url": "https://cepr.org/publications/dp22362",
+      "doi": "",
+      "aliases": [
+        "cepr:22362"
+      ],
+      "first_public_date": "2026-12-29",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22362"
+        }
+      ],
+      "id": "p_d118ff497f31a1",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22363 Sparse Portfolios and Benchmarking in Corporate Bond Markets",
+      "authors": [
+        "Zheng Li, Anna Pavlova, Taisiya Sikorskaya"
+      ],
+      "abstract": "We use Canadian and U.S. benchmark-index data to show how benchmarking affects corporate bond fund ownership and prices. Fund portfolios are sparse, and index weights strongly predict which bonds active and passive funds exclude. We develop a model of benchmarked managers facing portfolio management costs, which generates sparsity. It implies that higher benchmarking intensity (BMI)—the capital benchmarked against a bond—raises bond prices, but less so for excluded bonds. Exploiting BMI discontinuities at maturity cutoffs, we find that increases in BMI indeed lower yield spreads and raise fund",
+      "source_url": "https://cepr.org/publications/dp22363",
+      "doi": "",
+      "aliases": [
+        "cepr:22363"
+      ],
+      "first_public_date": "2026-12-29",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22363"
+        }
+      ],
+      "id": "p_d5588b5410837f",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Accountable Secrecy: The Appropriability of Process Innovation Under Public Scrutiny",
+      "authors": [
+        "Shirley Tang"
+      ],
+      "abstract": "Disclosure of granular, process-level information is increasingly used to govern risky technologies, yet it introduces a strategic tension: the same transparency that allows stakeholders to monitor harm also exposes proprietary know-how to rivals. This paper explores the accountability–appropriability trade-off in U.S. hydraulic fracturing, in which regulators require well operators to disclose well-level chemical use but permit trade secret redactions. Linking ingredient-level disclosures for wells completed between 2011 and 2019 to data on drilling permits, productivity, and chemical toxicit",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.06060",
+      "doi": "10.1287/mnsc.2024.06060",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.06060"
+      ],
+      "first_public_date": "2026-12-29",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.06060"
+        }
+      ],
+      "id": "p_30ace0aba356df",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Dynamic Risk Stratification and Precision Medicine: A Multi-Armed Bandit Approach to Cancer Treatment with Cytogenetic Information",
+      "authors": [
+        "Yingfei Wang",
+        "Hamed Mamani",
+        "David G. Coffey",
+        "Zhijin Zhou"
+      ],
+      "abstract": "Multiple myeloma is a rare, incurable cancer of bone marrow plasma cells with a five-year relative survival rate of approximately 62.4%. The introduction of new drugs has enabled more personalized treatment, potentially improving survival outcomes. However, multiple myeloma’s heterogeneous nature, with its significant genetic, molecular, and clinical variability, results in varied treatment responses. As a result, personalizing recommendations for patients becomes particularly challenging, and the optimal sequence of therapy remains unknown. In this paper, we formulate personalized treatment s",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.07381",
+      "doi": "10.1287/mnsc.2024.07381",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.07381"
+      ],
+      "first_public_date": "2026-12-29",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.07381"
+        }
+      ],
+      "id": "p_7401fb595d9905",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "The Impact of Beliefs on Credit Markets: Evidence from Rating Agencies",
+      "authors": [
+        "Chen Wang",
+        "Gregory Weitzner"
+      ],
+      "abstract": "An open question in finance and economics is how the beliefs of agents affect the credit cycle and real economic activity. We analyze the impact of beliefs on credit markets in the context of credit rating agencies. We create a measure of rating agencies’ subjective beliefs based on the difference between their forecast of future aggregate credit spreads and the consensus of other financial institutions. When rating agencies become more optimistic, they issue higher credit ratings even though their forecasts do not contain additional information about future aggregate credit spreads beyond the",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.08847",
+      "doi": "10.1287/mnsc.2024.08847",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.08847"
+      ],
+      "first_public_date": "2026-12-29",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.08847"
+        }
+      ],
+      "id": "p_526c9b2f969fee",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Extracting Like There’s No Tomorrow: Policy Uncertainty, Firm Production, and Environmental Impact",
+      "authors": [
+        "Bin Li",
+        "Megan Zhang"
+      ],
+      "abstract": "How does policy uncertainty influence resource extraction and its environmental consequences? We examine this question by exploiting the 2020 Supreme Court decision in McGirt v. Oklahoma, which substantially increased policy uncertainty in eastern Oklahoma while leaving the western part of the state unaffected. Using a difference-in-differences design, we find that drilling activity and oil production rose substantially following the ruling, suggesting that firms accelerated extraction under heightened uncertainty. High-resolution spatial emissions data reveal significant environmental costs: ",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.07354",
+      "doi": "10.1287/mnsc.2024.07354",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.07354"
+      ],
+      "first_public_date": "2026-12-29",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.07354"
+        }
+      ],
+      "id": "p_eb0add7f5bd856",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Complex Innovation and the “Visible Hand”: The Role of Knowledge Interdependence in Employee Entrepreneurship",
+      "authors": [
+        "Yuheng Ding"
+      ],
+      "abstract": "How does growing knowledge interdependence in firm innovation activities affect potential entrepreneurs’ decision to start their own business ventures? To answer this question, I adopt an abductive approach and leverage matched employee-employer data from the U.S. Census Bureau between 2000 and 2014. Results show that higher knowledge interdependence is negatively associated with employee entrepreneurship, and the negative effect is stronger among the highest-performing individuals. This indicates that knowledge interdependence does not merely create frictions that raise the bar for entry. Ins",
+      "source_url": "https://doi.org/10.1287/mnsc.2023.02905",
+      "doi": "10.1287/mnsc.2023.02905",
+      "aliases": [
+        "doi:10.1287/mnsc.2023.02905"
+      ],
+      "first_public_date": "2026-12-29",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2023.02905"
+        }
+      ],
+      "id": "p_43a91eccbdc1e7",
+      "discovered_at": "2026-12-30",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-30",
+          "source_id": "ms"
+        }
+      ]
+    },
     {
       "title": "DP22357 Immigration, Labor Markets, and the Scale of Economic Activity: Evidence from the Spanish Soccer League",
       "authors": [
