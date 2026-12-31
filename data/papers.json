@@ -1,8 +1,888 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-30T08:06:20+00:00",
+  "updated_at": "2026-12-31T08:00:49+00:00",
   "papers": [
+    {
+      "title": "Associative Networks in Decision-Making",
+      "authors": [
+        "Jiangtao Li",
+        "Rui Tang",
+        "Mu Zhang"
+      ],
+      "abstract": "We present a model of associative networks that captures how decision-makers expand their consideration set through mental associations between alternatives. Our model provides a tractable approach to study how associations shape choice when some alternatives are available and others are merely observable but unavailable. We characterize the model within a random attention framework and demonstrate unique identification of all parameters. This framework delivers a unified account of several prominent choice anomalies, including classic menu effects and their “phantom” counterparts. We illustra",
+      "source_url": "https://doi.org/10.1257/aer.20250578",
+      "doi": "10.1257/aer.20250578",
+      "aliases": [
+        "doi:10.1257/aer.20250578"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20250578"
+        }
+      ],
+      "id": "p_40be117230db60",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Self-Selection and the Diminishing Returns of Research",
+      "authors": [
+        "Lorenz K.F. Ekerdt",
+        "Kai-Jie Wu"
+      ],
+      "abstract": "We argue that a substantial portion of the downward historical trend in US research productivity is a composition effect resulting from self-selection in researcher ability and the dramatic expansion of the research sector. Estimating a Roy-like model of researcher supply using 1960 – 2021 US microdata, we find that this composition effect has lowered average researcher ability by between 37 and 53 percent, depending on specification. Adjusting for efficiency units attenuates the decline in researcher productivity by the same proportion, implying significant upward revisions in long-run growth",
+      "source_url": "https://doi.org/10.1257/aer.20241592",
+      "doi": "10.1257/aer.20241592",
+      "aliases": [
+        "doi:10.1257/aer.20241592"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20241592"
+        }
+      ],
+      "id": "p_b1125c93b221a4",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "The Contribution of High-Skilled Immigrants to Innovation in the United States",
+      "authors": [
+        "Shai Bernstein",
+        "Rebecca Diamond",
+        "Abhisit Jiranaphawiboon",
+        "Timothy McQuade",
+        "Beatriz Pousada"
+      ],
+      "abstract": "We characterize the contribution of immigrants to US innovation. Leveraging new data, we use age of SSN assignment to identify immigrant status. Immigrants represent 16 percent of inventors, but authored 23 percent of patents. Immigrant inventors contribute to knowledge diffusion across borders. They disproportionately rely on foreign technologies and inventor collaborations. Using variation from premature inventor deaths, we find immigrant inventors create stronger innovation productivity spillovers on their collaborators, as compared to US-born inventors. A simple model implies immigrants ar",
+      "source_url": "https://doi.org/10.1257/aer.20230421",
+      "doi": "10.1257/aer.20230421",
+      "aliases": [
+        "doi:10.1257/aer.20230421"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20230421"
+        }
+      ],
+      "id": "p_6a905ed96b0eee",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Eclipse of Rent Sharing: The Effects of Managers’ Business Education on Wages and the Labor Share in the United States and Denmark",
+      "authors": [
+        "Daron Acemoglu",
+        "Alex Xi He",
+        "Daniel le Maire"
+      ],
+      "abstract": "We provide evidence that CEOs with a business degree reduce wages and the labor share in the United States and Denmark. Firms appointing business managers are not on differential trends and do not enjoy higher output, investment, or employment growth thereafter. An IV strategy based on the composition of the board of directors at the time of new appointments indicates that these are causal effects. Exploiting exogenous export shocks, we establish that a key mechanism for these wage effects is changes in rent-sharing practices and provide evidence suggesting that these effects are driven by bus",
+      "source_url": "https://doi.org/10.1257/aer.20231640",
+      "doi": "10.1257/aer.20231640",
+      "aliases": [
+        "doi:10.1257/aer.20231640"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20231640"
+        }
+      ],
+      "id": "p_624ebe8aa85c1f",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Refugee Return and Conflict: Evidence from a Natural Experiment",
+      "authors": [
+        "Christopher W. Blair",
+        "David Van Dijcke",
+        "Austin L. Wright"
+      ],
+      "abstract": "We estimate the causal effect of a large-scale cash assistance program for refugee returnees on conflict in Afghanistan. Leveraging historical returnee settlement patterns and novel combat records, we find that policy-induced return had cross-cutting effects, reducing insurgent violence but increasing social conflict. Cash assistance may have raised reservation wages in returnee-receiving communities, reducing labor-intensive combat, increasing lethality of capital-intensive attacks, and reducing counterinsurgent effectiveness. Social capital and local institutions significantly offset risks o",
+      "source_url": "https://doi.org/10.1257/aer.20221434",
+      "doi": "10.1257/aer.20221434",
+      "aliases": [
+        "doi:10.1257/aer.20221434"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20221434"
+        }
+      ],
+      "id": "p_28085c579c9142",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Sophisticated Consumers with Inertia: Long-Term Implications from a Large-Scale Field Experiment",
+      "authors": [
+        "Klaus M. Miller",
+        "Navdeep S. Sahni",
+        "Avner Strulov-Shlain"
+      ],
+      "abstract": "Are consumers aware of their future inertia? We run a field experiment that offers over a million readers of a European newspaper autorenewing or autocanceling contracts. Many consumers are inert, yet most anticipate and account for their inertia: Though offering autorenewing contracts benefits the firm in the short term, it lowers subscriptions take-up by 35 percent and total subscribers by 23 percent over 20 months. Inertia’s impact on market outcomes depends on consumers’ overall awareness of it, which is often ignored by the literature, firms, and policymakers. In our context, consumer sop",
+      "source_url": "https://doi.org/10.1257/aer.20230557",
+      "doi": "10.1257/aer.20230557",
+      "aliases": [
+        "doi:10.1257/aer.20230557"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20230557"
+        }
+      ],
+      "id": "p_325d8685ad4df1",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Myths, Morals, and Movies",
+      "authors": [
+        "Stelios Michalopoulos",
+        "Christopher Rauh"
+      ],
+      "abstract": "Why are certain movies more successful in some markets than others? Are the entertainment products we consume reflective of our core beliefs? To answer these questions, we analyze international movie data and local tales using machine learning to measure a plot’s similarity to traditional motifs. Globally, films mirroring local folklore get wider screenings and earn more. Across US markets, movies matching ancestral stories attract more interest. Films endorsing risk taking, vengeance seeking, and traditional gender roles outperform across markets holding similar norms. Choosing to watch moder",
+      "source_url": "https://doi.org/10.1257/aer.20240410",
+      "doi": "10.1257/aer.20240410",
+      "aliases": [
+        "doi:10.1257/aer.20240410"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20240410"
+        }
+      ],
+      "id": "p_3a878545d4ef3a",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Buy Big or Buy Small? Procurement Policies, Firms’ Financing, and the Macroeconomy",
+      "authors": [
+        "Julian di Giovanni",
+        "Manuel García-Santana",
+        "Priit Jeenas",
+        "Enrique Moral-Benito",
+        "Josep Pijoan-Mas"
+      ],
+      "abstract": "This paper examines the macroeconomic effects of public procurement. We exploit novel data to show that procurement eases firms’ borrowing constraints and has persistent effects on firm growth. Using a macroeconomic model with heterogeneous firms, asset- and earnings-based borrowing frictions, and government purchasing, we simulate expenditure-neutral reforms that increase the share of small firms in procurement. We find that, despite helping financially constrained firms grow, these policies lead to non-trivial unintended negative effects. On net, the policies lead to a modest decline in GDP.",
+      "source_url": "https://doi.org/10.1257/aer.20240108",
+      "doi": "10.1257/aer.20240108",
+      "aliases": [
+        "doi:10.1257/aer.20240108"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20240108"
+        }
+      ],
+      "id": "p_1d49b579495760",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Front Matter",
+      "authors": [],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1257/aer.117.1.i",
+      "doi": "10.1257/aer.117.1.i",
+      "aliases": [
+        "doi:10.1257/aer.117.1.i"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.117.1.i"
+        }
+      ],
+      "id": "p_88c6181c01f321",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Quota Adjustment Process",
+      "authors": [
+        "Taro Kumano",
+        "Morimitsu Kurino"
+      ],
+      "abstract": "In designing priority-based matching problems such as school choice, the quota of each school is, to some extent, a design variable. We define an ex post student-optimal stable matching (ESOSM) as a matching that is stable at some implementable quota distribution and not Pareto dominated by any other stable matching among all implementable quota distributions. We propose a novel mechanism called a quota adjustment process (QAP) that improves existing stable mechanisms by endogenously finding an ESOSM and the corresponding optimal quota distribution for any preference relation. This method has ",
+      "source_url": "https://doi.org/10.1257/aer.20221562",
+      "doi": "10.1257/aer.20221562",
+      "aliases": [
+        "doi:10.1257/aer.20221562"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20221562"
+        }
+      ],
+      "id": "p_654a05913d557f",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "The Long-Run Effect of Air Pollution on Survival",
+      "authors": [
+        "Tatyana Deryugina",
+        "Julian Reif"
+      ],
+      "abstract": "Many environmental hazards have long-run health effects, but quasi-experimental studies typically measure outcomes and treatment over short time periods. We develop a new framework for quantifying the effect of air pollution exposure on life expectancy. Using daily changes in wind direction as an instrument for air pollution, we first characterize the dynamic mortality effects of short-run exposure. We then incorporate these estimates into a demographic model to quantify the lifelong effects of a permanent reduction in air pollution exposure. Ninety percent of the survival benefits accrue afte",
+      "source_url": "https://doi.org/10.1257/aer.20240584",
+      "doi": "10.1257/aer.20240584",
+      "aliases": [
+        "doi:10.1257/aer.20240584"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "aer",
+          "name": "American Economic Review",
+          "url": "https://doi.org/10.1257/aer.20240584"
+        }
+      ],
+      "id": "p_5ac19f13a17d83",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "aer"
+        }
+      ]
+    },
+    {
+      "title": "Adaptation to climate change: New evidence from US agriculture",
+      "authors": [
+        "Xiaomeng Cui",
+        "Zimao Xiao"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jpubeco.2026.105855",
+      "doi": "10.1016/j.jpubeco.2026.105855",
+      "aliases": [
+        "doi:10.1016/j.jpubeco.2026.105855"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jpub",
+          "name": "Journal of Public Economics",
+          "url": "https://doi.org/10.1016/j.jpubeco.2026.105855"
+        }
+      ],
+      "id": "p_de70d3fdf89d92",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "jpub"
+        }
+      ]
+    },
+    {
+      "title": "DP22366 The Reach of AI at Work: Evidence From Large-Scale US Worker Interviews",
+      "authors": [
+        "Dita Eckardt, Friedrich Geiecke"
+      ],
+      "abstract": "To understand how AI is changing the nature of work, it is essential to measure whether and why workers use AI for the key tasks in their jobs. This reach of AI is difficult to assess across the labor market. Predefined survey questions cannot cover the full range of tasks that each worker performs, and chatbot usage logs capture only workers who already use AI. We use AI-led qualitative interviews at scale to learn about US workers’ tasks and AI use in all major occupational groups. First, AI use is widespread, but most workers currently use AI for only a small share of their key tasks. More ",
+      "source_url": "https://cepr.org/publications/dp22366",
+      "doi": "",
+      "aliases": [
+        "cepr:22366"
+      ],
+      "first_public_date": "2026-12-30",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22366"
+        }
+      ],
+      "id": "p_b719da92d797c8",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22368 Is Destruction Creative? Evidence from 20 Years of Finnish Job Displacements",
+      "authors": [
+        "Olof Ejermo, Ari Hyytinen, Otto Toivanen, Joakim Wikström"
+      ],
+      "abstract": "Displacement due to plant closure is a grave part of creative destruction, affecting some 3% of the workforce annually. Using a conditional difference-in-differences design and Finnish employer-employee data for 1987–2018, we find that destruction is uncreative: displacement decreases the propensity to patent by 18% and the probability of working in R&D by 4%. These effects imply a 1.6% reduction in the rate of invention and a 0.6% decrease in the R&D workforce. Destruction is also creative: it moves displaced individuals into workplaces with 2% more STEMM MSc co-workers. We find some heteroge",
+      "source_url": "https://cepr.org/publications/dp22368",
+      "doi": "",
+      "aliases": [
+        "cepr:22368"
+      ],
+      "first_public_date": "2026-12-30",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22368"
+        }
+      ],
+      "id": "p_905b1db41bf5dd",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22367 Returns to the Duration of Vocational Training",
+      "authors": [
+        "Livia Alfonsi, Vittorio Bassi, Imran Rasul, Elena Spadini"
+      ],
+      "abstract": "Vocational training is a key route through which workers acquire human capital in Sub-Saharan Africa, yet many design aspects of such programs remain poorly understood, including their duration. Surveying training institutes in Uganda, we establish that 80% of vocational training courses last two years, while the majority of training programs evaluated in the academic literature last six months or less. We study the returns to training duration by tracking graduates of six-month (Short-VT) and two-year training programs (Long-VT). Longer programs build more human capital but have higher tuitio",
+      "source_url": "https://cepr.org/publications/dp22367",
+      "doi": "",
+      "aliases": [
+        "cepr:22367"
+      ],
+      "first_public_date": "2026-12-30",
+      "stage": "working-paper",
+      "discipline": "labor",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22367"
+        }
+      ],
+      "id": "p_c51c03bd7ecdf0",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22364 Finance Stays Home, Pressure Moves Abroad: The Environmental Footprints of the U.S. and Euro-Area Financial Systems",
+      "authors": [
+        "Eric Jondeau, Thuong Phan"
+      ],
+      "abstract": "In this paper, we measure the environmental pressures financed by the U.S. and Euro-area financial systems and identify the drivers of their change over the last two decades. We combine national financial accounts with an environmentally extended multi-regional input-output model and compute the greenhouse gas (GHG) emissions and the other environmental pressures exerted by the domestic and foreign real-economy agents that each system finances. Between 2001 and 2023, the emissions financed by the U.S. financial system decreased from 4,122 to 3,309 Mt CO2e, and those financed by the Euro-area s",
+      "source_url": "https://cepr.org/publications/dp22364",
+      "doi": "",
+      "aliases": [
+        "cepr:22364"
+      ],
+      "first_public_date": "2026-12-30",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22364"
+        }
+      ],
+      "id": "p_ae95b406d39a34",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22365 A Model of Models: Watersheds and Paradigm Shifts in Financial Markets",
+      "authors": [
+        "Ian Martin"
+      ],
+      "abstract": "We study equilibrium in a complete, frictionless financial market whose investors think about the world in different ways. When events fit a particular worldview, investors who hold it---and who have positioned themselves according to it---get rich, and the market's view of every outcome moves toward theirs. If, say, investors who expect high inflation also expect recessions, then the market prices inflation and recessions as positively correlated even if no individual thinks they are related. Although investors' views form a continuum, some ways of thinking are prone to watershed moments, at ",
+      "source_url": "https://cepr.org/publications/dp22365",
+      "doi": "",
+      "aliases": [
+        "cepr:22365"
+      ],
+      "first_public_date": "2026-12-30",
+      "stage": "working-paper",
+      "discipline": "macro",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22365"
+        }
+      ],
+      "id": "p_21ea4f178897bb",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "The Impact of Information-Granularity and Prioritization on Patients’ Care Modality Choices",
+      "authors": [
+        "Lin Zang",
+        "Yue Hu",
+        "Ricky Roet-Green",
+        "Shujing Sun"
+      ],
+      "abstract": "The past few years have witnessed a significant expansion in telemedicine adoption by healthcare providers. On the one hand, telemedicine has the potential to increase patients’ access to medical appointments. On the other hand, due to the limitations of remote diagnostic and treatment methods, telemedicine may be insufficient for patients’ treatment needs and may necessitate subsequent in-person follow-up visits. To better understand this tradeoff, we model the healthcare system as a queueing network providing two types of service: telemedicine and in-person consultations. We assume that an i",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.05550",
+      "doi": "10.1287/mnsc.2024.05550",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.05550"
+      ],
+      "first_public_date": "2026-12-30",
+      "stage": "journal",
+      "discipline": "trade",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.05550"
+        }
+      ],
+      "id": "p_0054cffba07165",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "A Tale of Two Anomalies: The Implications of Investor Attention for Price and Earnings Momentum",
+      "authors": [
+        "Kewei Hou",
+        "Roger K. Loh",
+        "Lin Peng",
+        "Wei Xiong"
+      ],
+      "abstract": "We study how investor attention affects two well-known stock market anomalies: price momentum and earnings momentum. Using a comprehensive set of investor attention measures, we find a striking contrast. Stocks that attract more attention show stronger price momentum but weaker earnings momentum. This suggests attention plays two opposing roles: when investors pay less attention and ignore earnings news, stock prices underreact, leading to stronger earnings momentum; but when attention is high, behavioral biases intensify and fuel overreaction-driven price momentum. We also find that different",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.00836",
+      "doi": "10.1287/mnsc.2025.00836",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.00836"
+      ],
+      "first_public_date": "2026-12-30",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.00836"
+        }
+      ],
+      "id": "p_240ca76353030f",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "A Computational Method for Solving the Stochastic Joint Replenishment Problem in High Dimensions",
+      "authors": [
+        "Barış Ata",
+        "Wouter J. E. C. van Eekelen",
+        "Yuan Zhong"
+      ],
+      "abstract": "We consider a discrete-time formulation for a class of high-dimensional stochastic joint replenishment problems. First, we approximate the problem by a continuous-time impulse control problem. Exploiting connections among the impulse control problem, backward stochastic differential equations with jumps, and the stochastic target problem, we develop a novel, simulation-based computational method that relies on deep neural networks to solve the impulse control problem. Based on that solution, we propose an implementable inventory control policy for the original (discrete-time) stochastic joint ",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.05068",
+      "doi": "10.1287/mnsc.2025.05068",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.05068"
+      ],
+      "first_public_date": "2026-12-30",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.05068"
+        }
+      ],
+      "id": "p_7695c2927c5a05",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "When Perceived Empathy Sells: Multimodal Evidence from TikTok Influencers",
+      "authors": [
+        "Xueming Luo",
+        "Jonah Berger",
+        "Zheng Fang",
+        "Ziyao Huang"
+      ],
+      "abstract": "Influencer marketing has become an important part of marketing strategy. But what makes some influencer content more likely to drive sales? This paper examines the role of perceived empathy. Although empathy is often assumed to boost sales, a multimethod investigation examines whether that is actually the case. First, we analyze purchases from almost 4,000 influencer livestreaming TikTok videos. To do so, we train an interpretable multimodal graph deep-learning model that integrates interactions among audio, linguistic, and visual information to most accurately predict perceived empathy. Secon",
+      "source_url": "https://doi.org/10.1287/mnsc.2026.00578",
+      "doi": "10.1287/mnsc.2026.00578",
+      "aliases": [
+        "doi:10.1287/mnsc.2026.00578"
+      ],
+      "first_public_date": "2026-12-30",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2026.00578"
+        }
+      ],
+      "id": "p_4e201f93032598",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Market Efficiency When Machines Access Information",
+      "authors": [
+        "Leonidas G. Barbopoulos",
+        "Rui Dai",
+        "Tālis J. Putniņš",
+        "Anthony Saunders"
+      ],
+      "abstract": "As machines become more prevalent in financial markets, how is informational efficiency impacted? Using 2003–2016 U.S. Securities and Exchange Commission (SEC) Electronic Data Gathering, Analysis, and Retrieval (EDGAR) 8-K logs, we distinguish cloud-based automated viewership from both human access and noncloud machine facilities. We find that automation’s efficiency gains concentrate in cloud-originated machine access, which significantly reduces the magnitude of delayed price adjustments following informational events. We use unplanned cloud outages to estimate the effect of cloud availabili",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.00442",
+      "doi": "10.1287/mnsc.2025.00442",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.00442"
+      ],
+      "first_public_date": "2026-12-30",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.00442"
+        }
+      ],
+      "id": "p_530baaa63f5d09",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Pricing and Informality: Evidence from Energy Theft in Brazil",
+      "authors": [
+        "Davi Resende",
+        "Gabriel Richter",
+        "Marcelo Sant’Anna",
+        "André Trindade"
+      ],
+      "abstract": "In certain settings, goods can be consumed outside of formal markets (e.g., theft, counterfeiting, or illegal sharing of subscriptions). When the share of informality is large, firms’ pricing decisions can be substantially affected, because the extensive margin—customers migrating to informal consumption—makes demand more elastic. We study this question in the context of electricity theft in Brazil, where stolen energy can represent more than 50% of the total formal market. We use detailed micro data from a major electric utility to estimate a structural model where consumers choose if they wa",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.00490",
+      "doi": "10.1287/mnsc.2025.00490",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.00490"
+      ],
+      "first_public_date": "2026-12-30",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.00490"
+        }
+      ],
+      "id": "p_54d9b8b6027bcf",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Bargaining Power in the Market for Ideas",
+      "authors": [
+        "Li Guo",
+        "Yang Yu"
+      ],
+      "abstract": "We study the division of total surplus between buyers and sellers in patent transactions and its impact on the development of ideas. Using comprehensive data on U.S. patent transactions from 1975 to 2012, we estimate gains from trade for both parties based on how their stock prices react to patent transaction news. Additionally, we quantify bargaining shares as the proportion of their gains from trade within the total surplus. We find that firms’ bargaining shares are heterogeneous and proportional to their size relative to their counterparties, starkly contrasting to the conventional assumpti",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.07459",
+      "doi": "10.1287/mnsc.2024.07459",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.07459"
+      ],
+      "first_public_date": "2026-12-30",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.07459"
+        }
+      ],
+      "id": "p_ef52bb9d0f55a4",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Nonstationary Bandit Learning via Predictive Sampling",
+      "authors": [
+        "Yueyang Liu",
+        "Xu Kuang",
+        "Benjamin Van Roy"
+      ],
+      "abstract": "Thompson sampling has proven effective across a wide range of stationary bandit environments. However, as we demonstrate in this paper, it can perform poorly when applied to nonstationary environments. We show that such failures are attributed to the fact that, when exploring, the algorithm does not differentiate actions based on how quickly the information acquired loses its usefulness because of nonstationarity. Building upon this insight, we propose predictive sampling, an algorithm that deprioritizes acquiring information that quickly loses usefulness. Theoretical guarantee on the performa",
+      "source_url": "https://doi.org/10.1287/mnsc.2023.00717",
+      "doi": "10.1287/mnsc.2023.00717",
+      "aliases": [
+        "doi:10.1287/mnsc.2023.00717"
+      ],
+      "first_public_date": "2026-12-30",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2023.00717"
+        }
+      ],
+      "id": "p_990e9e64e6a3dc",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "The Role of Top Managers in the Public Sector: Evidence from the English NHS",
+      "authors": [
+        "Katharina Janke",
+        "Carol Propper",
+        "Raffaella Sadun"
+      ],
+      "abstract": "Governments have reformed public services by adopting private sector governance models that grant top directors greater autonomy, responsibility for meeting key targets, and performance-based rewards. We examine a central plank of this approach—that directors can impact the organizations they run—in the context of English public hospitals, which are complex organizations with multimillion turnover. Our findings reveal that top directors have, at most, modest effects on hospital production. In contrast, pay varies systematically between directors but is not correlated with their effect on perfo",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.00340",
+      "doi": "10.1287/mnsc.2025.00340",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.00340"
+      ],
+      "first_public_date": "2026-12-30",
+      "stage": "journal",
+      "discipline": "public-econ",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.00340"
+        }
+      ],
+      "id": "p_e84abf828ae254",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "National road upgrading and structural transformation: Evidence from Ugandan households",
+      "authors": [
+        "Ian Herzog",
+        "Siyuan Liu",
+        "Yue Yu"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103994",
+      "doi": "10.1016/j.jdeveco.2026.103994",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103994"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103994"
+        }
+      ],
+      "id": "p_089739ba264bf8",
+      "discovered_at": "2026-12-31",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2026-12-31",
+          "source_id": "jde"
+        }
+      ]
+    },
     {
       "title": "Front Matter",
       "authors": [],
