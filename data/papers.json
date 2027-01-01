@@ -1,8 +1,197 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2026-12-31T08:00:49+00:00",
+  "updated_at": "2027-01-01T08:28:46+00:00",
   "papers": [
+    {
+      "title": "DP22370 Matching disadvantaged children to day care: Evidence from a centralized platform",
+      "authors": [
+        "Olivier De Groote, Minyoung Rho"
+      ],
+      "abstract": "We study how to improve the matching of children with day care (ages 0-2.5), particularly for socio-economically disadvantaged families. We use data on parents' rank-ordered lists and nurseries' acceptance decisions in an uncoordinated matching system. We then simulate and evaluate rule-based centralized matching policies, as well as changes in capacities and prices. We find that affirmative action, rather than lower prices, is key to further increasing participation of disadvantaged children if capacities are fixed. It also reduces segregation under a deferred acceptance algorithm, but not un",
+      "source_url": "https://cepr.org/publications/dp22370",
+      "doi": "",
+      "aliases": [
+        "cepr:22370"
+      ],
+      "first_public_date": "2026-12-31",
+      "stage": "working-paper",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22370"
+        }
+      ],
+      "id": "p_59f86efc8a0686",
+      "discovered_at": "2027-01-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2027-01-01",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "DP22369 From Connectivity to Convergence: Broadband Internet and the Geography of Inventors",
+      "authors": [
+        "Carlo Cambini, Pierluigi Murro, Lorien Sabatino, Fabiano Schivardi, Francesco Sobbrio"
+      ],
+      "abstract": "We estimate the causal effect of broadband on inventors, using geo-referenced patent data and the roll-out of ADSL across 7,848 Italian municipalities from 1997 to 2014. We instrument municipal coverage with distance to the nearest node of the legacy telephone network, interacted with a post-roll-out indicator. Access to broadband substantially raises both the number of inventors per capita and the probability that a municipality has any inventor. Broadband acts as a force for spatial convergence: effects are larger in municipalities that were initially less innovative, more remote, and more g",
+      "source_url": "https://cepr.org/publications/dp22369",
+      "doi": "",
+      "aliases": [
+        "cepr:22369"
+      ],
+      "first_public_date": "2026-12-31",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22369"
+        }
+      ],
+      "id": "p_44e558d86eb2d0",
+      "discovered_at": "2027-01-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2027-01-01",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Charted Territory: Mapping the Cancer Genome and R&D Decisions in the Pharmaceutical Industry",
+      "authors": [
+        "Jennifer Kao"
+      ],
+      "abstract": "Public scientific data can uncover unexpected adjacencies across product markets, enabling firms to redefine the value and expand the use of their existing technologies. This paper examines the impact on private sector investment of large-scale public cancer genome mapping studies, which systematically identify the genetic abnormalities in cancer and reveal connections between previously unrelated diseases. Using newly constructed data from such studies and clinical trials, I find that public disclosure of mapping data from 2004 to 2016 increased clinical trial investments in mapped gene-cance",
+      "source_url": "https://doi.org/10.1287/mnsc.2023.04205",
+      "doi": "10.1287/mnsc.2023.04205",
+      "aliases": [
+        "doi:10.1287/mnsc.2023.04205"
+      ],
+      "first_public_date": "2026-12-31",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2023.04205"
+        }
+      ],
+      "id": "p_3f68485ba8ce10",
+      "discovered_at": "2027-01-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2027-01-01",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Politicians’ Green Incentives and External Auditing",
+      "authors": [
+        "Ole-Kristian Hope",
+        "Heng Yue",
+        "Qinlin Zhong"
+      ],
+      "abstract": "This paper examines whether and how politicians’ green incentives affect external auditing. Specifically, we investigate the effects of China’s Green Audit of Outgoing Officials (GAOO) policy, which directly links environmental performance to public officials’ promotions. Employing a DID approach, we observe a significant reduction in audit fees for high-polluting firms after the implementation of GAOO. The decrease is stronger when firms are located in regions with departing officials, contribute less to the local economy, or have lower levels of state ownership. We explore two channels drivi",
+      "source_url": "https://doi.org/10.1287/mnsc.2024.08575",
+      "doi": "10.1287/mnsc.2024.08575",
+      "aliases": [
+        "doi:10.1287/mnsc.2024.08575"
+      ],
+      "first_public_date": "2026-12-31",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2024.08575"
+        }
+      ],
+      "id": "p_13879783573afe",
+      "discovered_at": "2027-01-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2027-01-01",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Chatbot Adoption and Startup Employment: Evidence from High-Tech Firms",
+      "authors": [
+        "Stephen Michael Impink",
+        "Manav Raj"
+      ],
+      "abstract": "We examine when and how the adoption of AI chatbot technologies correlates with startup employment. Using data on high-tech software startups, we find that chatbot adoption correlates with an increase in startup employment. This relationship is positive across functions, including customer service, the function most directly exposed to the technology, with the largest point estimates in sales. Furthermore, the positive relationship between chatbot adoption and employment is larger for postproduct startups, startups with greater technological complementarities, less well-funded startups, and st",
+      "source_url": "https://doi.org/10.1287/mnsc.2025.02205",
+      "doi": "10.1287/mnsc.2025.02205",
+      "aliases": [
+        "doi:10.1287/mnsc.2025.02205"
+      ],
+      "first_public_date": "2026-12-31",
+      "stage": "journal",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "ms",
+          "name": "Management Science",
+          "url": "https://doi.org/10.1287/mnsc.2025.02205"
+        }
+      ],
+      "id": "p_293377bee449d6",
+      "discovered_at": "2027-01-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2027-01-01",
+          "source_id": "ms"
+        }
+      ]
+    },
+    {
+      "title": "Capital structure, debt contracting, and creditor takeover threats through credit bidding",
+      "authors": [
+        "Xin Fan"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jcorpfin.2026.103133",
+      "doi": "10.1016/j.jcorpfin.2026.103133",
+      "aliases": [
+        "doi:10.1016/j.jcorpfin.2026.103133"
+      ],
+      "first_public_date": "2026-12",
+      "stage": "journal",
+      "discipline": "finance",
+      "sources": [
+        {
+          "id": "jcf",
+          "name": "Journal of Corporate Finance",
+          "url": "https://doi.org/10.1016/j.jcorpfin.2026.103133"
+        }
+      ],
+      "id": "p_bb439eaef0e46f",
+      "discovered_at": "2027-01-01",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2027-01-01",
+          "source_id": "jcf"
+        }
+      ]
+    },
     {
       "title": "Associative Networks in Decision-Making",
       "authors": [
