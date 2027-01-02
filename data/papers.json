@@ -1,8 +1,170 @@
 {
   "schema_version": 1,
   "snapshot": "incremental-ingestion",
-  "updated_at": "2027-01-01T08:28:46+00:00",
+  "updated_at": "2027-01-02T07:48:08+00:00",
   "papers": [
+    {
+      "title": "DP22371 Financing Business Dynamism: Leverage, Default, and Reallocation",
+      "authors": [
+        "Ufuk Akcigit, Harun Alp, Ege Ercan"
+      ],
+      "abstract": "Finance both fuels and follows business dynamism. Firms borrow to innovate, and their innovation potential shapes how much they borrow. In a Schumpeterian growth model calibrated to U.S. supervisory loan data, high-potential firms borrow more and account for three-quarters of crisis-induced defaults. Their displacement depresses productivity growth long after credit conditions normalize, as high-potential firms take time to enter and expand. Yet low-potential firms account for 70 percent of defaults prevented by a large, untargeted interest subsidy. The subsidy cushions the initial productivit",
+      "source_url": "https://cepr.org/publications/dp22371",
+      "doi": "",
+      "aliases": [
+        "cepr:22371"
+      ],
+      "first_public_date": "2027-01-01",
+      "stage": "working-paper",
+      "discipline": "ai-technology",
+      "sources": [
+        {
+          "id": "cepr",
+          "name": "CEPR Discussion Papers",
+          "url": "https://cepr.org/publications/dp22371"
+        }
+      ],
+      "id": "p_99ffda0b215393",
+      "discovered_at": "2027-01-02",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2027-01-02",
+          "source_id": "cepr"
+        }
+      ]
+    },
+    {
+      "title": "Bankruptcy protection and selection in unsecured credit markets: Evidence from a fintech lender",
+      "authors": [
+        "Fabrizio Core",
+        "Markus Parlaska",
+        "Marco Pelosi"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jfineco.2026.104432",
+      "doi": "10.1016/j.jfineco.2026.104432",
+      "aliases": [
+        "doi:10.1016/j.jfineco.2026.104432"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "banking",
+      "sources": [
+        {
+          "id": "jfe",
+          "name": "Journal of Financial Economics",
+          "url": "https://doi.org/10.1016/j.jfineco.2026.104432"
+        }
+      ],
+      "id": "p_7513f03eff7f5f",
+      "discovered_at": "2027-01-02",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2027-01-02",
+          "source_id": "jfe"
+        }
+      ]
+    },
+    {
+      "title": "Trust, corporate ownership, and control",
+      "authors": [
+        "Leo Liu",
+        "Fariborz Moshirian",
+        "Bohui Zhang",
+        "Xueting Zhang"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jcorpfin.2026.103132",
+      "doi": "10.1016/j.jcorpfin.2026.103132",
+      "aliases": [
+        "doi:10.1016/j.jcorpfin.2026.103132"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jcf",
+          "name": "Journal of Corporate Finance",
+          "url": "https://doi.org/10.1016/j.jcorpfin.2026.103132"
+        }
+      ],
+      "id": "p_f788fa0c9b567f",
+      "discovered_at": "2027-01-02",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2027-01-02",
+          "source_id": "jcf"
+        }
+      ]
+    },
+    {
+      "title": "The demand for digital identification among small enterprise owners in Uganda",
+      "authors": [
+        "Isabelle Cohen",
+        "Emma Riley"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.103997",
+      "doi": "10.1016/j.jdeveco.2026.103997",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.103997"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.103997"
+        }
+      ],
+      "id": "p_8b19ada219df19",
+      "discovered_at": "2027-01-02",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2027-01-02",
+          "source_id": "jde"
+        }
+      ]
+    },
+    {
+      "title": "Violence against Women, Media Reports, and Deterioration of Female Autonomy *",
+      "authors": [
+        "Masahiro Shoji",
+        "Md. Sanaul Haque Mondal"
+      ],
+      "abstract": "",
+      "source_url": "https://doi.org/10.1016/j.jdeveco.2026.104003",
+      "doi": "10.1016/j.jdeveco.2026.104003",
+      "aliases": [
+        "doi:10.1016/j.jdeveco.2026.104003"
+      ],
+      "first_public_date": "2027-01",
+      "stage": "journal",
+      "discipline": "other",
+      "sources": [
+        {
+          "id": "jde",
+          "name": "Journal of Development Economics",
+          "url": "https://doi.org/10.1016/j.jdeveco.2026.104003"
+        }
+      ],
+      "id": "p_c345e683d3ecd4",
+      "discovered_at": "2027-01-02",
+      "events": [
+        {
+          "kind": "discovered",
+          "date": "2027-01-02",
+          "source_id": "jde"
+        }
+      ]
+    },
     {
       "title": "DP22370 Matching disadvantaged children to day care: Evidence from a centralized platform",
       "authors": [
